@@ -1,0 +1,566 @@
+{
+  "title": "3.2 Cluster Abdomen - Midterm Mock",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "BGM 1 • Case 1 (IBD)",
+      "q": "A 25-year-old man has had 3 months of cramping abdominal pain, loose stools with undigested food and fat, and 6.8 kg weight loss. He also has ankle arthritis, painful shin nodules that faded spontaneously, recurrent aphthous mouth ulcers, and microcytic anemia. Left lower quadrant tenderness is present and stool is guaiac positive. Which colonoscopic biopsy finding would most strongly favor Crohn's disease over ulcerative colitis?",
+      "options": [
+        "Non-caseating granulomas with transmural inflammation",
+        "Continuous mucosal inflammation limited to the ***** and colon with crypt abscesses",
+        "Pseudopolyps with diffuse mucosal atrophy and loss of goblet cells",
+        "Thickened subepithelial collagen band with increased lamina propria lymphocytes",
+        "Villous blunting with increased intraepithelial lymphocytes"
+      ],
+      "ans": 0,
+      "exp": "Crohn's disease is patchy and transmural, with non-caseating granulomas (skip lesions, can involve any part of the GI tract, which explains the fat malabsorption). UC is continuous, mucosal/submucosal, with crypt abscesses and pseudopolyps. Collagenous colitis shows a thick subepithelial collagen band; celiac disease shows villous atrophy."
+    },
+    {
+      "id": 2,
+      "category": "BGM 1 • Case 1 (IBD)",
+      "q": "In the same patient, the stool is guaiac positive although the rectal examination is normal and no blood is visible. Which principle underlies the guaiac test?",
+      "options": [
+        "Heme pseudoperoxidase activity oxidizes guaiac in the presence of hydrogen peroxide, producing a blue color",
+        "Antibodies bind human globin and give a colorimetric reaction",
+        "Reducing sugars in stool reduce copper ions to give a color change",
+        "Bacterial urease splits urea and raises the pH of the reagent",
+        "Fecal fat is stained by an oil-soluble dye"
+      ],
+      "ans": 0,
+      "exp": "Heme in hemoglobin acts as a pseudoperoxidase and catalyzes the oxidation of the guaiac (phenolic) compound by H2O2, giving a blue color. It detects occult blood, which here explains the microcytic (iron-deficiency) anemia from chronic blood loss. Anemia of chronic disease may also contribute."
+    },
+    {
+      "id": 3,
+      "category": "BGM 1 • Case 2 (IBS)",
+      "q": "A 40-year-old woman has had recurrent abdominal pain relieved by defecation, loose stools about one third of the time, bloating, and a sensation of incomplete evacuation since adolescence. Symptoms worsen under stress. Weight and vitals are normal, stool culture is negative, and colonoscopic biopsy is unremarkable. Which mechanism best explains the effect of stress on her symptoms?",
+      "options": [
+        "Stress causes autoimmune destruction of enteric ganglion cells",
+        "Stress induces transmural granulomatous inflammation of the colon",
+        "Stress activates the brain-gut axis (CRH release), altering colonic motility and increasing visceral hypersensitivity",
+        "Stress reduces pancreatic lipase secretion, causing steatorrhea",
+        "Stress causes mucosal invasion by enteric pathogens"
+      ],
+      "ans": 2,
+      "exp": "IBS is a disorder of gut-brain interaction. Stress triggers CRH and autonomic changes that alter motility and lower the pain threshold of the gut (visceral hypersensitivity), with no structural or histological abnormality."
+    },
+    {
+      "id": 4,
+      "category": "BGM 1 • Case 2 (IBS)",
+      "q": "Which new finding in this patient would be a red flag suggesting organic disease rather than IBS and mandate further investigation?",
+      "options": [
+        "Abdominal pain relieved after defecation",
+        "Worsening of symptoms during periods of stress",
+        "Bloating that increases after meals",
+        "Sensation of incomplete rectal emptying",
+        "Nocturnal diarrhea waking her from sleep together with iron-deficiency anemia"
+      ],
+      "ans": 4,
+      "exp": "Red flags include nocturnal symptoms, rectal bleeding, anemia, unintentional weight loss, fever, onset after age 50, and a family history of IBD, celiac disease, or colorectal cancer. The other options are typical IBS features (Rome criteria)."
+    },
+    {
+      "id": 5,
+      "category": "BGM 1 • Case 3 (GERD)",
+      "q": "A 40-year-old obese woman who smokes, drinks a lot of coffee, and takes oral contraceptives has months of retrosternal burning after spicy meals, nocturnal cough and choking, regurgitation, and episodes of vomiting that contained blood. Over-the-counter medication no longer helps. What is the most appropriate next investigation?",
+      "options": [
+        "Upper gastrointestinal endoscopy",
+        "Barium meal only",
+        "Hydrogen breath test",
+        "Abdominal ultrasound",
+        "Stool occult blood test"
+      ],
+      "ans": 0,
+      "exp": "Hematemesis, failure of empirical therapy, and nocturnal choking are alarm features in a patient with suspected GERD. Endoscopy is indicated to assess esophagitis, Barrett's esophagus, ulcers, or malignancy, and to take biopsies if needed."
+    },
+    {
+      "id": 6,
+      "category": "BGM 1 • Case 3 (GERD)",
+      "q": "Which of the following best describes the mechanism of action of the proton pump inhibitor you would add to her treatment, together with lifestyle modification?",
+      "options": [
+        "Irreversible inhibition of the H+/K+ ATPase in gastric parietal cells",
+        "Blockade of histamine H2 receptors on parietal cells",
+        "Blockade of muscarinic M1 receptors on enterochromaffin-like cells",
+        "Direct neutralization of gastric acid",
+        "Agonism of the prostaglandin E1 receptor"
+      ],
+      "ans": 0,
+      "exp": "PPIs (e.g., omeprazole) irreversibly inhibit the final common step of acid secretion, the proton pump. H2 blockers act at the histamine receptor, antacids neutralize acid, and misoprostol is a PGE1 analogue. Weight loss, smoking cessation, avoiding trigger foods, and elevating the head of the bed are also important."
+    },
+    {
+      "id": 7,
+      "category": "BGM 1 • Case 4 (Acid Peptic Disease)",
+      "q": "A 40-year-old heavy smoker has a 2-month history of dull, gnawing epigastric pain that wakes him at night, is relieved by food, milk, and antacids, and has occasional foul-smelling black stools. He had a similar episode 5 years ago. What is the most likely diagnosis?",
+      "options": [
+        "Duodenal ulcer with bleeding",
+        "Gastric ulcer",
+        "Gastroesophageal reflux disease",
+        "Chronic pancreatitis",
+        "Gastric adenocarcinoma"
+      ],
+      "ans": 0,
+      "exp": "Pain relieved by food and occurring at night is characteristic of duodenal ulcer (pain worsens in gastric ulcer after eating). Melena indicates upper GI bleeding. H. pylori infection and smoking are major risk factors."
+    },
+    {
+      "id": 8,
+      "category": "BGM 1 • Case 4 (Acid Peptic Disease)",
+      "q": "Endoscopy confirms a duodenal ulcer and the rapid urease test is positive. Which treatment is most appropriate?",
+      "options": [
+        "Proton pump inhibitor alone for 4 weeks",
+        "Proton pump inhibitor plus clarithromycin and amoxicillin (or metronidazole) for H. pylori eradication",
+        "H2 blocker at night with antacids as needed",
+        "Sucralfate alone",
+        "Misoprostol alone"
+      ],
+      "ans": 1,
+      "exp": "H. pylori eradication with triple therapy (PPI plus two antibiotics) heals the ulcer and prevents recurrence (the patient had a prior recurrence). Local resistance patterns may favor bismuth-based quadruple therapy. Smoking and alcohol cessation are advised."
+    },
+    {
+      "id": 9,
+      "category": "BGM 1 • Case 5 (Ménétrier Disease)",
+      "q": "A 40-year-old man has epigastric pain, nausea, vomiting, and pitting edema of the hands and feet. Endoscopy shows giant gastric mucosal folds, biopsy shows foveolar hyperplasia, and pH monitoring shows hypochlorhydria. Which mechanism best explains his edema and hypochlorhydria?",
+      "options": [
+        "Gastrin-secreting tumor causing parietal cell hyperplasia and acid hypersecretion",
+        "H. pylori-induced autoimmune destruction of parietal cells with pernicious anemia",
+        "Decreased hepatic albumin synthesis from cirrhosis",
+        "Excess TGF-alpha activating EGFR causes foveolar (mucous cell) hyperplasia with loss of parietal cells and protein-losing gastropathy",
+        "Obstruction of lymphatic drainage by gastric lymphoma"
+      ],
+      "ans": 3,
+      "exp": "In Ménétrier disease, overexpression of TGF-alpha stimulates EGFR on surface mucous cells, causing giant rugal folds, parietal cell loss (hypochlorhydria), and protein loss from the stomach with hypoalbuminemia and edema. Zollinger-Ellison syndrome also shows giant folds but with gastrin excess and hyperchlorhydria."
+    },
+    {
+      "id": 10,
+      "category": "BGM 1 • Case 5 (Ménétrier Disease)",
+      "q": "The physician prescribes cetuximab for this patient. What is the mechanism of action of this drug?",
+      "options": [
+        "Proton pump inhibitor",
+        "Monoclonal antibody that blocks the epidermal growth factor receptor (EGFR)",
+        "Monoclonal antibody against TNF-alpha",
+        "Somatostatin analogue that suppresses gastrin release",
+        "Monoclonal antibody against HER2/neu"
+      ],
+      "ans": 1,
+      "exp": "Cetuximab blocks EGFR signaling, which is driven by excess TGF-alpha in Ménétrier disease, and reduces mucous cell hyperplasia and protein loss. The disease carries an increased risk of gastric adenocarcinoma."
+    },
+    {
+      "id": 11,
+      "category": "BGM 2 • Case 1 (Viral Hepatitis & Cirrhosis)",
+      "q": "A 55-year-old man received a transfusion months ago and now has jaundice, nausea, low-grade fever, and hepatomegaly. AST 130 U/L, ALT 100 U/L. Serology: HBsAg positive, anti-HBc IgM positive, HBeAg positive, anti-HBe negative, anti-HCV negative, anti-HAV IgM negative, anti-HAV IgG positive. How should these results be interpreted?",
+      "options": [
+        "Chronic hepatitis B in the inactive carrier state with acute hepatitis A",
+        "Resolved hepatitis B with vaccination immunity and acute hepatitis C",
+        "Acute hepatitis A superimposed on vaccinated status for hepatitis B",
+        "Acute hepatitis B in the window period with acute hepatitis A",
+        "Acute hepatitis B with active viral replication and high infectivity, and past hepatitis A infection or immunity"
+      ],
+      "ans": 4,
+      "exp": "HBsAg with anti-HBc IgM indicates acute HBV infection. HBeAg positive and anti-HBe negative indicate active replication and high infectivity. Anti-HAV IgG without IgM means past infection or immunity. Anti-HCV is negative."
+    },
+    {
+      "id": 12,
+      "category": "BGM 2 • Case 1 (Viral Hepatitis & Cirrhosis)",
+      "q": "A 56-year-old man with a history of IV drug use, positive anti-HCV, ascites, splenomegaly, and spider nevi reports passing tar-black stools. Which portosystemic anastomosis most likely accounts for the source of his bleeding?",
+      "options": [
+        "Left gastric (coronary) vein with the esophageal veins draining to the azygos system at the lower esophagus",
+        "Superior rectal vein with the middle and inferior rectal veins",
+        "Paraumbilical veins with the epigastric veins at the umbilicus",
+        "Retroperitoneal veins of the colon with the renal and lumbar veins",
+        "Splenic vein with the left renal vein at the splenorenal ligament only"
+      ],
+      "ans": 0,
+      "exp": "In portal hypertension from cirrhosis, esophageal varices at the lower esophagus (left gastric to azygos) are the commonest cause of upper GI bleeding and melena. Other sites: rectal (hemorrhoids), umbilical (caput medusae), and retroperitoneal."
+    },
+    {
+      "id": 13,
+      "category": "BGM 2 • Case 2 (Hemochromatosis)",
+      "q": "A 39-year-old man has lethargy, small joint pain, and mild hepatomegaly. Transferrin saturation is 85%, ferritin 890 ng/mL, ceruloplasmin is normal, Prussian blue stain shows hepatocyte iron, and C282Y is positive. Which mechanism underlies his iron overload?",
+      "options": [
+        "Excess hepcidin traps iron in macrophages and blocks absorption",
+        "Mutation in ATP7B causing impaired biliary copper excretion",
+        "Ineffective erythropoiesis causing increased red cell breakdown",
+        "Low hepcidin leads to increased ferroportin activity and excess intestinal iron absorption and release",
+        "Increased dietary iron with normal regulation by hepcidin"
+      ],
+      "ans": 3,
+      "exp": "HFE (C282Y) mutation causes inappropriately low hepcidin, so ferroportin remains active and the gut absorbs excess iron, which deposits in the liver, pancreas, heart, joints, and skin and leads to fibrosis and cirrhosis. Wilson disease (ATP7B) is excluded by normal ceruloplasmin, no K-F rings, and negative rhodanine stain."
+    },
+    {
+      "id": 14,
+      "category": "BGM 2 • Case 2 (Hemochromatosis)",
+      "q": "What is the first-line treatment for this patient?",
+      "options": [
+        "Penicillamine chelation",
+        "Oral iron restriction alone",
+        "Immediate liver transplantation",
+        "Interferon alfa therapy",
+        "Regular therapeutic phlebotomy until ferritin falls to the target range"
+      ],
+      "ans": 4,
+      "exp": "Phlebotomy (weekly initially) removes iron and prevents cirrhosis, diabetes, cardiomyopathy, and hepatocellular carcinoma. Chelators such as deferasirox are for those who cannot undergo phlebotomy. Transplantation is for end-stage liver disease."
+    },
+    {
+      "id": 15,
+      "category": "BGM 2 • Case 3 (PSC)",
+      "q": "A 35-year-old man with recurrent bloody diarrhea now has fever, jaundice, and pruritus. Bilirubin and ALP are elevated, ANCA is positive, and MRCP shows strictures and beading of large bile ducts. Which histopathological feature is most characteristic of his condition?",
+      "options": [
+        "Lymphocytic destruction of small bile ducts with granulomatous florid duct lesions",
+        "Interface hepatitis with plasma cells",
+        "Ductular proliferation with a dilated duct containing a pigment stone",
+        "Concentric periductal ('onion-skin') fibrosis around bile ducts",
+        "Hepatocyte ballooning with Mallory-Denk bodies"
+      ],
+      "ans": 3,
+      "exp": "Primary sclerosing cholangitis shows periductal onion-skin fibrosis, eventually a fibrous obliterative cord. The florid duct lesion is PBC, interface hepatitis with plasma cells is autoimmune hepatitis, and Mallory-Denk bodies suggest alcoholic liver disease. PSC is strongly associated with ulcerative colitis."
+    },
+    {
+      "id": 16,
+      "category": "BGM 2 • Case 3 (PSC)",
+      "q": "Which statement regarding the management and course of his disease is correct?",
+      "options": [
+        "Ursodeoxycholic acid is curative and removes the cancer risk",
+        "Corticosteroids reliably reverse the strictures",
+        "The disease has no association with ulcerative colitis, so colonoscopy is not needed",
+        "Liver transplantation is the only definitive treatment for advanced disease, and cholangiocarcinoma risk is increased",
+        "Cholecystectomy cures the disease"
+      ],
+      "ans": 3,
+      "exp": "No medication has proven survival benefit in PSC. Complications include cirrhosis, dominant strictures, recurrent cholangitis, and cholangiocarcinoma. Because of the association with IBD, colonoscopy surveillance is needed. Transplantation is the definitive therapy."
+    },
+    {
+      "id": 17,
+      "category": "BGM 2 • Case 4 (Chronic Pancreatitis)",
+      "q": "A 56-year-old alcoholic man has had recurrent post-prandial mid-abdominal pain radiating to the back, 5 kg weight loss, oily foul-smelling diarrhea that sticks to the toilet, and new-onset diabetes. CT shows pancreatic calcifications and pseudocysts, and IgG4 is normal. What is the most appropriate treatment for his diarrhea?",
+      "options": [
+        "Loperamide alone",
+        "Octreotide infusion",
+        "Pancreatic enzyme replacement therapy with meals",
+        "Gluten-free diet",
+        "Metronidazole for bacterial overgrowth only"
+      ],
+      "ans": 2,
+      "exp": "Steatorrhea occurs when more than 90% of pancreatic lipase secretion is lost. Treatment is enzyme replacement with meals (often with acid suppression), a low-moderate fat diet with fat-soluble vitamin supplementation, and strict alcohol cessation. The diabetes is pancreatogenic (type 3c) from endocrine islet loss."
+    },
+    {
+      "id": 18,
+      "category": "BGM 2 • Case 4 (Chronic Pancreatitis)",
+      "q": "The physician is concerned about pancreatic ductal adenocarcinoma in this patient. Which lesion is the most common precursor of this tumor?",
+      "options": [
+        "Serous cystadenoma",
+        "Pancreatic intraepithelial neoplasia (PanIN)",
+        "Solid pseudopapillary neoplasm",
+        "Pancreatic neuroendocrine tumor",
+        "Mature cystic teratoma"
+      ],
+      "ans": 1,
+      "exp": "PanIN, with progressive KRAS, CDKN2A, TP53, and SMAD4 alterations, is the main precursor. IPMN and mucinous cystic neoplasm are other premalignant lesions. Serous cystadenomas are almost always benign. Chronic pancreatitis and smoking increase the risk."
+    },
+    {
+      "id": 19,
+      "category": "BGM 2 • Case 5 (Gallbladder & Jaundice)",
+      "q": "A 32-year-old woman has 6 months of colicky right upper quadrant pain radiating to the right shoulder tip, worse after fatty meals, with nausea and vomiting. Ultrasound shows a thickened gallbladder wall with a stone. Which sequence best explains why fatty food triggers her pain?",
+      "options": [
+        "Fat releases secretin, causing pancreatic duct spasm",
+        "Fat inhibits CCK, leading to gallbladder distension",
+        "Fat in the duodenum releases CCK, causing gallbladder contraction against a stone obstructing the cystic duct",
+        "Fat releases gastrin, increasing gastric acid and causing ulcer pain",
+        "Fat stimulates motilin, causing sphincter of Oddi relaxation and reflux of bile"
+      ],
+      "ans": 2,
+      "exp": "CCK from duodenal I cells contracts the gallbladder and relaxes the sphincter of Oddi. With a stone in the cystic duct or neck, contraction causes biliary colic. Chronic calculous cholecystitis causes wall thickening, and referred pain to the right shoulder via the phrenic nerve."
+    },
+    {
+      "id": 20,
+      "category": "BGM 2 • Case 5 (Gallbladder & Jaundice)",
+      "q": "A 67-year-old smoker has jaundice, severe itching, tea-colored urine, and an ultrasound showing a bile duct stone with dilation. Total bilirubin is 14.5 mg/dL (direct 10.8), ALP 448 U/L, with mildly raised AST and ALT. Which statement best explains his dark urine and pruritus?",
+      "options": [
+        "Unconjugated bilirubin is filtered by the glomerulus and bile salts are absent",
+        "Excess urobilinogen is excreted in urine and the skin accumulates unconjugated bilirubin",
+        "Hemolysis causes hemoglobinuria and histamine release",
+        "Decreased hepatic conjugation causes accumulation of lipid-soluble bilirubin in urine",
+        "Conjugated bilirubin is water soluble and excreted in urine, and retained bile salts deposit in skin"
+      ],
+      "ans": 4,
+      "exp": "Post-hepatic (obstructive) jaundice shows conjugated hyperbilirubinemia, markedly raised ALP/GGT, bilirubinuria (dark urine), pale stools, and pruritus from bile salt retention. Urgent ERCP for stone extraction is the next step, and red-flag features such as cholangitis need urgent intervention."
+    },
+    {
+      "id": 21,
+      "category": "BGM 3 • Case 1 (Rotavirus)",
+      "q": "A 5-month-old girl in winter has 2 days of vomiting, low-grade fever, and 7-8 watery stools per day without blood or mucus. She is mildly dehydrated. After recovery she develops watery diarrhea again whenever formula is restarted, and stool is acidic with positive reducing substances. What mechanism best explains this?",
+      "options": [
+        "Persistent infection with a toxin-secreting bacterium causing secretory diarrhea",
+        "Congenital sucrase-isomaltase deficiency",
+        "Loss of brush-border lactase from destroyed villous-tip enterocytes causing osmotic diarrhea",
+        "Pancreatic lipase deficiency causing steatorrhea",
+        "Cow's milk protein-induced eosinophilic colitis"
+      ],
+      "ans": 2,
+      "exp": "Rotavirus infects mature villous-tip enterocytes, causing malabsorption (loss of disaccharidases, mainly lactase) and an NSP4 enterotoxin effect. Unabsorbed lactose is fermented to organic acids, lowering stool pH and producing osmotic diarrhea."
+    },
+    {
+      "id": 22,
+      "category": "BGM 3 • Case 1 (Rotavirus)",
+      "q": "Which is the most appropriate management for this infant?",
+      "options": [
+        "Start empirical oral ciprofloxacin",
+        "Give loperamide to reduce stool frequency",
+        "Continue breastfeeding with oral rehydration solution (plus zinc) and give no antibiotics",
+        "Withhold feeds for 24 hours",
+        "Give intravenous 5% dextrose in water bolus"
+      ],
+      "ans": 2,
+      "exp": "Viral gastroenteritis is treated with ORS, continued feeding, and zinc. Antibiotics and antimotility drugs are not indicated. IV fluids (isotonic) are reserved for shock or failure of ORS. Rotavirus vaccine prevents severe disease."
+    },
+    {
+      "id": 23,
+      "category": "BGM 3 • Case 2 (Shigellosis)",
+      "q": "A 5-year-old boy has 3 days of fever and bloody mucoid diarrhea, then generalized tonic-clonic convulsions. He has a temperature of 39 C, severe dehydration, and erythema nodosum. What is the most likely causative organism?",
+      "options": [
+        "Vibrio cholerae",
+        "Rotavirus",
+        "Shigella species",
+        "Enterotoxigenic Escherichia coli",
+        "Giardia lamblia"
+      ],
+      "ans": 2,
+      "exp": "Shigella invades colonic epithelium (via M cells) and causes dysentery. Seizures can occur with high fever or neurotoxic effects of the toxin, and extra-intestinal features include erythema nodosum and reactive arthritis. Complications include HUS (Shiga toxin). Cholera, ETEC, rotavirus, and Giardia do not cause bloody diarrhea."
+    },
+    {
+      "id": 24,
+      "category": "BGM 3 • Case 2 (Shigellosis)",
+      "q": "After starting intravenous fluid resuscitation, which treatment is most appropriate?",
+      "options": [
+        "No antibiotics because the disease is self-limiting",
+        "An appropriate antibiotic such as ciprofloxacin or azithromycin, guided by local sensitivity",
+        "Oral vancomycin",
+        "Loperamide to reduce stool frequency",
+        "Metronidazole alone"
+      ],
+      "ans": 1,
+      "exp": "Shigellosis is one of the few causes of childhood diarrhea in which antibiotics are indicated (shortens illness and reduces spread). Antimotility agents are contraindicated in dysentery."
+    },
+    {
+      "id": 25,
+      "category": "BGM 3 • Case 3 (Lactose Intolerance)",
+      "q": "A 12-year-old boy has abdominal pain, bloating, and flatulence after large amounts of milk since age 7, but tolerates small amounts of ice cream without a rash. Stool pH is expected to be which of the following, with which reducing-substances result?",
+      "options": [
+        "Alkaline with negative reducing substances",
+        "Neutral with positive fecal leukocytes",
+        "Acidic (pH below 5.5) with positive reducing substances",
+        "Acidic with negative reducing substances",
+        "Alkaline with positive reducing substances"
+      ],
+      "ans": 2,
+      "exp": "Unabsorbed lactose (a reducing sugar) is fermented by colonic bacteria to short-chain fatty acids and gas, lowering stool pH. A positive Clinitest (reducing substances) in acidic stool supports carbohydrate malabsorption. The hydrogen breath test is confirmatory."
+    },
+    {
+      "id": 26,
+      "category": "BGM 3 • Case 3 (Lactose Intolerance)",
+      "q": "His diarrhea after milk improves when he stops drinking it. Which feature best characterizes the type of diarrhea in this patient?",
+      "options": [
+        "Secretory diarrhea, which continues during fasting with a low osmotic gap",
+        "Inflammatory diarrhea with blood and leukocytes",
+        "Motility-related diarrhea due to rapid transit only",
+        "Osmotic diarrhea, which stops with fasting and has a high stool osmotic gap",
+        "Exudative diarrhea from protein loss"
+      ],
+      "ans": 3,
+      "exp": "Osmotic diarrhea is caused by poorly absorbed solutes (e.g., lactose), stops with fasting, and has an osmotic gap above 100 mOsm/kg. Secretory diarrhea (e.g., cholera) persists with fasting and has a low gap. Unlike cow's milk protein allergy, lactose intolerance has no rash, no immune mechanism, and is dose-dependent."
+    },
+    {
+      "id": 27,
+      "category": "BGM 3 • Case 4 (Celiac Disease)",
+      "q": "A 2-year-old boy has growth failure, abdominal distension, intermittent diarrhea since 8 months, anemia, and wrist widening. Jejunal biopsy shows blunted villi. Which combination of histologic findings is characteristic of his condition?",
+      "options": [
+        "Normal villi with Giardia trophozoites",
+        "Villous atrophy with PAS-positive macrophages containing bacilli",
+        "Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes",
+        "Normal villi with lipid-laden enterocytes",
+        "Villous blunting with absent ganglion cells"
+      ],
+      "ans": 2,
+      "exp": "The Marsh classification describes increased intraepithelial lymphocytes, crypt hyperplasia, and villous atrophy in celiac disease. Wrist widening suggests rickets from vitamin D and calcium malabsorption."
+    },
+    {
+      "id": 28,
+      "category": "BGM 3 • Case 4 (Celiac Disease)",
+      "q": "Which sequence best describes the pathogenesis of this disease?",
+      "options": [
+        "IgE-mediated mast cell degranulation against gluten",
+        "Tissue transglutaminase deamidates gliadin, which binds HLA-DQ2/DQ8 and activates CD4+ T cells",
+        "Deficiency of brush-border lactase",
+        "Overgrowth of bacteria that deconjugate bile salts",
+        "Loss of the enteric nervous system ganglia"
+      ],
+      "ans": 1,
+      "exp": "In genetically susceptible individuals (HLA-DQ2/DQ8), deamidated gliadin peptides are presented to CD4+ T cells, producing cytokine-mediated mucosal injury. The treatment is a lifelong gluten-free diet. Anti-tTG IgA is the screening test."
+    },
+    {
+      "id": 29,
+      "category": "BGM 3 • Case 5 (PEM)",
+      "q": "A 5-year-old boy with pallor, irritability, pale pluckable hair, flaky skin, pitting leg edema, and a soft palpable liver had a diet very low in protein but adequate in energy for 2 years. Plasma albumin is low. What best explains his hepatomegaly?",
+      "options": [
+        "Portal hypertension from cirrhosis",
+        "Extramedullary hematopoiesis",
+        "Viral hepatitis",
+        "Fatty liver caused by reduced apolipoprotein synthesis, which impairs VLDL export of triglycerides",
+        "Heart failure with hepatic congestion"
+      ],
+      "ans": 3,
+      "exp": "In kwashiorkor, protein deficiency reduces hepatic synthesis of apoproteins and albumin, so fat accumulates in hepatocytes. Hypoalbuminemia lowers oncotic pressure, causing edema. In marasmus, there is severe wasting without edema."
+    },
+    {
+      "id": 30,
+      "category": "BGM 3 • Case 5 (PEM)",
+      "q": "Which is the most appropriate initial management of this child?",
+      "options": [
+        "High-protein, high-energy feeds from the first day",
+        "Cautious refeeding with a starter formula (F-75), treating infection and electrolytes, and no diuretics for the edema",
+        "Furosemide to remove edema",
+        "Rapid intravenous albumin infusion",
+        "High-dose iron supplementation immediately"
+      ],
+      "ans": 1,
+      "exp": "WHO management of severe acute malnutrition starts with stabilization: treat hypoglycemia, hypothermia, infection, and dehydration (with care to avoid fluid overload), give F-75 gradually, then move to catch-up growth (F-100). Iron is delayed until the child is stabilized. Diuretics are harmful because the edema is not due to fluid overload."
+    },
+    {
+      "id": 31,
+      "category": "BGM 4 • Case 1 (Hirschsprung)",
+      "q": "A 6-month-old boy had delayed passage of meconium (over 48 hours), has about one stool per week despite stool softeners, and poor growth. Rectal examination shows a tight ***** canal with explosive release of stool and gas. Barium ***** shows a transition zone. Which rectal manometry finding is expected?",
+      "options": [
+        "Normal relaxation of the internal ***** sphincter on rectal distension",
+        "Increased rectal compliance with reduced sensation",
+        "Paradoxical contraction of the external sphincter only",
+        "Absent ***** resting pressure",
+        "Absence of the rectoanal inhibitory reflex"
+      ],
+      "ans": 4,
+      "exp": "In Hirschsprung disease, the aganglionic segment fails to relax, so the rectoanal inhibitory reflex is absent. Aganglionosis results from failure of neural crest migration (RET mutations)."
+    },
+    {
+      "id": 32,
+      "category": "BGM 4 • Case 1 (Hirschsprung)",
+      "q": "Which investigation is the gold standard for confirming the diagnosis?",
+      "options": [
+        "Serum TSH",
+        "Rectal suction biopsy showing absent ganglion cells and hypertrophied nerve trunks",
+        "Stool culture",
+        "Abdominal ultrasound",
+        "Sweat chloride test"
+      ],
+      "ans": 1,
+      "exp": "Rectal suction biopsy shows absent ganglion cells in the submucosal plexus with hypertrophic nerve fibers and positive acetylcholinesterase staining. Treatment is surgical pull-through after the diagnosis is made."
+    },
+    {
+      "id": 33,
+      "category": "BGM 4 • Case 2 (Functional Constipation)",
+      "q": "A 4-year-old boy has had constipation since age 6 months with large, hard stools every 3-4 days. Examination shows a large rectal ampulla with stool in the vault and poor sphincter tone, and growth is normal and TSH is normal. Which feature best distinguishes his condition from Hirschsprung disease?",
+      "options": [
+        "A tight empty ***** with explosive release of stool",
+        "Failure to thrive with bilious vomiting",
+        "Absence of rectoanal inhibitory reflex",
+        "A ***** filled with stool and a large ampulla, with no history of delayed meconium",
+        "A transition zone on barium *****"
+      ],
+      "ans": 3,
+      "exp": "In functional constipation, painful defecation leads to stool withholding, rectal distension, and loss of the urge to defecate. In Hirschsprung disease, the ***** is typically empty and tight, and there is delayed meconium passage and an explosive release of stool."
+    },
+    {
+      "id": 34,
+      "category": "BGM 4 • Case 2 (Functional Constipation)",
+      "q": "Which is the most appropriate management for this child?",
+      "options": [
+        "Urgent rectal suction biopsy",
+        "Dietary fiber and fluids, scheduled toilet sitting, and parental reassurance, with an osmotic laxative if needed",
+        "Subtotal colectomy",
+        "Long-term stimulant laxative alone without behavioral therapy",
+        "Barium ***** and anorectal manometry"
+      ],
+      "ans": 1,
+      "exp": "Functional constipation is managed with education, dietary counseling, behavioral toilet training, and disimpaction and maintenance with osmotic laxatives (e.g., polyethylene glycol) when needed. Investigations are reserved for red flags."
+    },
+    {
+      "id": 35,
+      "category": "BGM 4 • Case 3 (Pyloric Stenosis)",
+      "q": "A 4-week-old boy has forceful non-bilious vomiting, feeds avidly, and has lost weight. An olive-shaped mass is felt in the right upper quadrant with visible gastric peristalsis. Which acid-base and electrolyte disturbance is expected?",
+      "options": [
+        "Hyperchloremic metabolic acidosis",
+        "Hyperkalemic metabolic acidosis",
+        "Respiratory alkalosis with hypernatremia",
+        "Hypochloremic metabolic acidosis",
+        "Hypochloremic, hypokalemic metabolic alkalosis"
+      ],
+      "ans": 4,
+      "exp": "Vomiting of gastric HCl causes loss of H+ and Cl-, leading to metabolic alkalosis and hypochloremia. Hypovolemia increases aldosterone, causing K+ loss in the urine (and paradoxical aciduria). Ultrasound showing a thickened, elongated pylorus confirms the diagnosis."
+    },
+    {
+      "id": 36,
+      "category": "BGM 4 • Case 3 (Pyloric Stenosis)",
+      "q": "What is the most appropriate next step in the management of this infant?",
+      "options": [
+        "Immediate pyloromyotomy without resuscitation",
+        "Oral erythromycin only",
+        "Start thickened feeds and observe",
+        "Barium meal followed by discharge with antiemetics",
+        "Correct dehydration and electrolytes with intravenous fluids before surgery (Ramstedt pyloromyotomy)"
+      ],
+      "ans": 4,
+      "exp": "Pyloromyotomy is not an emergency; the infant must first be resuscitated and the metabolic alkalosis corrected, because operating on an uncorrected alkalosis risks postoperative apnea."
+    },
+    {
+      "id": 37,
+      "category": "BGM 4 • Case 4 (Intussusception)",
+      "q": "A 13-month-old girl has colicky pain with drawing up of the legs, non-bilious vomiting, a sausage-shaped mass with right lower quadrant emptiness, and blood on rectal examination. Ultrasound shows concentric rings (target sign). Which best explains the blood in her stool?",
+      "options": [
+        "Invasion of the colonic mucosa by an enteric pathogen",
+        "***** fissure from hard stools",
+        "Bleeding from a Meckel diverticulum with ectopic gastric mucosa",
+        "Venous and lymphatic obstruction of the telescoped bowel causes mucosal congestion, ischemia, and sloughing with mucus",
+        "Hemolytic uremic syndrome with microangiopathy"
+      ],
+      "ans": 3,
+      "exp": "In intussusception (most commonly ileocolic), the mesentery is dragged into the intussuscipiens, compressing veins and lymphatics. This leads to edema, mucosal ischemia, and the classic red currant jelly stool."
+    },
+    {
+      "id": 38,
+      "category": "BGM 4 • Case 4 (Intussusception)",
+      "q": "Which finding would make this child unsuitable for air-contrast ***** reduction and require urgent surgery?",
+      "options": [
+        "Peritonitis or free air under the diaphragm on the erect abdominal film",
+        "Palpable sausage-shaped mass",
+        "Colicky pain with legs drawn up",
+        "Blood on rectal examination",
+        "Fever of 38 C"
+      ],
+      "ans": 0,
+      "exp": "Peritonitis, perforation, or shock are contraindications to ***** reduction, because of the risk of bowel perforation, and the child requires fluid resuscitation and surgery. The other findings are typical of uncomplicated intussusception."
+    },
+    {
+      "id": 39,
+      "category": "BGM 4 • Case 5 (Functional Abdominal Pain)",
+      "q": "An 8-year-old boy has intermittent abdominal pain that is worse on school days and improves on weekends and in the summer. Growth, physical examination, CBC, electrolytes, and stool and urine tests are normal. Which of the following would be a red flag requiring further investigation?",
+      "options": [
+        "Pain that improves on weekends",
+        "Periumbilical location of the pain",
+        "Normal growth and development",
+        "Pain associated with school stress",
+        "Weight loss with pain that wakes him at night and blood in the stool"
+      ],
+      "ans": 4,
+      "exp": "Red flags in pediatric abdominal pain include weight loss or growth failure, nocturnal pain, GI bleeding, persistent vomiting, fever, pain localized away from the umbilicus, and a family history of IBD or celiac disease."
+    },
+    {
+      "id": 40,
+      "category": "BGM 4 • Case 5 (Functional Abdominal Pain)",
+      "q": "Which of the following best explains this boy's symptoms?",
+      "options": [
+        "Functional abdominal pain with visceral hypersensitivity and brain-gut axis dysregulation influenced by school stress",
+        "Crohn's disease",
+        "Celiac disease",
+        "Peptic ulcer disease",
+        "Chronic appendicitis"
+      ],
+      "ans": 0,
+      "exp": "Functional abdominal pain is common in school-age children and is related to visceral hypersensitivity, altered brain-gut interaction, and psychosocial triggers. Management is reassurance, explanation, school/family stress management, and follow-up."
+    }
+  ]
+}
