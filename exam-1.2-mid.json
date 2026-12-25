@@ -1,0 +1,594 @@
+{
+  "title": "Block 1.2 Midterm Exam (Cases 1-6)",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Case 1 • Lung Development",
+      "q": "Bas was born at 27 weeks after 3 weeks of leakage of amniotic fluid. Which lung complication can prolonged loss of amniotic fluid cause?",
+      "options": [
+        "Congenital diaphragmatic hernia",
+        "Tracheo-oesophageal fistula",
+        "Congenital lobar emphysema",
+        "Pulmonary hypoplasia",
+        "Pulmonary agenesis from absent bronchial buds only"
+      ],
+      "ans": 3,
+      "exp": "Amniotic fluid is important for lung growth. Lung development proceeds through pseudoglandular, canalicular and saccular phases (then alveolar), and fetal lung fluid is part of normal development."
+    },
+    {
+      "id": 2,
+      "category": "Case 1 • Surfactant & Laplace's Law",
+      "q": "According to Laplace's law (P = 2T/r), small alveoli would tend to empty into large ones. How does surfactant prevent this?",
+      "options": [
+        "It raises surface tension in small alveoli",
+        "It increases the alveolar radius",
+        "It lowers surface tension, more so in smaller alveoli where its molecules are closer together, preventing collapse",
+        "It binds oxygen at the alveolar surface",
+        "It thickens the alveolar wall"
+      ],
+      "ans": 2,
+      "exp": "Surfactant (phospholipids and proteins, made by type II pneumocytes from about week 22 and fully functional at term) forms a film that reduces surface tension and stabilises alveoli."
+    },
+    {
+      "id": 3,
+      "category": "Case 1 • Neonatal Adaptation",
+      "q": "Bas's chest X-ray shows poor aeration and an ill-defined heart outline (hyaline membrane disease). What is the principal cause and treatment?",
+      "options": [
+        "Bacterial pneumonia; antibiotics alone",
+        "Structural immaturity with insufficient surfactant and delayed lung fluid resorption; exogenous surfactant plus respiratory support",
+        "Meconium aspiration; steroids",
+        "Pneumothorax; chest drain only",
+        "Heart failure from a patent ductus arteriosus; diuretics"
+      ],
+      "ans": 1,
+      "exp": "Neonatal respiratory distress syndrome is due to surfactant deficiency and immature lungs; after surfactant, oxygen need and ventilator pressures fall."
+    },
+    {
+      "id": 4,
+      "category": "Case 1 • Neonatal Adaptation",
+      "q": "Which changes close the foramen ovale and the ductus arteriosus after birth?",
+      "options": [
+        "Falling left atrial pressure closes the foramen ovale; falling PO2 closes the ductus",
+        "Rising left atrial pressure with falling right atrial pressure closes the foramen ovale; rising PO2 (and loss of prostaglandin-mediated relaxation) constricts the ductus arteriosus",
+        "Rising right atrial pressure closes the foramen ovale; rising pulmonary pressure closes the ductus",
+        "Prostaglandin infusion closes the ductus",
+        "Both remain open until the age of one year"
+      ],
+      "ans": 1,
+      "exp": "Lung expansion raises pulmonary blood flow and venous return to the left atrium, lowers pulmonary resistance, and the loss of the placenta raises systemic resistance, reversing flow through the ductus."
+    },
+    {
+      "id": 5,
+      "category": "Case 1 • First Breaths",
+      "q": "Niklas shows irregular breathing and blue extremities at birth that resolve when he cries. Which stimuli drive the first breaths?",
+      "options": [
+        "Rise in PO2 and pH",
+        "Placental hormones",
+        "Surfactant release only",
+        "Fall in temperature and rise in PCO2 (with tactile stimulation) stimulating the respiratory centre",
+        "Fall in PCO2"
+      ],
+      "ans": 3,
+      "exp": "The first breaths require high effort because the alveoli are filled with fluid; once opened they stay open due to surfactant."
+    },
+    {
+      "id": 6,
+      "category": "Case 1 • Neonatal Jaundice",
+      "q": "At 48 hours Niklas is jaundiced with a serum bilirubin of 128 micromol/L. Why is this considered physiological, and no phototherapy is needed?",
+      "options": [
+        "Newborns have high haemoglobin and accelerated breakdown of fetal red cells (HbF supplies about 80% of bilirubin); the level is below the phototherapy threshold (about 260 micromol/L at 2 days)",
+        "Haemolytic disease of the newborn requiring exchange transfusion",
+        "Biliary obstruction requiring surgery",
+        "Fetal haemoglobin has a lower O2 affinity than adult haemoglobin",
+        "Bilirubin is produced only by the placenta"
+      ],
+      "ans": 0,
+      "exp": "Hyperbilirubinaemia is treated with phototherapy first, with exchange transfusion in more severe cases (above about 430 micromol/L at 2 days)."
+    },
+    {
+      "id": 7,
+      "category": "Case 1 • Fetal Circulation",
+      "q": "Which pathway describes oxygen-rich blood in the fetus before birth?",
+      "options": [
+        "Umbilical artery, liver, inferior vena cava, pulmonary artery",
+        "Umbilical vein, ductus venosus (bypassing the liver), inferior vena cava, right atrium, foramen ovale, left atrium, left ventricle, aorta (heart and brain)",
+        "Umbilical vein, liver only, pulmonary artery, lungs",
+        "Umbilical vein, right ventricle, pulmonary trunk, lungs",
+        "Umbilical vein, inferior vena cava, right ventricle, ductus arteriosus, descending aorta only"
+      ],
+      "ans": 1,
+      "exp": "The ductus arteriosus takes blood from the pulmonary trunk to the descending aorta. HbF has a higher O2 affinity, so full saturation is achieved at low PO2."
+    },
+    {
+      "id": 8,
+      "category": "Case 2 • Heart Sounds",
+      "q": "During Tom's sports examination, the cardiologist explains the second heart sound (S2). Which event produces S2?",
+      "options": [
+        "Closure of the mitral and tricuspid valves at the start of ventricular systole",
+        "Closure of the aortic and pulmonary (semilunar) valves at the end of ventricular ejection",
+        "Opening of the atrioventricular valves during rapid filling",
+        "Atrial contraction against closed atrioventricular valves",
+        "Opening of the semilunar valves at the start of ejection"
+      ],
+      "ans": 1,
+      "exp": "S1 is produced by closure of the AV valves (mitral/tricuspid), S2 by closure of the semilunar valves (aortic/pulmonary)."
+    },
+    {
+      "id": 9,
+      "category": "Case 2 • Cardiac Cycle",
+      "q": "On Tom's Wiggers diagram, which phase of the cardiac cycle has all four valves closed, with left ventricular pressure rising rapidly at constant volume?",
+      "options": [
+        "Isovolumetric contraction",
+        "Rapid ejection",
+        "Isovolumetric relaxation",
+        "Rapid ventricular filling",
+        "Atrial systole"
+      ],
+      "ans": 0,
+      "exp": "The cycle: atrial systole, isovolumetric contraction, rapid and slow ejection, isovolumetric relaxation, rapid and slow filling. Pressure rises at constant volume only when both inlet and outlet valves are closed."
+    },
+    {
+      "id": 10,
+      "category": "Case 2 • Haemodynamics",
+      "q": "While climbing a hill, Tom's cardiac output doubles while his systemic vascular resistance falls to one half because of vasodilation in the leg muscles. If central venous pressure is about 0 mmHg, what happens to mean arterial pressure (MAP)?",
+      "options": [
+        "It doubles",
+        "It remains essentially unchanged",
+        "It halves",
+        "It quadruples",
+        "It falls to a quarter"
+      ],
+      "ans": 1,
+      "exp": "MAP is approximately CO x SVR. If CO and SVR change reciprocally and proportionately, MAP does not change."
+    },
+    {
+      "id": 11,
+      "category": "Case 2 • Poiseuille's Law",
+      "q": "Atherosclerosis halves the radius of a coronary artery segment. If length, blood viscosity and pressure difference are unchanged, by what factor does flow change?",
+      "options": [
+        "It falls to one half",
+        "It falls to one quarter",
+        "It falls to one eighth",
+        "It increases fourfold",
+        "It falls to one sixteenth of the original"
+      ],
+      "ans": 4,
+      "exp": "Poiseuille: resistance is proportional to length and viscosity and inversely proportional to radius to the fourth power; flow = pressure difference / resistance. Halving r increases resistance 16-fold."
+    },
+    {
+      "id": 12,
+      "category": "Case 2 • Blood Vessels",
+      "q": "Which vessels are the main resistance vessels, richly innervated by sympathetic adrenergic nerves and regulating arterial pressure and organ blood flow?",
+      "options": [
+        "The aorta and large elastic arteries",
+        "Capillaries",
+        "Venules and veins",
+        "Small arteries and arterioles",
+        "The venae cavae"
+      ],
+      "ans": 3,
+      "exp": "Small arteries and arterioles regulate pressure and flow. The aorta dampens pulsatile pressure (compliance), capillaries exchange, and veins are the capacitance vessels holding most of the blood volume."
+    },
+    {
+      "id": 13,
+      "category": "Case 2 • Local Perfusion",
+      "q": "During exercise Tom's leg muscles receive a much higher blood flow even though sympathetic noradrenaline is high. Which mechanism explains the local increase in perfusion?",
+      "options": [
+        "Noradrenaline dilates all muscle arterioles through alpha receptors",
+        "Reduced cardiac output redistributes blood to muscle",
+        "Constriction of the muscle arterioles raises flow",
+        "Decreased blood viscosity alone",
+        "Accumulating metabolites (lactic acid, ADP, CO2) and low PO2 cause local arteriolar vasodilation"
+      ],
+      "ans": 4,
+      "exp": "Local factors (metabolic products, low PO2) dominate and adapt perfusion to metabolic demand, producing vasodilation (coronary flow also rises about fivefold)."
+    },
+    {
+      "id": 14,
+      "category": "Case 2 • Coronary Anatomy",
+      "q": "A surgeon discusses the topography of the coronary arteries. Which artery runs in the anterior interventricular groove and supplies the anterior left ventricular wall and the anterior part of the septum?",
+      "options": [
+        "Right coronary artery",
+        "Left circumflex artery",
+        "Left anterior descending (anterior interventricular) artery",
+        "Posterior interventricular artery",
+        "Right marginal artery"
+      ],
+      "ans": 2,
+      "exp": "The LAD is a branch of the left coronary artery running in the anterior interventricular groove; the right coronary artery supplies the right atrium and ventricle and, usually, the posterior interventricular branch."
+    },
+    {
+      "id": 15,
+      "category": "Case 3 • Spirometry",
+      "q": "Bèr's spirometry shows FEV1 71% of predicted, FVC 86%, and FEV1/FVC 64% (lower limit of normal 76%). After a bronchodilator FEV1 rises by 23%. What is the interpretation?",
+      "options": [
+        "Obstructive pattern with significant bronchodilator reversibility",
+        "Restrictive pattern with a normal FEV1/FVC ratio",
+        "Normal spirometry",
+        "Fixed obstruction without reversibility",
+        "Mixed obstructive-restrictive pattern with no reversibility"
+      ],
+      "ans": 0,
+      "exp": "A reduced FEV1/FVC is the primary characteristic of obstruction. An improvement of more than 12% after a bronchodilator is relevant reversibility, as in asthma."
+    },
+    {
+      "id": 16,
+      "category": "Case 3 • Spirometry Reference",
+      "q": "Why are Bèr's spirometry results compared with predicted values?",
+      "options": [
+        "All healthy individuals have identical lung volumes",
+        "Predicted values are the maximum a person can achieve",
+        "Lung volumes are anatomical characteristics that depend on height, age and sex; a value below the lower limit of normal has less than 5% chance of being normal",
+        "Predicted values are calculated from body weight only",
+        "The lower limit of normal is the value below which every asthma patient falls"
+      ],
+      "ans": 2,
+      "exp": "Predicted values are the means of a reference population with the same characteristics; the 90% interval defines the lower limit of normal (LLN)."
+    },
+    {
+      "id": 17,
+      "category": "Case 3 • Airway Control",
+      "q": "Which statement correctly describes autonomic control of bronchial diameter?",
+      "options": [
+        "Vagal acetylcholine acting on muscarinic receptors constricts the bronchi, whereas circulating adrenaline acting on beta-2 receptors dilates them",
+        "Sympathetic activation constricts the bronchi through muscarinic receptors",
+        "Vagal activity dilates the bronchi through beta-2 receptors",
+        "Adrenaline constricts the bronchi through alpha-1 receptors",
+        "Parasympathetic activity has no influence on airway smooth muscle"
+      ],
+      "ans": 0,
+      "exp": "Parasympathetic (vagus) activity causes bronchoconstriction; sympathetic effects arise from circulating adrenaline binding to beta-2 receptors. Histamine and leukotrienes can also constrict the bronchi."
+    },
+    {
+      "id": 18,
+      "category": "Case 3 • Breathing Mechanics",
+      "q": "Bèr breathes rapidly using his accessory breathing muscles. Which muscles are accessory muscles of inspiration?",
+      "options": [
+        "Diaphragm and external intercostal muscles",
+        "Internal intercostal and abdominal muscles",
+        "Rectus abdominis and oblique muscles",
+        "Latissimus dorsi only",
+        "Sternocleidomastoid, scalene and pectoral muscles"
+      ],
+      "ans": 4,
+      "exp": "Quiet inspiration uses the diaphragm (abdominal breathing) and external and parasternal intercostals (thoracic breathing); quiet expiration is passive. Deep inspiration recruits accessory muscles."
+    },
+    {
+      "id": 19,
+      "category": "Case 3 • Asthma Pathology",
+      "q": "Which statement about the airway epithelium is correct regarding airway narrowing in asthma?",
+      "options": [
+        "Type II pneumocytes produce the mucus in the bronchi",
+        "Ciliated cells are the main producers of mucus",
+        "Type I pneumocytes secrete mucus",
+        "Goblet cells and submucosal mucous glands produce mucus that, with smooth muscle contraction, narrows the airway",
+        "Alveolar macrophages secrete mucus"
+      ],
+      "ans": 3,
+      "exp": "Airways constrict through contraction of smooth muscle cells and through mucus produced by goblet cells and mucous glands. Ciliated cells move mucus; type II pneumocytes produce surfactant."
+    },
+    {
+      "id": 20,
+      "category": "Case 3 • Breathing Mechanics",
+      "q": "During his attack, Bèr's skin between the ribs is pulled inward during inspiration. What is the explanation?",
+      "options": [
+        "Positive pleural pressure during inspiration",
+        "Weakness of the diaphragm",
+        "High airway resistance requires strongly negative (subatmospheric) pleural pressure during inspiration, drawing soft tissue inward",
+        "Increased lung compliance",
+        "Accumulation of fluid in the pleural space"
+      ],
+      "ans": 2,
+      "exp": "Because the thorax must generate strongly negative pressure to overcome airway resistance, the skin retracts on inspiration (the straw demonstration)."
+    },
+    {
+      "id": 21,
+      "category": "Case 3 • Lung Anatomy",
+      "q": "Which anatomical statement about the lungs and airways is correct?",
+      "options": [
+        "The right main bronchus is shorter, wider and more vertical than the left, and the right lung has three lobes",
+        "The left lung has three lobes",
+        "The left main bronchus is wider than the right",
+        "Both lungs have three lobes",
+        "The right lung has two lobes"
+      ],
+      "ans": 0,
+      "exp": "Right lung: upper, middle and lower lobes; left lung: two lobes. The airways branch dichotomously, with the conducting zone comprising the first generations."
+    },
+    {
+      "id": 22,
+      "category": "Case 4 • Acid-Base Balance",
+      "q": "A pale vegetarian woman has Hb 5.0 mmol/L, MCV 110 fl, pH 7.25, PCO2 3.3 kPa, HCO3- 13 mmol/L, lactate 5.3 mmol/L, PO2 14 kPa, SO2 97%. Which acid-base disorder is present?",
+      "options": [
+        "Acute respiratory acidosis",
+        "Acute respiratory alkalosis",
+        "Partially compensated metabolic (lactic) acidosis",
+        "Compensated respiratory alkalosis",
+        "Metabolic alkalosis"
+      ],
+      "ans": 2,
+      "exp": "Low pH with low HCO3- and raised lactate is metabolic acidosis; the low PCO2 reflects respiratory compensation. Anaemia reduces oxygen transport, causing anaerobic metabolism and lactate production."
+    },
+    {
+      "id": 23,
+      "category": "Case 4 • Oxygenation",
+      "q": "Despite severe anaemia, her arterial PO2 is 14 kPa and saturation is 97%. Why?",
+      "options": [
+        "Anaemia raises the solubility of oxygen in plasma",
+        "Gas exchange in the lungs is normal; the available haemoglobin is saturated, and hyperventilation even raises alveolar PO2",
+        "Lactic acid increases haemoglobin oxygen affinity",
+        "There is a pulmonary shunt",
+        "Low haemoglobin increases the alveolar PO2 by reducing O2 uptake only"
+      ],
+      "ans": 1,
+      "exp": "PO2 depends on lung gas exchange, and saturation refers to occupied binding sites; the oxygen content is low because of the low Hb. Deep breathing raises alveolar PO2."
+    },
+    {
+      "id": 24,
+      "category": "Case 4 • Control of Breathing",
+      "q": "Which mechanism explains her deep and rapid breathing?",
+      "options": [
+        "Low pH (high [H+]) stimulates the peripheral chemoreceptors (carotid bodies via the glossopharyngeal nerve, aortic bodies via the vagus nerve)",
+        "H+ crosses the blood-brain barrier and stimulates the central chemoreceptors directly",
+        "Arterial PO2 below 8 kPa stimulates the carotid bodies",
+        "Stretch receptors in the lung",
+        "Raised arterial PCO2 stimulates the medullary respiratory neurons"
+      ],
+      "ans": 0,
+      "exp": "Her PO2 is not low and PCO2 is reduced; the acidaemia stimulates the peripheral chemoreceptors."
+    },
+    {
+      "id": 25,
+      "category": "Case 4 • Acid-Base Compensation",
+      "q": "Why does hyperventilation not fully normalise the pH in metabolic acidosis?",
+      "options": [
+        "The kidneys block respiratory compensation",
+        "The fall in PCO2 inhibits the central chemoreceptors and limits further ventilation, so compensation is always partial",
+        "Haemoglobin buffers all of the excess H+",
+        "Peripheral chemoreceptors stop responding at pH 7.25",
+        "The respiratory centre cannot respond to pH"
+      ],
+      "ans": 1,
+      "exp": "Ventilation can never increase enough to restore a normal pH, because the respiratory centre 'chooses' a solution in which neither pH nor PCO2 drops too far."
+    },
+    {
+      "id": 26,
+      "category": "Case 4 • Acid-Base Balance",
+      "q": "Mr P, who has panic attacks, has pH 7.49, PCO2 4.0 kPa, PO2 13.8 kPa and HCO3- 21.9 mmol/L. What is the diagnosis?",
+      "options": [
+        "Metabolic alkalosis",
+        "Acute respiratory acidosis",
+        "Compensated respiratory acidosis",
+        "Metabolic acidosis",
+        "Acute respiratory alkalosis due to hyperventilation"
+      ],
+      "ans": 4,
+      "exp": "Hyperventilation lowers PCO2, raising pH; HCO3- falls slightly. Alveolar and arterial PO2 may rise slightly."
+    },
+    {
+      "id": 27,
+      "category": "Case 4 • Acid-Base Balance",
+      "q": "Mr S, a long-term smoker with COPD, has pH 7.40, PCO2 7.8 kPa, PO2 7.9 kPa and HCO3- 34.8 mmol/L. What does this represent?",
+      "options": [
+        "Acute respiratory acidosis",
+        "Metabolic alkalosis with respiratory compensation",
+        "A normal blood gas for his age",
+        "Compensated (chronic) respiratory acidosis, with renal generation of HCO3- over days",
+        "Compensated metabolic acidosis"
+      ],
+      "ans": 3,
+      "exp": "Chronic hypoventilation raises PCO2; the kidneys retain HCO3- (takes a few days) and normalise the pH. PO2 and saturation are decreased."
+    },
+    {
+      "id": 28,
+      "category": "Case 4 • Chemoreceptors",
+      "q": "Which statement about the chemoreceptors that regulate breathing is correct?",
+      "options": [
+        "Central chemoreceptors respond to H+ crossing the blood-brain barrier freely",
+        "Central chemoreceptors respond to arterial PCO2 (CO2 crosses the blood-brain barrier and lowers brain fluid pH), whereas only the peripheral chemoreceptors sense PO2",
+        "Central chemoreceptors are the main PO2 sensors",
+        "Peripheral chemoreceptors are located in the medulla",
+        "Peripheral chemoreceptors respond to PO2 only"
+      ],
+      "ans": 1,
+      "exp": "H+ ions hardly cross the blood-brain barrier, whereas CO2 diffuses easily. The respiratory pacemaker is in the ventral respiratory group (pre-Botzinger complex). The bicarbonate buffer is the most important blood buffer."
+    },
+    {
+      "id": 29,
+      "category": "Case 5 • Pleura & Procedures",
+      "q": "A thoracic drain is placed for Mustafa's left pneumothorax. Which site and technique are correct?",
+      "options": [
+        "8th intercostal space in the posterior axillary line, along the lower rib border",
+        "Over the lower border of the rib in the mid-axillary line",
+        "5th-6th intercostal space in the mid-axillary line (safe triangle), passing over the upper border of the rib to avoid the neurovascular bundle",
+        "Subxiphoid approach",
+        "Directly through the sternum"
+      ],
+      "ans": 2,
+      "exp": "The intercostal vessels and nerve run along the inferior border of each rib, so the needle or tube passes just above the rib below."
+    },
+    {
+      "id": 30,
+      "category": "Case 5 • Pleural Fluid",
+      "q": "Which statement about pleural fluid is correct?",
+      "options": [
+        "The visceral pleura produces most of the fluid",
+        "Several hundred millilitres are present per lung",
+        "It is produced at the base and absorbed at the apex",
+        "It is produced by alveolar cells",
+        "About 2 mL per lung is produced by the parietal pleura, especially apically, and is absorbed mainly in the basal parietal pleura via capillaries and lymphatics"
+      ],
+      "ans": 4,
+      "exp": "The pleural fluid film lubricates and transmits pressure. Pleural pressure differs between apex and base because of gravity."
+    },
+    {
+      "id": 31,
+      "category": "Case 5 • Pneumothorax Mechanics",
+      "q": "Normally the lung tends to collapse and the chest wall tends to expand, held together by subatmospheric pleural pressure. What happens on the affected side in pneumothorax?",
+      "options": [
+        "Both the lung and chest wall collapse inward",
+        "The lung over-expands",
+        "The lung recoils to its resting (almost collapsed) volume and the chest wall springs outward to its resting position (about 75% of VC)",
+        "The chest wall moves inward and the lung outward",
+        "No change in volumes occurs"
+      ],
+      "ans": 2,
+      "exp": "Air in the pleural space breaks the connection between lung and chest wall, so each returns to its own resting volume; the affected side moves less."
+    },
+    {
+      "id": 32,
+      "category": "Case 5 • Lung Compliance",
+      "q": "Compliance is defined as the change in volume per unit change in pressure. Which statement is correct?",
+      "options": [
+        "Fibrotic lung has high compliance and emphysematous lung has low compliance",
+        "Compliance is independent of lung elasticity",
+        "Emphysematous lung has high compliance, whereas fibrotic lung has low compliance",
+        "A high compliance means a high airway resistance",
+        "Compliance equals change in pressure divided by change in volume"
+      ],
+      "ans": 2,
+      "exp": "In a stiff lung a large pressure is needed for the same volume change (low C); in a weak lung little pressure is needed (high C). Airway resistance follows R = 8 l eta / (pi r^4)."
+    },
+    {
+      "id": 33,
+      "category": "Case 5 • Tension Pneumothorax",
+      "q": "After Mustafa's pneumothorax, a different patient has a deviated mediastinum (heart shifted away), hypotension and tachycardia. What does this indicate and what is the immediate step?",
+      "options": [
+        "Simple pneumothorax requiring observation only",
+        "Pulmonary embolism requiring heparin",
+        "Pleural effusion requiring diuretics",
+        "Atelectasis requiring bronchoscopy",
+        "Tension pneumothorax (one-way valve) requiring rapid needle decompression"
+      ],
+      "ans": 4,
+      "exp": "In tension pneumothorax the hole acts as a valve, pressure builds up and pushes the heart and mediastinum; it is life threatening when haemodynamically unstable."
+    },
+    {
+      "id": 34,
+      "category": "Case 5 • Pneumothorax Physiology",
+      "q": "Mustafa's blood gas after complete lung collapse is only mildly abnormal. Why?",
+      "options": [
+        "The collapsed lung continues normal gas exchange",
+        "A single lung easily provides resting ventilation (about 6 L/min), and hypoxic vasoconstriction in the collapsed lung limits shunt flow",
+        "Air in the pleural space delivers oxygen to the blood",
+        "The pleura clears CO2",
+        "Chest wall muscles fully compensate"
+      ],
+      "ans": 1,
+      "exp": "Maximum ventilation can be about 120 L/min with both lungs and about half with one. Low PO2 in the collapsed lung constricts the arterioles, reducing blood flow to it."
+    },
+    {
+      "id": 35,
+      "category": "Case 5 • Risk Factors",
+      "q": "Which person is at the highest risk of spontaneous pneumothorax?",
+      "options": [
+        "An obese elderly non-smoking woman",
+        "A short, stocky, middle-aged non-smoking woman",
+        "A school-age girl of normal build",
+        "An elderly stout woman who has never smoked",
+        "A tall, thin, young male smoker"
+      ],
+      "ans": 4,
+      "exp": "Risk factors include male sex, young age, tall thin stature, smoking, blebs, large pressure differences (diving, flying), previous pneumothorax and certain lung diseases."
+    },
+    {
+      "id": 36,
+      "category": "Case 6 • Altitude Physiology",
+      "q": "At the summit of Pike's Peak the barometric pressure is 60 kPa. What is the PO2 of humidified inspired air in the trachea (water vapour pressure 6 kPa, FiO2 21%)?",
+      "options": [
+        "About 11.3 kPa",
+        "About 12.6 kPa",
+        "About 21 kPa",
+        "About 7.5 kPa",
+        "About 6.3 kPa"
+      ],
+      "ans": 0,
+      "exp": "PIO2 = (60 - 6) x 0.21 = 11.3 kPa; ignoring water vapour gives 12.6 kPa. The alveolar PO2 is lower still (about 7.5 kPa)."
+    },
+    {
+      "id": 37,
+      "category": "Case 6 • Altitude Acclimatisation",
+      "q": "Harry and Larry hyperventilate at altitude. Which statement is correct?",
+      "options": [
+        "The hypoxic drive begins at 13 kPa and is not limited",
+        "Central chemoreceptors sense PO2",
+        "Renal compensation occurs within minutes",
+        "Hyperventilation raises PCO2 at altitude",
+        "Hypoxic drive begins when arterial PO2 falls below about 8 kPa, but low PCO2 and [H+] limit the rise; renal HCO3- excretion over days releases the inhibition so ventilation increases further"
+      ],
+      "ans": 4,
+      "exp": "Initially ventilation rises only about 1.65 times; after the kidneys restore pH within days, ventilation can reach up to about 5 times normal."
+    },
+    {
+      "id": 38,
+      "category": "Case 6 • Gas Diffusion",
+      "q": "The pressure gradient for O2 across the alveolocapillary membrane (about 7 kPa) is much larger than for CO2 (about 0.5 kPa), yet CO2 diffuses faster. Why?",
+      "options": [
+        "CO2 is a much lighter molecule",
+        "The membrane is thinner for CO2",
+        "CO2 is actively transported",
+        "CO2 is about 20 times more soluble than O2, which is the dominant factor",
+        "CO2 is bound to haemoglobin during diffusion"
+      ],
+      "ans": 3,
+      "exp": "Diffusion rate depends on area, thickness, solubility, the square root of molecular mass and the pressure difference; you die from oxygen deficit, not CO2 surplus."
+    },
+    {
+      "id": 39,
+      "category": "Case 6 • Gas Exchange Barrier",
+      "q": "Which is the correct sequence of structures crossed by oxygen from alveolar air to blood?",
+      "options": [
+        "Surfactant and fluid film, type I pneumocyte, fused basement membrane, capillary endothelial cell",
+        "Capillary endothelium, basement membrane, type II pneumocyte, surfactant",
+        "Type II pneumocyte, fibroblast layer, smooth muscle, endothelium",
+        "Mucus layer, ciliated epithelium, cartilage, endothelium",
+        "Alveolar macrophage, type II pneumocyte, elastic lamina, endothelium"
+      ],
+      "ans": 0,
+      "exp": "The alveolocapillary membrane is extremely thin; type II pneumocytes (surfactant-producing cells) and macrophages are also found in the alveolus but are not part of the thin diffusion barrier."
+    },
+    {
+      "id": 40,
+      "category": "Case 6 • Pulmonary Circulation",
+      "q": "At the summit all alveoli have a low PO2. What is the effect on the pulmonary circulation?",
+      "options": [
+        "Pulmonary arterioles dilate, lowering pulmonary pressure",
+        "Pulmonary vessels are insensitive to oxygen",
+        "Only systemic arterioles constrict",
+        "Generalised pulmonary arteriolar constriction raises pulmonary vascular resistance and arterial pressure, promoting fluid leak into the interstitium",
+        "Pulmonary capillary pressure falls"
+      ],
+      "ans": 3,
+      "exp": "Hypoxic vasoconstriction normally diverts blood from poorly ventilated alveoli; when widespread it raises pulmonary arterial and capillary pressure, increasing leak across the Starling forces."
+    },
+    {
+      "id": 41,
+      "category": "Case 6 • Oxygen Transport",
+      "q": "Which conditions shift the oxyhaemoglobin dissociation curve to the right, favouring O2 release in exercising muscle?",
+      "options": [
+        "Decreased PCO2, increased pH and decreased temperature",
+        "Increased pH and decreased 2,3-DPG",
+        "Fetal haemoglobin only",
+        "Increased PCO2, increased [H+], increased temperature and increased 2,3-DPG",
+        "Increased PO2 alone"
+      ],
+      "ans": 3,
+      "exp": "Bohr effect: high CO2 and H+ in tissue reduce O2 affinity. A leftward shift occurs with low [H+], low PCO2, low temperature and low 2,3-DPG. The Haldane effect: oxygenated Hb releases CO2 and H+."
+    },
+    {
+      "id": 42,
+      "category": "Case 6 • 2,3-DPG",
+      "q": "After a few days at altitude 2,3-DPG rises. What is the consequence?",
+      "options": [
+        "Left shift improving loading in the lungs",
+        "No effect on haemoglobin affinity",
+        "A fall in 2,3-DPG concentration",
+        "Right shift of the curve: better O2 unloading in tissues but poorer loading in the lungs, so the benefit is debatable",
+        "A direct rise in haemoglobin concentration"
+      ],
+      "ans": 3,
+      "exp": "2,3-DPG is formed from a glycolysis intermediate and rises with hypoxia; it lowers O2 affinity. No change occurs in the lung."
+    }
+  ]
+}
