@@ -1,0 +1,594 @@
+{
+  "title": "Block 2.2 Final Exam (Cases 7-12)",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Case 7 • Neonatal Transition",
+      "q": "At 1 minute, a newborn is blue and cries weakly; the midwife assigns an Apgar score of 7. Which five parameters make up the Apgar score?",
+      "options": [
+        "Colour, heart rate, temperature, birth weight, cry",
+        "Heart rate, blood pressure, respiratory rate, oxygen saturation, temperature",
+        "Colour, cord pH, heart rate, muscle tone, gestational age",
+        "Respiration, pupil reaction, blood glucose, muscle tone, colour",
+        "Colour, heart rate, reflex irritability, muscle tone, respiratory effort"
+      ],
+      "ans": 4,
+      "exp": "Apgar: Appearance (colour), Pulse, Grimace (reflex irritability), Activity (tone), Respiration, scored at 1 and 5 minutes."
+    },
+    {
+      "id": 2,
+      "category": "Case 7 • Neonatal Transition",
+      "q": "Which mechanism accounts for most of the clearance of fetal lung fluid at birth?",
+      "options": [
+        "Squeezing of the chest in the birth canal removes nearly all of the fluid",
+        "Evaporation of the fluid after the first breath",
+        "During labour, stress hormones (adrenaline, vasopressin) activate apical sodium channels of alveolar cells, so fluid is absorbed into the pulmonary vessels and lymphatics",
+        "Drainage of the fluid through the trachea only",
+        "Absorption starts only after cord clamping"
+      ],
+      "ans": 2,
+      "exp": "Squeezing in the birth canal accounts for only part of clearance. The main part occurs during contractions via Na+ channel-driven absorption; air and the first breaths accelerate removal of the remainder."
+    },
+    {
+      "id": 3,
+      "category": "Case 7 • Respiratory Distress",
+      "q": "A preterm infant born at 28 weeks develops grunting, tachypnoea and chest retractions with a ground-glass chest X-ray. Which substance is deficient?",
+      "options": [
+        "Fetal haemoglobin",
+        "Surfactant (phospholipids and proteins that reduce alveolar surface tension)",
+        "Pulmonary lymph fluid",
+        "Prostaglandin E",
+        "Alpha-1 antitrypsin"
+      ],
+      "ans": 1,
+      "exp": "Surfactant production starts around week 22 but is fully functional only at term. It prevents alveolar collapse at end-expiration and helps establish functional residual capacity."
+    },
+    {
+      "id": 4,
+      "category": "Case 7 • Neonatal Transition",
+      "q": "Which sequence explains closure of the foramen ovale after birth?",
+      "options": [
+        "A fall in left atrial pressure after the first breath",
+        "A rise in pulmonary vascular resistance after birth",
+        "An infusion of prostaglandin E1",
+        "Lung expansion lowers pulmonary vascular resistance and raises pulmonary blood flow and venous return to the left atrium, while systemic resistance rises after cord clamping, so left atrial pressure exceeds right atrial pressure",
+        "A rise in right atrial pressure after cord clamping"
+      ],
+      "ans": 3,
+      "exp": "Ventilation, higher pO2 and lower pCO2 reduce pulmonary resistance; loss of the low-resistance placenta raises systemic resistance, reversing the right-to-left shunts. A rising pO2 also closes the ductus arteriosus (the transient murmur heard in the case)."
+    },
+    {
+      "id": 5,
+      "category": "Case 7 • Perinatal Asphyxia",
+      "q": "A term baby has Apgar scores of 3 and 5, an umbilical arterial pH of 7.03 and a pO2 of 1.9 kPa. Which statement is correct?",
+      "options": [
+        "These are normal values after a vaginal delivery",
+        "They indicate maternal sedation only",
+        "Blood flow is redistributed towards the skin and gut",
+        "Hypothermia is contraindicated in asphyxia",
+        "This indicates significant perinatal asphyxia; blood flow is redistributed towards the brain and heart, and therapeutic hypothermia can improve neurological outcome in moderate-severe cases"
+      ],
+      "ans": 4,
+      "exp": "During asphyxia hypoxia and acidosis raise pulmonary resistance, the circulation reverts towards the fetal pattern and vital organs are preferentially perfused. Primary apnoea is followed by gasping and secondary apnoea."
+    },
+    {
+      "id": 6,
+      "category": "Case 7 • Puerperium",
+      "q": "A woman 5 days after vaginal delivery has fever, lower abdominal pain, a tender boggy uterus and foul-smelling lochia. Which complication is most likely?",
+      "options": [
+        "Mastitis",
+        "Postnatal depression",
+        "Deep vein thrombosis",
+        "Normal puerperium",
+        "Endometritis"
+      ],
+      "ans": 4,
+      "exp": "Puerperal complications in order of frequency: endometritis, mastitis, postnatal depression, and less commonly DVT. The puerperium lasts about 6 weeks."
+    },
+    {
+      "id": 7,
+      "category": "Case 7 • Neonatal Screening",
+      "q": "What is the purpose of the heel prick test performed in the first days of life?",
+      "options": [
+        "To grade the severity of birth asphyxia",
+        "To screen for severe treatable disorders (e.g., PKU, congenital hypothyroidism, cystic fibrosis, sickle cell disease) so that early treatment can prevent damage",
+        "To diagnose congenital heart defects",
+        "To determine the baby's blood group incompatibility only",
+        "To measure neonatal bilirubin only"
+      ],
+      "ans": 1,
+      "exp": "Heel prick blood spot screening detects metabolic, endocrine and haematological disorders early. Abnormal results lead to confirmatory testing and early treatment."
+    },
+    {
+      "id": 8,
+      "category": "Case 8 • Child Development",
+      "q": "What does the Van Wiechen developmental schedule describe?",
+      "options": [
+        "The IQ distribution of the population",
+        "The ages by which 95% of healthy children have reached particular developmental milestones",
+        "Growth percentile curves",
+        "The vaccination schedule",
+        "Diagnostic criteria for cerebral palsy"
+      ],
+      "ans": 1,
+      "exp": "The schedule gives limits within which 95% of healthy children reach milestones and is used at Child Health Centres."
+    },
+    {
+      "id": 9,
+      "category": "Case 8 • Child Development",
+      "q": "Which list correctly names the developmental domains assessed in children?",
+      "options": [
+        "Growth, vision, hearing, dentition, and puberty",
+        "Motor, sensory, endocrine, immune, and renal",
+        "Gross motor, fine motor, speech and language, cognitive, and social-emotional",
+        "Reflexes, tone, posture, gait, and balance only",
+        "IQ, EQ, memory, attention, and mood"
+      ],
+      "ans": 2,
+      "exp": "Development is assessed per domain; delay in one domain should prompt checking the others and related functions (e.g., hearing for speech, vision for movement)."
+    },
+    {
+      "id": 10,
+      "category": "Case 8 • Cerebral Palsy",
+      "q": "A paediatric neurologist defines cerebral palsy to Jessica's parents. Which statement is correct?",
+      "options": [
+        "A permanent, non-progressive central motor disorder of tone, posture and movement caused by abnormality of the developing fetal or infant brain",
+        "A progressive degeneration of motor neurons",
+        "A disorder of peripheral nerves",
+        "A primary disease of muscle fibres",
+        "A psychiatric disorder caused by parenting"
+      ],
+      "ans": 0,
+      "exp": "The brain lesion is not progressive, although the clinical expression changes as the brain matures. Associated problems include intellectual disability, seizures, and communication and sensory impairments."
+    },
+    {
+      "id": 11,
+      "category": "Case 8 • Cerebral Palsy",
+      "q": "Jessica had Apgar scores of 3 and 5, an umbilical arterial pH of 7.03, and needed oxygen after birth. She now has delayed motor milestones. What is the most likely underlying cause of her motor disorder?",
+      "options": [
+        "Spinal muscular atrophy",
+        "Congenital myopathy",
+        "Nutritional rickets",
+        "Hypoxic-ischaemic brain injury from perinatal asphyxia",
+        "Congenital hypothyroidism"
+      ],
+      "ans": 3,
+      "exp": "Cerebral palsy is most often due to perinatal asphyxia (hypoxia) or genetic factors."
+    },
+    {
+      "id": 12,
+      "category": "Case 8 • Cerebral Palsy",
+      "q": "At 3.5 years, Jessica has a stiff gait and falls often, weak trunk muscles and increased tone in the legs, with normal hand fine motor function. Which finding is typical of her condition?",
+      "options": [
+        "Generalised flaccid weakness with absent reflexes",
+        "Muscle fasciculations",
+        "Progressive loss of previously acquired skills",
+        "Hypertonia of the arms only with a normal gait",
+        "Axial hypotonia with hypertonia (spasticity) of the limbs"
+      ],
+      "ans": 4,
+      "exp": "A discrepancy between trunk tone (low) and limb tone (high) is consistent with cerebral palsy."
+    },
+    {
+      "id": 13,
+      "category": "Case 8 • Intellectual Disability",
+      "q": "IQ scores are normally distributed with a mean of 100 and a standard deviation of 15. Which statement is correct regarding intellectual disability?",
+      "options": [
+        "Average IQ is 85-115; intellectual disability needs an IQ clearly below about 70-80 plus deficits in adaptive functioning, with onset before 18 years",
+        "Any IQ below 100 defines intellectual disability",
+        "Average IQ is 70-130",
+        "Diagnosis depends on IQ alone",
+        "It is diagnosed only after the age of 18"
+      ],
+      "ans": 0,
+      "exp": "IQ within 1 SD (85-115) is average, above 130 is high; intellectual disability affects about 2-3% of the population and requires deficits in cognitive, social or practical adaptive domains."
+    },
+    {
+      "id": 14,
+      "category": "Case 8 • Child Development",
+      "q": "A 2-year-old has delayed speech but normal motor and social development. What is the most appropriate first step?",
+      "options": [
+        "Brain MRI immediately",
+        "Assess hearing (audiology/ENT)",
+        "Reassure and discharge without assessment",
+        "Start antiepileptic therapy",
+        "IQ testing only"
+      ],
+      "ans": 1,
+      "exp": "Speech and language development must never be evaluated independently of the auditory system. Likewise, children with movement problems need visual assessment."
+    },
+    {
+      "id": 15,
+      "category": "Case 9 • Adolescence",
+      "q": "Tom, normally careful, takes pills and alcohol at a festival and has unprotected sex. Which neurodevelopmental feature best explains his vulnerability to risk-taking?",
+      "options": [
+        "The brain is fully mature by age 12",
+        "Synaptic pruning is absent during adolescence",
+        "The cerebellum is underdeveloped",
+        "The prefrontal cortex, responsible for planning and impulse control, matures last (up to about age 24)",
+        "The hippocampus is enlarged"
+      ],
+      "ans": 3,
+      "exp": "During adolescence, brain areas mature at different speeds; the frontal and prefrontal cortex are the last to mature, so emotion and reward can dominate over rational thinking."
+    },
+    {
+      "id": 16,
+      "category": "Case 9 • Alcohol & Drugs",
+      "q": "Adolescents seem less sensitive than adults to the sedative effects of alcohol. What is the consequence?",
+      "options": [
+        "They are protected against alcohol-related brain damage",
+        "They have a lower risk of intoxication",
+        "Alcohol stimulates, not slows, brain function",
+        "Alcohol affects only the liver in adolescents",
+        "They may keep drinking longer before noticing impairment, while alcohol impairs prefrontal cognitive control and memory"
+      ],
+      "ans": 4,
+      "exp": "Alcohol slows brain function; reduced sedation delays recognition of impairment, so damage may already be done."
+    },
+    {
+      "id": 17,
+      "category": "Case 9 • Drugs (MDMA)",
+      "q": "After the festival Tom reports several days of low mood following ecstasy use. Which statement about MDMA is correct?",
+      "options": [
+        "It permanently increases serotonin without later depletion",
+        "It is a pure dopamine antagonist",
+        "It is an opioid receptor agonist",
+        "It acts as a GABA agonist",
+        "It increases serotonin levels initially, followed by depletion below normal, and long-term use impairs memory"
+      ],
+      "ans": 4,
+      "exp": "MDMA raises serotonin (stamina, compassion, euphoria); later depletion leads to depressed mood. Longer use is associated with worse memory test scores."
+    },
+    {
+      "id": 18,
+      "category": "Case 9 • Drugs (Cannabis)",
+      "q": "Which is the main effect of THC, the active substance in cannabis?",
+      "options": [
+        "Enhancement of short-term memory",
+        "Increased attention and focus",
+        "Impairment of short-term memory, concentration and logical thinking",
+        "Reduced appetite and weight loss in all users",
+        "Stimulation of the respiratory centre"
+      ],
+      "ans": 2,
+      "exp": "THC makes users high and relaxed but impairs short-term memory and concentration; long-term use impairs concentration on demanding tasks."
+    },
+    {
+      "id": 19,
+      "category": "Case 9 • STDs",
+      "q": "A man develops a single painless, indurated genital ulcer with non-tender inguinal lymph nodes 3 weeks after unprotected sex. Which infection is most likely?",
+      "options": [
+        "Syphilis (Treponema pallidum)",
+        "Genital herpes (HSV-2)",
+        "Chlamydia trachomatis infection",
+        "Gonorrhoea",
+        "HIV seroconversion"
+      ],
+      "ans": 0,
+      "exp": "A painless chancre is the typical primary lesion of syphilis. Herpes causes painful vesicles and ulcers; chlamydia and gonorrhoea cause urethritis or are asymptomatic. The five top STDs: chlamydia, syphilis, gonorrhoea, HIV and herpes."
+    },
+    {
+      "id": 20,
+      "category": "Case 9 • Contraception",
+      "q": "A 37-year-old smoker who has migraine with aura wants contraception. Which method is contraindicated?",
+      "options": [
+        "Copper intrauterine device",
+        "Progestogen-only pill",
+        "Combined oestrogen-progestogen pill",
+        "Condoms",
+        "Levonorgestrel-releasing intrauterine device"
+      ],
+      "ans": 2,
+      "exp": "Combined hormonal contraception is contraindicated in smokers over 35, in migraine with aura with smoking, in venous thromboembolism, cardiovascular disease and hormone-dependent tumours."
+    },
+    {
+      "id": 21,
+      "category": "Case 9 • Contraception",
+      "q": "A breastfeeding woman at 6 weeks postpartum asks for hormonal contraception. What is the best option?",
+      "options": [
+        "Progestogen-only pill",
+        "Combined pill",
+        "Combined vaginal ring",
+        "Oestrogen patch",
+        "No contraception, since breastfeeding always prevents pregnancy"
+      ],
+      "ans": 0,
+      "exp": "During breastfeeding, a progestogen-only pill is started from 6 weeks postpartum; combined methods are started at 6 weeks in non-breastfeeding women. An IUD is placed at 4-6 weeks."
+    },
+    {
+      "id": 22,
+      "category": "Case 10 • Cervical Screening",
+      "q": "In cervical cancer population screening, why is the HPV DNA test (PCR) performed before cytology?",
+      "options": [
+        "It is more specific than cytology",
+        "It detects invasive cancer only",
+        "It is cheaper than cytology",
+        "It is more sensitive than cytology; HPV16/18-positive samples are then examined by PAP cytology",
+        "It is legally required before cytology"
+      ],
+      "ans": 3,
+      "exp": "Screening is offered to women aged 30-60 every 5 years. HPV PCR has higher sensitivity but lower specificity than cytology alone."
+    },
+    {
+      "id": 23,
+      "category": "Case 10 • HPV",
+      "q": "Which pairing of HPV types and diseases is correct?",
+      "options": [
+        "Types 6 and 11 cause most cervical cancers; types 16 and 18 cause warts",
+        "Types 16 and 18 cause warts only",
+        "All HPV types are oncogenic",
+        "Types 16 and 18 cause about 70% of cervical cancers; types 6 and 11 cause genital warts",
+        "Types 6 and 11 cause head and neck cancer only"
+      ],
+      "ans": 3,
+      "exp": "High-risk types (16, 18, 31, 33, 45...) are oncogenic; low-risk types (6, 11) cause warts. The virus has circular double-stranded DNA of about 8 kb."
+    },
+    {
+      "id": 24,
+      "category": "Case 10 • HPV Molecular Biology",
+      "q": "Which statement describes how HPV E6 and E7 deregulate the cell cycle?",
+      "options": [
+        "E6 inactivates pRb and E7 degrades p53",
+        "E6 promotes ubiquitin-mediated degradation of p53 and E7 inactivates pRb, releasing E2F and driving S-phase entry",
+        "E6 and E7 activate p21",
+        "E6 and E7 mutate the p53 and Rb genes",
+        "E6 inhibits telomerase and E7 inhibits E2F"
+      ],
+      "ans": 1,
+      "exp": "E6 targets p53 (so p21 transcription falls) and E7 targets pRb. Because E6 degrades p53, p53 mutations are rare in cervical carcinomas."
+    },
+    {
+      "id": 25,
+      "category": "Case 10 • HPV Pathology",
+      "q": "Immunostaining of a high-grade cervical lesion shows strong p16 expression. What is the explanation?",
+      "options": [
+        "pRb inactivation by E7 releases E2F, which upregulates p16, but p16 cannot restrain proliferation without functional pRb",
+        "p16 is mutated by the virus",
+        "p53 is overexpressed and activates p16",
+        "p16 is degraded by E6",
+        "E2 protein stimulates p16 directly"
+      ],
+      "ans": 0,
+      "exp": "p16 is an inhibitor of CDK4/cyclin D1; its high expression is a marker of HPV-related lesions, yet the pathway is bypassed because pRb is inactivated."
+    },
+    {
+      "id": 26,
+      "category": "Case 10 • HPV Integration",
+      "q": "When HPV DNA integrates into the host genome, what is the effect?",
+      "options": [
+        "Disruption of the E2 gene removes repression of E6/E7, giving high stable E6/E7 expression and progression of the lesion",
+        "E6/E7 expression is silenced",
+        "E2 expression is increased",
+        "Viral particles are produced in large numbers",
+        "p53 function is restored"
+      ],
+      "ans": 0,
+      "exp": "The episomal virus is repressed by E2; integration disrupts E2, increasing E6/E7. Integration is random but tumour-specific and found in all tumour cells (clonal expansion)."
+    },
+    {
+      "id": 27,
+      "category": "Case 10 • Cervical Pathology",
+      "q": "A woman is found to have a low-grade lesion (CIN I). Which statement about the natural history is correct?",
+      "options": [
+        "CIN I progresses to invasive carcinoma within weeks",
+        "Invasive cancer appears within 6 months of infection",
+        "Only HPV types 6 and 11 cause CIN",
+        "The virus infects deep endocervical glands only",
+        "Most low-grade lesions regress within 4-20 months through an immune response; persistent infection can cause CIN II/III within 2-3 years, and invasive carcinoma takes a further 12-15 years"
+      ],
+      "ans": 4,
+      "exp": "HPV infects squamous cells at the transformation zone (metaplastic columnar-to-squamous transition). Slow progression makes cervical cancer preventable by screening."
+    },
+    {
+      "id": 28,
+      "category": "Case 10 • HPV Vaccination",
+      "q": "Janet's mother's friend has an invasive cervical carcinoma. Which statement about HPV vaccination is correct?",
+      "options": [
+        "The vaccine cures established CIN",
+        "Vaccination removes the need for screening",
+        "It is a live attenuated virus",
+        "The prophylactic vaccine induces neutralising IgG and memory but has no therapeutic effect on established lesions, and screening remains necessary because other HPV types exist",
+        "It contains viral DNA that integrates in the host genome"
+      ],
+      "ans": 3,
+      "exp": "HPV vaccines (e.g., Cervarix, Gardasil) are given before sexual activity (about 12 years of age) and protect against infection and pre-neoplasia of the vaccine types."
+    },
+    {
+      "id": 29,
+      "category": "Case 11 • Hallmarks of Cancer",
+      "q": "Which two capabilities were added to the classical hallmarks of cancer in the 'next generation' review (2011)?",
+      "options": [
+        "Sustaining proliferative signalling and evading growth suppressors",
+        "Deregulating cellular energetics and avoiding immune destruction",
+        "Resisting cell death and replicative immortality",
+        "Inducing angiogenesis and invasion",
+        "Insensitivity to anti-growth signals and apoptosis"
+      ],
+      "ans": 1,
+      "exp": "Classical hallmarks include proliferative signalling, evading growth suppressors, resisting apoptosis, immortality (telomerase), angiogenesis, and invasion/metastasis; 2011 added energetics and immune evasion (with genome instability and inflammation as enabling characteristics)."
+    },
+    {
+      "id": 30,
+      "category": "Case 11 • Oncogenes",
+      "q": "A patient with leukaemia carries the Philadelphia chromosome t(9;22). What is the molecular consequence?",
+      "options": [
+        "Loss of the BCR tumour suppressor gene",
+        "Amplification of the ABL gene",
+        "A BCR-ABL fusion gene encoding a constitutively active tyrosine kinase",
+        "A KRAS point mutation",
+        "Loss of heterozygosity of p53"
+      ],
+      "ans": 2,
+      "exp": "Leukaemias and lymphomas typically have specific non-random translocations that activate oncogenes or create growth-stimulating fusion products; solid tumours show complex aneuploid karyotypes."
+    },
+    {
+      "id": 31,
+      "category": "Case 11 • Oncogenes",
+      "q": "A child with a jaw mass has Burkitt lymphoma with t(8;14). What is the mechanism?",
+      "options": [
+        "BCL2 overexpression",
+        "Cyclin D1 overexpression",
+        "c-MYC placed under the regulatory sequence of the immunoglobulin heavy-chain gene, causing its overexpression",
+        "Fusion of BCR to ABL",
+        "Loss of RB"
+      ],
+      "ans": 2,
+      "exp": "Other examples: t(14;18) follicular lymphoma (BCL2, anti-apoptosis); t(11;14) mantle cell lymphoma (cyclin D1)."
+    },
+    {
+      "id": 32,
+      "category": "Case 11 • Tumour Suppressors",
+      "q": "A 2-year-old has bilateral retinoblastoma and a relative had the same tumour. Which statement is correct?",
+      "options": [
+        "One mutated allele of RB is enough since it is an oncogene",
+        "Two germline mutations are needed",
+        "A germline mutation in one RB allele is the first hit, and loss of the second allele in a retinal cell is the second hit (two-hit hypothesis)",
+        "The tumour is always sporadic",
+        "RB is activated by gene amplification"
+      ],
+      "ans": 2,
+      "exp": "Tumour suppressor genes require both alleles to be inactivated (Knudson), whereas a single mutated allele can activate an oncogene. In hereditary tumours (5-10%) the first hit is inherited."
+    },
+    {
+      "id": 33,
+      "category": "Case 11 • Genomic Instability",
+      "q": "A karyogram of a solid tumour shows aneuploidy with copy-number changes and loss of heterozygosity. What does this best illustrate?",
+      "options": [
+        "Chromosomal instability from mitotic segregation errors",
+        "A greatly increased rate of point mutations",
+        "A normal diploid karyotype",
+        "Epigenetic silencing only",
+        "A single specific translocation"
+      ],
+      "ans": 0,
+      "exp": "Cancer development involves chromosomal instability rather than a general rise in point mutations. Chromosome painting (fluorescent probes) is used to visualise translocations."
+    },
+    {
+      "id": 34,
+      "category": "Case 11 • Carcinogenesis",
+      "q": "According to the Vogelstein model of colorectal carcinogenesis, which sequence is correct?",
+      "options": [
+        "p53 mutation initiates, followed by APC",
+        "KRAS mutation initiates, followed by APC",
+        "BRCA1 mutation initiates the adenoma",
+        "APC (beta-catenin) mutation initiates the adenoma; KRAS, SMAD4 and p53 mutations drive progression to carcinoma",
+        "RB mutation initiates, followed by KRAS"
+      ],
+      "ans": 3,
+      "exp": "APC or beta-catenin/axin mutations initiate tumours; progression involves genomic instability and sequential mutations in KRAS, SMAD4 and p53."
+    },
+    {
+      "id": 35,
+      "category": "Case 11 • Cell Cycle Genes",
+      "q": "Which classification of cell cycle genes is correct?",
+      "options": [
+        "Cyclin D1 and p16 are oncogenes; CDK4 and pRb are tumour suppressors",
+        "p53 and CDK4 are oncogenes; cyclin D1 is a tumour suppressor",
+        "Cyclin D1 and CDK4 are oncogenes; p16, pRb and p53 are tumour suppressor genes",
+        "All are oncogenes",
+        "All are tumour suppressors"
+      ],
+      "ans": 2,
+      "exp": "Cyclin D1/CDK4 drive G1-S transition; p16 inhibits CDK4; pRb restrains E2F; p53 induces growth arrest or apoptosis in response to stress."
+    },
+    {
+      "id": 36,
+      "category": "Case 12 • Breast Cancer Screening",
+      "q": "A screening mammogram shows a cluster of microcalcifications without a palpable lump. What is the next best step?",
+      "options": [
+        "Biopsy, since the finding may represent ductal carcinoma in situ (DCIS) although it can be benign",
+        "Reassurance because microcalcifications are always benign",
+        "Immediate mastectomy",
+        "Repeat the mammogram in 5 years",
+        "Start tamoxifen without tissue diagnosis"
+      ],
+      "ans": 0,
+      "exp": "Microcalcifications arise from dying cancer cells in ducts (DCIS) but may have a benign cause; diagnosis requires biopsy."
+    },
+    {
+      "id": 37,
+      "category": "Case 12 • BRCA Genetics",
+      "q": "A woman's grandmother, aunt and mother had breast cancer. Which statement about BRCA1/2 is correct?",
+      "options": [
+        "They are oncogenes inherited recessively",
+        "They have 100% penetrance",
+        "They cause most (over 50%) of all breast cancers",
+        "They are tumour suppressor genes involved in DNA repair, inherited in an autosomal dominant manner with incomplete penetrance (lifetime breast cancer risk about 60-80%), and also raise ovarian cancer risk",
+        "They are X-linked"
+      ],
+      "ans": 3,
+      "exp": "BRCA1 is on chromosome 17 and BRCA2 on chromosome 13. High-penetrance mutations account for about 5% of breast cancers. Hereditary tumours are often bilateral and early-onset; referral to an oncogeneticist is indicated."
+    },
+    {
+      "id": 38,
+      "category": "Case 12 • HER2 Testing",
+      "q": "Patient B's tumour shows strong membrane HER2 staining in more than 10% of cells. Which test confirms the diagnosis?",
+      "options": [
+        "FISH demonstrating HER2 gene amplification",
+        "Karyotype of peripheral blood",
+        "PCR for BRCA mutations",
+        "Oestrogen receptor staining",
+        "Serum Western blot"
+      ],
+      "ans": 0,
+      "exp": "FISH (HER2 versus chromosome 17 probe) is the current method to demonstrate HER2 amplification and is more sensitive than immunohistochemistry."
+    },
+    {
+      "id": 39,
+      "category": "Case 12 • Targeted Therapy",
+      "q": "Patient B is treated with trastuzumab (Herceptin). What are its mechanism and a key toxicity?",
+      "options": [
+        "A small-molecule kinase inhibitor; hepatotoxicity",
+        "An aromatase inhibitor; osteoporosis",
+        "An alkylating agent; haemorrhagic cystitis",
+        "A taxane; peripheral neuropathy",
+        "A monoclonal antibody against the extracellular domain of HER2/neu; cardiotoxicity"
+      ],
+      "ans": 4,
+      "exp": "HER2/neu is an EGFR-family member; drugs ending in -mab are monoclonal antibodies, a targeted therapy. Cardiotoxicity (heart failure) occurs, especially after anthracyclines."
+    },
+    {
+      "id": 40,
+      "category": "Case 12 • Hormonal Therapy",
+      "q": "Patient A has an ER-positive, PR-positive, HER2-negative tumour and receives tamoxifen. Which statement is correct?",
+      "options": [
+        "It is equally effective in ER-negative tumours",
+        "Tamoxifen blocks oestrogen at the ER in breast tissue, but acts as an agonist in the endometrium (increasing endometrial cancer risk) and in bone",
+        "It lowers the risk of endometrial cancer",
+        "It blocks the HER2 receptor",
+        "It inhibits the enzyme aromatase"
+      ],
+      "ans": 1,
+      "exp": "Tamoxifen is a partial agonist: antagonist in breast, agonist in endometrium and bone, and increases HDL. Aromatase inhibitors block oestrogen production."
+    },
+    {
+      "id": 41,
+      "category": "Case 12 • Chemotherapy",
+      "q": "An adjuvant regimen includes doxorubicin, cyclophosphamide, 5-fluorouracil and later docetaxel. Which pairing of drug and mechanism is correct?",
+      "options": [
+        "Cyclophosphamide: antimetabolite; 5-FU: alkylating agent; docetaxel: topoisomerase inhibitor",
+        "Docetaxel: alkylating agent; 5-FU: tubulin binder",
+        "Cyclophosphamide: taxane; docetaxel: intercalating antibiotic",
+        "Cyclophosphamide: alkylating agent; 5-FU: antimetabolite; docetaxel: prevents microtubule disassembly",
+        "5-FU: hormonal therapy; docetaxel: anti-HER2 antibody"
+      ],
+      "ans": 3,
+      "exp": "Anthracyclines intercalate DNA (and inhibit topoisomerase II); vinca alkaloids prevent microtubule formation while taxoids stabilise microtubules."
+    },
+    {
+      "id": 42,
+      "category": "Case 12 • Surgical Staging",
+      "q": "A 2 cm invasive ductal carcinoma is treated with breast-sparing surgery plus sentinel node biopsy. What is the sentinel lymph node?",
+      "options": [
+        "The largest axillary node",
+        "The first axillary lymph node draining the tumour, examined for metastatic cells to give prognostic information",
+        "A node that always contains metastases",
+        "The internal mammary node only",
+        "A node removed to prevent lymphoedema"
+      ],
+      "ans": 1,
+      "exp": "Early breast cancer is treated with lumpectomy plus sentinel node testing and radiotherapy; multifocal tumours need mastectomy; adjuvant systemic therapy targets occult metastases."
+    }
+  ]
+}
