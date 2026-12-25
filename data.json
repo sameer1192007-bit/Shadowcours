@@ -81,7 +81,7 @@
   "2": {
     "blocks": [
       { "id": "2.1", "titleAr": "بلوك 2.1", "titleEn": "Block 2.1", "active": true, "driveLink": "https://drive.google.com/drive/u/0/mobile/folders/1MY9ZPkDOLHEk9Ty8JY1dTVawe2NPD1x9?usp=share_link" },
-      { "id": "2.2", "titleAr": "بلوك 2.2", "titleEn": "Block 2.2", "active": true, "driveLink": "", "midtermExam": "exam-2.2-mid.json", "finalExam": "exam-2.2-final.json" },
+      { "id": "2.2", "titleAr": "بلوك 2.2", "titleEn": "Block 2.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/1w8aggUnqcvskqJ-G2ndGRRwymfGSFQ5C?usp=drive_link", "midtermExam": "exam-2.2-mid.json", "finalExam": "exam-2.2-final.json" },
       { "id": "2.3", "titleAr": "بلوك 2.3", "titleEn": "Block 2.3", "active": false, "driveLink": "" },
       { "id": "2.4", "titleAr": "بلوك 2.4", "titleEn": "Block 2.4", "active": false, "driveLink": "" },
       { "id": "2.5", "titleAr": "بلوك 2.5", "titleEn": "Block 2.5", "active": false, "driveLink": "" },
