@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHADOW COURSES | Med Hub</title>
+    
+    <!-- كود الإحصائيات الخاص بك في مكانه الصحيح -->
+    <script data-goatcounter="https://shadowcourses.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+    <!-- وسوم السيو ومشاركة الروابط الرسمية -->
+    <meta name="description" content="منصة الشادو كورس التعليمية لطلاب كلية الطب البشري - شروحات وبنك سلايدات للبلوكات والكلاسترات.">
+    <meta property="og:title" content="SHADOW COURSES | المنصة الأكاديمية لطلاب الطب">
+    <meta property="og:description" content="سلايدات معتمدة واختبارات محاكية لسنوات الطب البشري (1 - 2 - 3).">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- الخطوط الرسمية الفاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Readex+Pro:wght@300;400;600;700;900&family=Tajawal:wght@700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body {
+            font-family: 'Readex Pro', 'Plus Jakarta Sans', sans-serif;
+            background-color: #06010e;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .logo-3d-text {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 
+                -3px 3px 0px #795290,
+                -5px 5px 0px #633e77,
+                -7px 7px 0px #4d2d5f,
+                -10px 10px 15px rgba(0, 0, 0, 0.7);
+        }
+
+        @keyframes bulb-pulse {
+            0%, 100% {
+                filter: drop-shadow(0 0 25px rgba(250, 204, 21, 0.8)) drop-shadow(0 0 60px rgba(250, 204, 21, 0.4));
+                transform: scale(1);
+            }
+            50% {
+                filter: drop-shadow(0 0 45px rgba(250, 204, 21, 1)) drop-shadow(0 0 100px rgba(250, 204, 21, 0.7));
+                transform: scale(1.03);
+            }
+        }
+        .animate-bulb-glow { animation: bulb-pulse 2.8s infinite ease-in-out; }
+
+        @keyframes spark-ignition {
+            0% { opacity: 0; transform: scale(0.7); filter: brightness(0); }
+            30% { opacity: 0.3; transform: scale(0.9); filter: brightness(2); }
+            40% { opacity: 0.1; }
+            60% { opacity: 0.8; }
+            70% { opacity: 0.4; }
+            100% { opacity: 1; transform: scale(1); filter: brightness(1.2); }
+        }
+        .animate-spark { animation: spark-ignition 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+
+        .glass-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(121, 82, 144, 0.08) 100%);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .glass-nav {
+            background: rgba(10, 3, 22, 0.8);
+            backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="selection:bg-yellow-400 selection:text-black">
+
+    <!-- شاشة الإنترو -->
+    <div id="intro-overlay" class="fixed inset-0 z-50 bg-[#05000c] flex flex-col items-center justify-center transition-all duration-1000">
+        <div id="intro-burst" class="absolute w-80 h-80 bg-yellow-400/20 rounded-full blur-[100px] opacity-0 transition-all duration-700"></div>
+
+        <div class="relative z-10 flex flex-col items-center text-center px-4">
+            <div id="intro-lamp" class="animate-spark mb-4">
+                <svg class="w-24 h-24 sm:w-32 sm:h-32 filter drop-shadow-[0_0_35px_#facc15]" viewBox="0 0 100 100" fill="none">
+                    <line x1="50" y1="5" x2="50" y2="15" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="82" y1="18" x2="74" y2="25" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="95" y1="50" x2="85" y2="50" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="18" y1="18" x2="26" y2="25" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="5" y1="50" x2="15" y2="50" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M50 15C33.4 15 20 28.4 20 45C20 56.5 27 64 34 70C36.5 72.1 38 75.5 38 79H62C62 75.5 63.5 72.1 66 70C73 64 80 56.5 80 45C80 28.4 66.5 15 50 15Z" fill="#facc15" stroke="#fef08a" stroke-width="2"/>
+                    <path d="M43 45L47 35L53 35L57 45" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="40" y="81" width="20" height="4" rx="2" fill="#94a3b8"/>
+                    <rect x="42" y="87" width="16" height="4" rx="2" fill="#64748b"/>
+                    <path d="M45 93C45 95 47 97 50 97C53 97 55 95 55 93H45Z" fill="#334155"/>
+                </svg>
+            </div>
+
+            <div id="intro-title" class="opacity-0 transform translate-y-6 transition-all duration-700 delay-300">
+                <span class="logo-3d-text text-4xl sm:text-6xl tracking-widest block">SHADOW COURSES</span>
+            </div>
+        </div>
+
+        <button onclick="dismissIntro()" class="absolute bottom-10 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] text-zinc-400 hover:text-white transition">
+            Skip Intro | تخطي
+        </button>
+    </div>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="relative w-full min-h-screen flex flex-col items-center justify-between px-6 py-8 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,#2b0d4f_0%,#130526_50%,#06010e_85%)] pointer-events-none"></div>
+
+        <div class="w-full max-w-6xl flex items-center justify-between z-20">
+            <button onclick="toggleLanguage()" class="px-3.5 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-yellow-400 flex items-center gap-2 transition duration-200 shadow-sm">
+                <i data-lucide="globe" class="w-3.5 h-3.5 text-zinc-300"></i>
+                <span id="lang-btn-label">English (EN)</span>
+            </button>
+            <div></div>
+        </div>
+
+        <div class="flex flex-col items-center justify-center my-auto z-10 text-center select-none pt-4">
+            <div class="relative flex items-center justify-center gap-3 sm:gap-6 flex-wrap">
+                <div class="flex flex-col items-center">
+                    <span class="logo-3d-text text-5xl sm:text-7xl md:text-8xl tracking-wider leading-none">SHADOW</span>
+                    <span class="logo-3d-text text-4xl sm:text-6xl md:text-7xl tracking-wider leading-tight">COURSES</span>
+                </div>
+
+                <div class="relative animate-bulb-glow mt-[-10px]">
+                    <svg class="w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32" viewBox="0 0 100 100" fill="none">
+                        <line x1="50" y1="5" x2="50" y2="15" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="82" y1="18" x2="74" y2="25" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="95" y1="50" x2="85" y2="50" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="18" y1="18" x2="26" y2="25" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="5" y1="50" x2="15" y2="50" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M50 15C33.4 15 20 28.4 20 45C20 56.5 27 64 34 70C36.5 72.1 38 75.5 38 79H62C62 75.5 63.5 72.1 66 70C73 64 80 56.5 80 45C80 28.4 66.5 15 50 15Z" fill="#facc15" stroke="#fef08a" stroke-width="2"/>
+                        <path d="M43 45L47 35L53 35L57 45" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+                        <rect x="40" y="81" width="20" height="4" rx="2" fill="#94a3b8"/>
+                        <rect x="42" y="87" width="16" height="4" rx="2" fill="#64748b"/>
+                        <path d="M45 93C45 95 47 97 50 97C53 97 55 95 55 93H45Z" fill="#334155"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="mt-10 flex items-center gap-4">
+                <a href="#explore" class="px-8 py-3.5 rounded-full bg-yellow-400 hover:bg-yellow-300 text-black font-black text-xs sm:text-sm tracking-wide shadow-[0_0_30px_rgba(250,204,21,0.5)] transition duration-300 hover:scale-105 flex items-center gap-2">
+                    <i data-lucide="compass" class="w-4 h-4"></i>
+                    <span data-i18n="heroCta">دخول منصة المحتوى</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="z-10 animate-bounce flex flex-col items-center gap-1.5 opacity-60">
+            <span class="text-[10px] tracking-widest text-zinc-400 uppercase" data-i18n="scrollHint">مرر للأسفل</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-yellow-400"></i>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="explore" class="max-w-6xl mx-auto px-6 py-14 relative">
+
+        <!-- أزرار اختيار السنة الدراسية -->
+        <div class="flex items-center justify-center gap-2 max-w-sm mx-auto mb-12 p-1.5 rounded-2xl glass-nav shadow-xl">
+            <button onclick="selectYear(1)" id="year-btn-1" class="flex-1 py-2.5 rounded-xl text-xs font-bold transition duration-300 bg-yellow-400 text-black shadow">
+                <span data-i18n="y1">سنة أولى</span>
+            </button>
+            <button onclick="selectYear(2)" id="year-btn-2" class="flex-1 py-2.5 rounded-xl text-xs font-medium text-zinc-400 hover:text-white transition duration-300">
+                <span data-i18n="y2">سنة ثانية</span>
+            </button>
+            <button onclick="selectYear(3)" id="year-btn-3" class="flex-1 py-2.5 rounded-xl text-xs font-medium text-zinc-400 hover:text-white transition duration-300">
+                <span data-i18n="y3">سنة ثالثة</span>
+            </button>
+        </div>
+
+        <!-- شبكة البلوكات / الكلاسترات -->
+        <section class="transition-all duration-300">
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-white flex items-center gap-3">
+                        <span class="w-2.5 h-2.5 rounded-full bg-yellow-400 shadow-[0_0_10px_#facc15]"></span>
+                        <span id="blocks-heading-text">بلوكات السنة الأولى</span>
+                    </h2>
+                    <p class="text-xs text-zinc-400 mt-1" id="blocks-subheading-text">اختر البلوك للانتقال المباشر إلى السلايدات والاختبارات المحاكية</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="blocksWrapper"></div>
+        </section>
+
+        <!-- قسم فريق العمل -->
+        <section class="mt-28 pt-12 border-t border-white/[0.06]">
+            <div class="mb-14">
+                <div class="flex items-center justify-center mb-8">
+                    <span id="supervisors-heading" class="text-xs font-bold uppercase tracking-wider text-purple-200 bg-purple-900/50 px-5 py-2 rounded-2xl border border-purple-500/30 shadow-lg">
+                        المشرفون العامون
+                    </span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto" id="supervisorsContainer"></div>
+            </div>
+
+            <div>
+                <div class="flex items-center justify-center mb-8">
+                    <span id="leaders-heading" class="text-xs font-bold uppercase tracking-wider text-purple-200 bg-purple-900/50 px-5 py-2 rounded-2xl border border-purple-500/30 shadow-lg">
+                        الرؤساء والنواب
+                    </span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4" id="leadersContainer"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================== -->
+    <!-- 🩺 محاكي الاختبارات الطبية (UWorld / Amboss Style Simulator) -->
+    <!-- ============================================================== -->
+
+    <!-- 1. نافذة اختيار وضع الاختبار (Tutor vs Timed Exam) -->
+    <div id="examSetupModal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-xl hidden flex items-center justify-center p-4">
+        <div class="glass-card w-full max-w-md p-7 rounded-3xl border border-yellow-400/30 text-center relative">
+            <button onclick="closeExamSetup()" class="absolute left-5 top-5 text-zinc-400 hover:text-white">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div class="w-14 h-14 rounded-2xl bg-yellow-400/10 border border-yellow-400/30 flex items-center justify-center mx-auto mb-4 text-yellow-400">
+                <i data-lucide="brain-circuit" class="w-7 h-7"></i>
+            </div>
+            <h3 id="setupExamTitle" class="text-lg font-black text-white mb-1">Mock Exam</h3>
+            <p id="setupExamMeta" class="text-xs text-purple-300 mb-6">40 Scenario-based MCQs</p>
+
+            <div class="space-y-3 text-right">
+                <button onclick="startExam('tutor')" class="w-full p-4 rounded-2xl bg-purple-900/30 hover:bg-purple-800/40 border border-purple-500/30 hover:border-yellow-400/50 transition text-right flex items-center justify-between group">
+                    <div>
+                        <span class="text-sm font-bold text-white block group-hover:text-yellow-400 transition">وضع المذاكرة (Tutor Mode)</span>
+                        <span class="text-[11px] text-zinc-400">تصحيح وشرح فوري بعد اختيار إجابة كل سؤال</span>
+                    </div>
+                    <i data-lucide="book-open-check" class="w-5 h-5 text-yellow-400 shrink-0"></i>
+                </button>
+
+                <button onclick="startExam('timed')" class="w-full p-4 rounded-2xl bg-yellow-400/10 hover:bg-yellow-400/20 border border-yellow-400/30 hover:border-yellow-400 transition text-right flex items-center justify-between group">
+                    <div>
+                        <span class="text-sm font-bold text-yellow-400 block">وضع الاختبار الحقيقي (Timed Mode)</span>
+                        <span class="text-[11px] text-zinc-300">مؤقت تنازلي (60 دقيقة) والنتيجة والشرح في النهاية</span>
+                    </div>
+                    <i data-lucide="timer" class="w-5 h-5 text-yellow-400 shrink-0"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. شاشة الاختبار الكاملة (UWorld / Amboss Workspace) -->
+    <div id="examWorkspace" class="fixed inset-0 z-50 bg-[#06010e] hidden flex flex-col">
+        <!-- الشريط العلوي للاختبار -->
+        <div class="bg-[#0e041f] border-b border-white/10 px-4 sm:px-6 h-16 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-3">
+                <button onclick="confirmExitExam()" class="p-2 rounded-lg bg-white/5 hover:bg-red-500/20 text-zinc-300 hover:text-red-400 transition text-xs flex items-center gap-1.5">
+                    <i data-lucide="log-out" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">خروج</span>
+                </button>
+                <div class="h-5 w-[1px] bg-white/10"></div>
+                <span id="examHeaderTitle" class="text-xs sm:text-sm font-bold text-white truncate max-w-[160px] sm:max-w-xs">3.2 Abdomen</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div id="examTimerBadge" class="hidden font-mono text-xs font-bold text-yellow-400 bg-yellow-400/10 border border-yellow-400/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                    <span id="examTimerText">60:00</span>
+                </div>
+                <button id="flagBtn" onclick="toggleFlagCurrent()" class="p-2 rounded-lg bg-white/5 hover:bg-yellow-400/20 text-zinc-400 transition text-xs flex items-center gap-1">
+                    <i data-lucide="flag" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Flag</span>
+                </button>
+                <button id="finishExamBtn" onclick="finishExam()" class="px-4 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs transition">
+                    إنهاء والنتيجة
+                </button>
+            </div>
+        </div>
+
+        <!-- جسم الاختبار (Question Navigator + Question Stem LTR) -->
+        <div class="flex-1 overflow-y-auto p-4 sm:p-8" dir="ltr">
+            <div class="max-w-4xl mx-auto">
+                
+                <!-- شبكة أرقام الأسئلة السريعة (1 - 40) -->
+                <div class="mb-6">
+                    <div class="flex items-center justify-between text-xs text-zinc-400 mb-2">
+                        <span id="qProgressLabel" class="font-bold text-yellow-400">Question 1 of 40</span>
+                        <span id="qCategoryBadge" class="bg-purple-900/40 text-purple-200 px-2.5 py-0.5 rounded-md border border-purple-500/20 text-[11px]">BGM 1</span>
+                    </div>
+                    <div id="qNavigatorGrid" class="flex flex-wrap gap-1.5 p-2.5 rounded-2xl bg-white/[0.02] border border-white/5 max-h-28 overflow-y-auto"></div>
+                </div>
+
+                <!-- منطقة السؤال النشط أو شاشة النتيجة -->
+                <div id="questionArea">
+                    <div class="glass-card p-6 sm:p-8 rounded-3xl border border-white/10 mb-6">
+                        <p id="qStemText" class="text-sm sm:text-base text-zinc-100 leading-relaxed font-normal mb-6"></p>
+                        
+                        <div id="qOptionsContainer" class="space-y-3"></div>
+                    </div>
+
+                    <!-- صندوق الشرح (يظهر في Tutor Mode أو بعد انتهاء الاختبار) -->
+                    <div id="qExplanationBox" class="hidden glass-card p-6 rounded-3xl border border-emerald-500/30 bg-emerald-950/10 mb-8">
+                        <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm mb-2">
+                            <i data-lucide="lightbulb" class="w-4 h-4"></i>
+                            <span>Clinical Explanation:</span>
+                        </div>
+                        <p id="qExplanationText" class="text-xs sm:text-sm text-zinc-300 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <!-- شاشة النتيجة النهائية -->
+                <div id="examResultArea" class="hidden glass-card p-8 rounded-3xl text-center border border-yellow-400/30 mb-8">
+                    <div class="w-20 h-20 rounded-full bg-yellow-400/10 border-2 border-yellow-400 flex items-center justify-center mx-auto mb-4">
+                        <span id="finalScorePercent" class="text-2xl font-black text-yellow-400">0%</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-white mb-2">Exam Completed!</h3>
+                    <p id="finalScoreStats" class="text-sm text-zinc-300 mb-6"></p>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3 mb-6">
+                        <button onclick="reviewExam('all')" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition">Review All Questions</button>
+                        <button onclick="reviewExam('wrong')" class="px-5 py-2.5 rounded-xl bg-red-500/20 hover:bg-red-500/30 text-red-300 border border-red-500/30 text-xs font-bold transition">Review Incorrect Only</button>
+                        <button onclick="closeExamWorkspace()" class="px-5 py-2.5 rounded-xl bg-yellow-400 text-black text-xs font-bold transition">Back to Shadow Courses</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- شريط التنقل السفلي -->
+        <div id="examFooterBar" class="bg-[#0e041f] border-t border-white/10 px-6 h-16 flex items-center justify-between shrink-0" dir="ltr">
+            <button onclick="prevQuestion()" id="prevQBtn" class="px-5 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white text-xs font-bold flex items-center gap-1.5 transition disabled:opacity-30">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i> Previous
+            </button>
+            <button onclick="nextQuestion()" id="nextQBtn" class="px-5 py-2 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black text-xs font-bold flex items-center gap-1.5 transition">
+                Next <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- محرك قراءة data.json + محرك الاختبارات -->
+    <script>
+        let MASTER_STORE = {
+            "team": { "supervisors": [], "leaders": [] },
+            "1": { "blocks": [] },
+            "2": { "blocks": [] },
+            "3": { "blocks": [] }
+        };
+
+        let currentActiveYear = 1;
+        let currentLang = 'ar';
+
+        const translations = {
+            ar: {
+                y1: "سنة أولى",
+                y2: "سنة ثانية",
+                y3: "سنة ثالثة",
+                heroCta: "دخول منصة المحتوى",
+                scrollHint: "مرر للأسفل",
+                blocksSubheading: "اختر البلوك للانتقال المباشر إلى السلايدات والاختبارات المحاكية",
+                clustersSubheading: "اختر الكلاستر للانتقال المباشر إلى السلايدات والاختبارات المحاكية",
+                availableBadge: "● متاح بالدرايف",
+                soonBadge: "○ يُطلق قريباً",
+                openDrive: "فتح مجلد الدرايف والسلايدات",
+                lockedDrive: "قيد الإعداد قريباً",
+                midtermBtn: "محاكي الميد (Midterm)",
+                finalBtn: "محاكي الفاينل (Final)",
+                langSwitchBtn: "English (EN)",
+                supervisorsGroupTitle: "المشرفون العامون",
+                leadersGroupTitle: "الرؤساء والنواب"
+            },
+            en: {
+                y1: "Year 1",
+                y2: "Year 2",
+                y3: "Year 3",
+                heroCta: "Explore Platform",
+                scrollHint: "Scroll Down",
+                blocksSubheading: "Select a block to access official slides and mock exams",
+                clustersSubheading: "Select a cluster to access official slides and mock exams",
+                availableBadge: "● Available in Drive",
+                soonBadge: "○ Coming Soon",
+                openDrive: "Open Drive & Slides",
+                lockedDrive: "Coming Soon",
+                midtermBtn: "Midterm Mock",
+                finalBtn: "Final Mock",
+                langSwitchBtn: "العربية (AR)",
+                supervisorsGroupTitle: "General Supervisors",
+                leadersGroupTitle: "Leaders & Deputies"
+            }
+        };
+
+        async function loadJsonData() {
+            try {
+                const res = await fetch('data.json');
+                if (res.ok) MASTER_STORE = await res.json();
+            } catch (err) {
+                console.warn("استخدام البيانات الاحتياطية.");
+            }
+            renderCurrentYear();
+            renderTeamSection();
+        }
+
+        function renderTeamSection() {
+            const team = MASTER_STORE.team || { supervisors: [], leaders: [] };
+            const t = translations[currentLang];
+
+            document.getElementById('supervisors-heading').textContent = t.supervisorsGroupTitle;
+            document.getElementById('leaders-heading').textContent = t.leadersGroupTitle;
+            
+            const supContainer = document.getElementById('supervisorsContainer');
+            supContainer.innerHTML = "";
+            (team.supervisors || []).forEach(sup => {
+                const card = document.createElement('div');
+                card.className = "glass-card p-6 rounded-3xl text-center border border-purple-500/40 relative overflow-hidden shadow-lg";
+                card.innerHTML = `
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-purple-300/80 mb-2 block font-mono">${escapeHTML(sup.roleEn)}</span>
+                    <h4 class="text-lg font-black text-white mb-1.5">${escapeHTML(currentLang === 'ar' ? sup.nameAr : sup.nameEn)}</h4>
+                    <span class="text-xs text-purple-200/90 font-medium">${escapeHTML(currentLang === 'ar' ? sup.roleAr : sup.roleEn)}</span>
+                `;
+                supContainer.appendChild(card);
+            });
+
+            const leadContainer = document.getElementById('leadersContainer');
+            leadContainer.innerHTML = "";
+            (team.leaders || []).forEach(lead => {
+                const card = document.createElement('div');
+                const isLeader = lead.isLeader;
+                card.className = `glass-card p-5 rounded-3xl text-center flex flex-col justify-between transition duration-300 ${
+                    isLeader ? 'border-2 border-yellow-400/60 bg-yellow-400/[0.03] shadow-[0_0_25px_rgba(250,204,21,0.15)]' : 'border border-purple-500/30'
+                }`;
+                card.innerHTML = `
+                    <div>
+                        <span class="text-[9px] uppercase font-bold tracking-widest mb-2 block font-mono ${isLeader ? 'text-yellow-400' : 'text-purple-300'}">${escapeHTML(lead.roleEn)}</span>
+                        <h4 class="text-base font-bold text-white mb-2 leading-tight">${escapeHTML(currentLang === 'ar' ? lead.nameAr : lead.nameEn)}</h4>
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold block mb-1 ${isLeader ? 'text-yellow-300' : 'text-purple-200'}">${escapeHTML(currentLang === 'ar' ? lead.roleAr : lead.roleEn)}</span>
+                        <span class="text-[10px] text-zinc-400 font-light block">${escapeHTML(currentLang === 'ar' ? lead.subAr : lead.subEn)}</span>
+                    </div>
+                `;
+                leadContainer.appendChild(card);
+            });
+            lucide.createIcons();
+        }
+
+        function selectYear(year) {
+            currentActiveYear = year;
+            [1, 2, 3].forEach(y => {
+                const btn = document.getElementById(`year-btn-${y}`);
+                btn.className = y === year 
+                    ? "flex-1 py-2.5 rounded-xl text-xs font-bold transition duration-300 bg-yellow-400 text-black shadow"
+                    : "flex-1 py-2.5 rounded-xl text-xs font-medium text-zinc-400 hover:text-white transition duration-300";
+            });
+            renderCurrentYear();
+        }
+
+        function renderCurrentYear() {
+            const currentData = MASTER_STORE[currentActiveYear] || { blocks: [] };
+            const t = translations[currentLang];
+
+            if (currentActiveYear === 3) {
+                document.getElementById('blocks-heading-text').textContent = currentLang === 'ar' ? 'كلاسترات السنة الثالثة' : 'Year 3 Clusters';
+                document.getElementById('blocks-subheading-text').textContent = t.clustersSubheading;
+            } else {
+                const yearName = currentLang === 'ar' ? (currentActiveYear === 1 ? 'الأولى' : 'الثانية') : `Year ${currentActiveYear}`;
+                document.getElementById('blocks-heading-text').textContent = currentLang === 'ar' ? `بلوكات السنة ${yearName}` : `Year ${currentActiveYear} Blocks`;
+                document.getElementById('blocks-subheading-text').textContent = t.blocksSubheading;
+            }
+
+            renderBlocks(currentData.blocks || []);
+            lucide.createIcons();
+        }
+
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+        }
+
+        function renderBlocks(blocksList) {
+            const container = document.getElementById('blocksWrapper');
+            container.innerHTML = "";
+            const t = translations[currentLang];
+
+            if (blocksList.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-12 text-zinc-500 text-xs">سيتم إرفاق الملفات قريباً.</div>`;
+                return;
+            }
+
+            const prefixTag = (currentActiveYear === 3) ? 'CLUSTER' : 'BLOCK';
+
+            blocksList.forEach(b => {
+                const title = currentLang === 'ar' ? b.titleAr : b.titleEn;
+
+                // أزرار الاختبارات المحاكية (تظهر فقط إذا وجد اختبار في data.json)
+                let examButtonsHtml = "";
+                if (b.midtermExam || b.finalExam) {
+                    examButtonsHtml = `<div class="grid grid-cols-1 ${b.midtermExam && b.finalExam ? 'sm:grid-cols-2' : ''} gap-2 mt-2.5">`;
+                    if (b.midtermExam) {
+                        examButtonsHtml += `
+                            <button onclick="openExamSetup('${escapeHTML(b.midtermExam)}')" class="w-full py-2.5 px-3 rounded-xl bg-yellow-400/10 hover:bg-yellow-400 hover:text-black text-yellow-400 font-bold text-[11px] flex items-center justify-center gap-1.5 border border-yellow-400/30 transition duration-200">
+                                <i data-lucide="file-question" class="w-3.5 h-3.5"></i>
+                                ${escapeHTML(t.midtermBtn)}
+                            </button>`;
+                    }
+                    if (b.finalExam) {
+                        examButtonsHtml += `
+                            <button onclick="openExamSetup('${escapeHTML(b.finalExam)}')" class="w-full py-2.5 px-3 rounded-xl bg-purple-500/15 hover:bg-purple-500 hover:text-white text-purple-300 font-bold text-[11px] flex items-center justify-center gap-1.5 border border-purple-500/30 transition duration-200">
+                                <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                                ${escapeHTML(t.finalBtn)}
+                            </button>`;
+                    }
+                    examButtonsHtml += `</div>`;
+                }
+
+                const card = document.createElement('div');
+                card.className = `glass-card p-6 rounded-3xl flex flex-col justify-between transition duration-300 hover:border-yellow-400/40 hover:-translate-y-1 ${!b.active ? 'opacity-60' : ''}`;
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono font-black text-yellow-400 bg-yellow-400/10 px-2.5 py-1 rounded-lg border border-yellow-400/20">
+                                ${prefixTag} ${escapeHTML(b.id)}
+                            </span>
+                            <span class="text-[11px] font-bold ${b.active ? 'text-emerald-400' : 'text-zinc-500'}">
+                                ${escapeHTML(b.active ? t.availableBadge : t.soonBadge)}
+                            </span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-6">${escapeHTML(title)}</h3>
+                    </div>
+
+                    <div>
+                        ${b.active && b.driveLink ? `
+                            <a href="${escapeHTML(b.driveLink)}" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-2xl bg-white/5 hover:bg-yellow-400 hover:text-black text-white font-bold text-xs flex items-center justify-center gap-2 border border-white/10 transition duration-300 shadow-md">
+                                <i data-lucide="folder-symlink" class="w-4 h-4"></i>
+                                ${escapeHTML(t.openDrive)}
+                            </a>
+                        ` : `
+                            <button disabled class="w-full py-3 rounded-2xl bg-white/5 text-zinc-600 text-xs flex items-center justify-center gap-2 cursor-not-allowed border border-white/5">
+                                <i data-lucide="lock" class="w-4 h-4"></i>
+                                ${escapeHTML(t.lockedDrive)}
+                            </button>
+                        `}
+                        ${examButtonsHtml}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = currentLang;
+            
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) el.textContent = translations[currentLang][key];
+            });
+
+            document.getElementById('lang-btn-label').textContent = translations[currentLang].langSwitchBtn;
+            renderCurrentYear();
+            renderTeamSection();
+        }
+
+        function runIntro() {
+            setTimeout(() => {
+                document.getElementById('intro-burst').classList.remove('opacity-0');
+                document.getElementById('intro-title').classList.remove('opacity-0');
+                document.getElementById('intro-title').classList.remove('translate-y-6');
+            }, 600);
+            setTimeout(dismissIntro, 2700);
+        }
+
+        function dismissIntro() {
+            const overlay = document.getElementById('intro-overlay');
+            if (!overlay) return;
+            overlay.style.opacity = '0';
+            overlay.style.pointerEvents = 'none';
+            setTimeout(() => overlay.remove(), 1000);
+        }
+
+        /* ==============================================================
+           🩺 محرك محاكي الاختبارات (UWorld / Amboss Engine)
+        ============================================================== */
+        let examData = null;
+        let examMode = 'tutor'; // 'tutor' or 'timed'
+        let isReviewMode = false;
+        let currentQIndex = 0;
+        let userAnswers = {}; // { qIndex: optionIndex }
+        let flaggedQs = new Set();
+        let struckOptions = {}; // { qIndex: Set(optionIndex) }
+        let examTimer = null;
+        let secondsLeft = 3600;
+        let visibleIndices = [];
+
+        async function openExamSetup(examFile) {
+            try {
+                const res = await fetch(examFile);
+                if (!res.ok) throw new Error("Failed to fetch exam");
+                examData = await res.json();
+                document.getElementById('setupExamTitle').textContent = examData.title || "Mock Exam";
+                document.getElementById('setupExamMeta').textContent = `${examData.questions.length} Scenario-based MCQs • ${examData.durationMinutes || 60} Mins`;
+                document.getElementById('examSetupModal').classList.remove('hidden');
+                lucide.createIcons();
+            } catch (err) {
+                alert("تعذر تحميل ملف الاختبار: " + examFile);
+            }
+        }
+
+        function closeExamSetup() {
+            document.getElementById('examSetupModal').classList.add('hidden');
+        }
+
+        function startExam(mode) {
+            examMode = mode;
+            isReviewMode = false;
+            currentQIndex = 0;
+            userAnswers = {};
+            flaggedQs = new Set();
+            struckOptions = {};
+            visibleIndices = examData.questions.map((_, idx) => idx);
+
+            closeExamSetup();
+            document.getElementById('examHeaderTitle').textContent = examData.title;
+            document.getElementById('examResultArea').classList.add('hidden');
+            document.getElementById('questionArea').classList.remove('hidden');
+            document.getElementById('examFooterBar').classList.remove('hidden');
+            document.getElementById('finishExamBtn').classList.remove('hidden');
+            document.getElementById('examWorkspace').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            if (examTimer) clearInterval(examTimer);
+            const timerBadge = document.getElementById('examTimerBadge');
+            if (mode === 'timed') {
+                secondsLeft = (examData.durationMinutes || 60) * 60;
+                timerBadge.classList.remove('hidden');
+                updateTimerDisplay();
+                examTimer = setInterval(() => {
+                    secondsLeft--;
+                    updateTimerDisplay();
+                    if (secondsLeft <= 0) finishExam();
+                }, 1000);
+            } else {
+                timerBadge.classList.add('hidden');
+            }
+
+            renderExamQuestion();
+        }
+
+        function updateTimerDisplay() {
+            const m = Math.floor(secondsLeft / 60);
+            const s = secondsLeft % 60;
+            document.getElementById('examTimerText').textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+        }
+
+        function renderNavigator() {
+            const grid = document.getElementById('qNavigatorGrid');
+            grid.innerHTML = "";
+            visibleIndices.forEach((actualIdx, pos) => {
+                const btn = document.createElement('button');
+                const isCurrent = (pos === currentQIndex);
+                const isAnswered = (userAnswers[actualIdx] !== undefined);
+                const isFlagged = flaggedQs.has(actualIdx);
+
+                let cls = "w-7 h-7 rounded-lg text-[11px] font-bold flex items-center justify-center relative transition border ";
+                if (isReviewMode || (examMode === 'tutor' && isAnswered)) {
+                    const isCorrect = userAnswers[actualIdx] === examData.questions[actualIdx].ans;
+                    if (!isAnswered) cls += "bg-white/5 text-zinc-400 border-white/10";
+                    else cls += isCorrect ? "bg-emerald-500/20 text-emerald-400 border-emerald-500/40" : "bg-red-500/20 text-red-400 border-red-500/40";
+                } else {
+                    cls += isAnswered ? "bg-purple-600/40 text-white border-purple-400/50" : "bg-white/5 text-zinc-400 border-white/10";
+                }
+                if (isCurrent) cls += " ring-2 ring-yellow-400";
+
+                btn.className = cls;
+                btn.textContent = actualIdx + 1;
+                if (isFlagged) {
+                    btn.innerHTML += `<span class="w-1.5 h-1.5 rounded-full bg-yellow-400 absolute -top-0.5 -right-0.5"></span>`;
+                }
+                btn.onclick = () => { currentQIndex = pos; renderExamQuestion(); };
+                grid.appendChild(btn);
+            });
+        }
+
+        function renderExamQuestion() {
+            const actualIdx = visibleIndices[currentQIndex];
+            const q = examData.questions[actualIdx];
+            const answeredIdx = userAnswers[actualIdx];
+            const showFeedback = isReviewMode || (examMode === 'tutor' && answeredIdx !== undefined);
+
+            document.getElementById('qProgressLabel').textContent = `Question ${actualIdx + 1} of ${examData.questions.length}`;
+            document.getElementById('qCategoryBadge').textContent = q.category || "Clinical Scenario";
+            document.getElementById('qStemText').textContent = q.q;
+
+            // زر Flag
+            const flagBtn = document.getElementById('flagBtn');
+            flagBtn.className = flaggedQs.has(actualIdx)
+                ? "p-2 rounded-lg bg-yellow-400/20 text-yellow-400 border border-yellow-400/40 transition text-xs flex items-center gap-1"
+                : "p-2 rounded-lg bg-white/5 hover:bg-yellow-400/20 text-zinc-400 transition text-xs flex items-center gap-1";
+
+            // رسم الخيارات A-E
+            const optContainer = document.getElementById('qOptionsContainer');
+            optContainer.innerHTML = "";
+            const letters = ['A', 'B', 'C', 'D', 'E'];
+
+            q.options.forEach((optText, i) => {
+                const isSelected = (answeredIdx === i);
+                const isCorrect = (q.ans === i);
+                const isStruck = struckOptions[actualIdx] && struckOptions[actualIdx].has(i);
+
+                let boxClass = "w-full p-4 rounded-2xl border text-left flex items-center justify-between gap-3 transition cursor-pointer ";
+                if (showFeedback) {
+                    if (isCorrect) boxClass += "bg-emerald-500/15 border-emerald-400 text-emerald-100";
+                    else if (isSelected) boxClass += "bg-red-500/15 border-red-400 text-red-100";
+                    else boxClass += "bg-white/[0.02] border-white/10 text-zinc-400 opacity-60";
+                } else {
+                    boxClass += isSelected 
+                        ? "bg-yellow-400/15 border-yellow-400 text-white" 
+                        : "bg-white/[0.03] hover:bg-white/[0.07] border-white/10 text-zinc-200";
+                }
+
+                const optRow = document.createElement('div');
+                optRow.className = boxClass;
+                optRow.innerHTML = `
+                    <div class="flex items-start gap-3 flex-1 ${isStruck && !showFeedback ? 'line-through opacity-40' : ''}" onclick="selectOption(${i})">
+                        <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold shrink-0 ${
+                            showFeedback && isCorrect ? 'bg-emerald-400 text-black' :
+                            showFeedback && isSelected && !isCorrect ? 'bg-red-400 text-black' :
+                            isSelected ? 'bg-yellow-400 text-black' : 'bg-white/10 text-zinc-300'
+                        }">${letters[i]}</span>
+                        <span class="text-xs sm:text-sm leading-relaxed pt-0.5">${escapeHTML(optText)}</span>
+                    </div>
+                    ${!showFeedback ? `
+                        <button onclick="toggleStrike(event, ${i})" title="Cross out option" class="p-1.5 rounded-lg hover:bg-white/10 text-zinc-500 hover:text-zinc-200 shrink-0">
+                            <i data-lucide="strikethrough" class="w-3.5 h-3.5"></i>
+                        </button>
+                    ` : ''}
+                `;
+                optContainer.appendChild(optRow);
+            });
+
+            // صندوق الشرح
+            const expBox = document.getElementById('qExplanationBox');
+            if (showFeedback && q.exp) {
+                expBox.classList.remove('hidden');
+                document.getElementById('qExplanationText').textContent = q.exp;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            document.getElementById('prevQBtn').disabled = (currentQIndex === 0);
+            document.getElementById('nextQBtn').disabled = (currentQIndex === visibleIndices.length - 1);
+
+            renderNavigator();
+            lucide.createIcons();
+        }
+
+        function selectOption(optIdx) {
+            const actualIdx = visibleIndices[currentQIndex];
+            if (isReviewMode || (examMode === 'tutor' && userAnswers[actualIdx] !== undefined)) return;
+            userAnswers[actualIdx] = optIdx;
+            renderExamQuestion();
+        }
+
+        function toggleStrike(e, optIdx) {
+            e.stopPropagation();
+            const actualIdx = visibleIndices[currentQIndex];
+            if (!struckOptions[actualIdx]) struckOptions[actualIdx] = new Set();
+            if (struckOptions[actualIdx].has(optIdx)) struckOptions[actualIdx].delete(optIdx);
+            else struckOptions[actualIdx].add(optIdx);
+            renderExamQuestion();
+        }
+
+        function toggleFlagCurrent() {
+            const actualIdx = visibleIndices[currentQIndex];
+            if (flaggedQs.has(actualIdx)) flaggedQs.delete(actualIdx);
+            else flaggedQs.add(actualIdx);
+            renderExamQuestion();
+        }
+
+        function prevQuestion() { if (currentQIndex > 0) { currentQIndex--; renderExamQuestion(); } }
+        function nextQuestion() { if (currentQIndex < visibleIndices.length - 1) { currentQIndex++; renderExamQuestion(); } }
+
+        function finishExam() {
+            if (examTimer) clearInterval(examTimer);
+            const total = examData.questions.length;
+            let correct = 0;
+            let answered = 0;
+
+            examData.questions.forEach((q, idx) => {
+                if (userAnswers[idx] !== undefined) {
+                    answered++;
+                    if (userAnswers[idx] === q.ans) correct++;
+                }
+            });
+
+            const pct = Math.round((correct / total) * 100);
+            document.getElementById('finalScorePercent').textContent = `${pct}%`;
+            document.getElementById('finalScoreStats').textContent = `Correct: ${correct} / ${total} • Answered: ${answered}`;
+
+            document.getElementById('questionArea').classList.add('hidden');
+            document.getElementById('examFooterBar').classList.add('hidden');
+            document.getElementById('finishExamBtn').classList.add('hidden');
+            document.getElementById('examResultArea').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function reviewExam(filter) {
+            isReviewMode = true;
+            if (filter === 'wrong') {
+                visibleIndices = examData.questions
+                    .map((_, idx) => idx)
+                    .filter(idx => userAnswers[idx] !== examData.questions[idx].ans);
+                if (visibleIndices.length === 0) {
+                    alert("ما شاء الله! لا توجد أي أخطاء لمراجعتها 🎉");
+                    return;
+                }
+            } else {
+                visibleIndices = examData.questions.map((_, idx) => idx);
+            }
+            currentQIndex = 0;
+            document.getElementById('examResultArea').classList.add('hidden');
+            document.getElementById('questionArea').classList.remove('hidden');
+            document.getElementById('examFooterBar').classList.remove('hidden');
+            renderExamQuestion();
+        }
+
+        function confirmExitExam() {
+            if (isReviewMode || confirm("هل تريد الخروج من الاختبار؟")) closeExamWorkspace();
+        }
+
+        function closeExamWorkspace() {
+            if (examTimer) clearInterval(examTimer);
+            document.getElementById('examWorkspace').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        window.onload = () => {
+            loadJsonData();
+            runIntro();
+        };
+    </script>
+</body>
+</html>
