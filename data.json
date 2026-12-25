@@ -91,7 +91,7 @@
   "3": {
     "blocks": [
       { "id": "3.1", "titleAr": "كلاستر 3.1", "titleEn": "Cluster 3.1", "active": true, "driveLink": "https://drive.google.com/drive/folders/1wEHcGCFmwrgyEJJISygTngbMt1wArZnU" },
-      { "id": "3.2", "titleAr": "كلاستر 3.2", "titleEn": "Cluster 3.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/175Lk_joSkr8tHihsaJJaP00zMGbZaYtY", "midtermExam": "exam-3.2-mid.json" },
+      { "id": "3.2", "titleAr": "كلاستر 3.2", "titleEn": "Cluster 3.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/1RThVxKn5OLnvaishGqzLDJgqpIBCLXcb", "midtermExam": "exam-3.2-mid.json" },
       { "id": "3.3", "titleAr": "كلاستر 3.3", "titleEn": "Cluster 3.3", "active": false, "driveLink": "" },
       { "id": "3.4", "titleAr": "كلاستر 3.4", "titleEn": "Cluster 3.4", "active": false, "driveLink": "" }
     ]
