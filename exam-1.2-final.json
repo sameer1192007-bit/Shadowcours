@@ -1,0 +1,594 @@
+{
+  "title": "Block 1.2 Final Exam (Cases 7-12)",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Case 7 • Lung Circulation",
+      "q": "Which statement about blood supply to the lung is correct?",
+      "options": [
+        "Pulmonary arteries nourish the bronchial walls",
+        "The bronchial circulation carries the whole cardiac output through alveolar capillaries",
+        "The pulmonary circulation is a high-pressure system",
+        "Bronchial veins carry oxygenated blood to the left atrium only",
+        "Bronchial arteries (systemic circulation) nourish the airways and lung tissue, whereas the low-pressure, low-resistance pulmonary circulation carries the whole cardiac output for gas exchange"
+      ],
+      "ans": 4,
+      "exp": "Pulmonary arterial pressure averages about 10-15 mmHg and is barely sufficient to reach the top of the lung in the upright position."
+    },
+    {
+      "id": 2,
+      "category": "Case 7 • V/Q Matching",
+      "q": "In a healthy seated person the overall ventilation/perfusion ratio is about 0.8. Where is it highest and why?",
+      "options": [
+        "At the base (about 0.5), because ventilation is greater there",
+        "It is equal everywhere",
+        "At the apex (about 3), because perfusion falls off more steeply than ventilation with height",
+        "At the apex because the apex is better perfused",
+        "At the base because perfusion is lower there"
+      ],
+      "ans": 2,
+      "exp": "Alveolar ventilation of 4 L/min and cardiac output of 5 L/min give a ratio of 0.8. Gravity makes the base better ventilated and better perfused, with relatively more perfusion at the base (V/Q about 0.5)."
+    },
+    {
+      "id": 3,
+      "category": "Case 7 • Shunt",
+      "q": "Joeri chokes on a peanut and has atelectasis of the right lower lobe; his oxygen saturation is 80% on 60% oxygen. Why does oxygen not correct the hypoxaemia?",
+      "options": [
+        "The peanut blocks O2 diffusion across all alveoli",
+        "Blood perfusing the unventilated lobe (shunt) cannot take up O2, and blood from normal lobes is already about 98% saturated so extra O2 or breathing cannot compensate",
+        "CO2 retention displaces oxygen from haemoglobin",
+        "Anaemia from the peanut",
+        "Bronchospasm throughout both lungs"
+      ],
+      "ans": 1,
+      "exp": "A shunt (V/Q near 0) is a very powerful cause of hypoxaemia. Removing the peanut restores ventilation and the mismatch disappears."
+    },
+    {
+      "id": 4,
+      "category": "Case 7 • Hypoxic Vasoconstriction",
+      "q": "What mechanism limits the shunt in Joeri's collapsed lobe?",
+      "options": [
+        "Hyperventilation of the collapsed lobe",
+        "Bronchodilation",
+        "Hypoxic vasodilation",
+        "Hypoxic vasoconstriction of the arterioles in the poorly ventilated lobe, diverting blood to ventilated lobes",
+        "An increase in cardiac output"
+      ],
+      "ans": 3,
+      "exp": "In the closed lobe the alveolar PO2 is low, so the smooth muscle around the arterioles contracts and less blood flows through it."
+    },
+    {
+      "id": 5,
+      "category": "Case 7 • Blood Gases",
+      "q": "Joeri's blood gas shows pH 7.47, PaCO2 3.9 kPa and PaO2 7.5 kPa. Why is the PaCO2 low?",
+      "options": [
+        "The kidneys excrete CO2",
+        "The collapsed lobe produces extra CO2",
+        "A primary metabolic alkalosis is present",
+        "Hypoventilation has occurred",
+        "Hypoxaemia stimulates peripheral chemoreceptors and hyperventilation of healthy lung units lowers CO2, whereas O2 uptake cannot be increased because the blood there is already saturated"
+      ],
+      "ans": 4,
+      "exp": "CO2 elimination from normal alveoli can be increased by hyperventilation, giving respiratory alkalosis, but the O2 content cannot be raised much because haemoglobin is nearly fully saturated."
+    },
+    {
+      "id": 6,
+      "category": "Case 7 • Dead Space",
+      "q": "Mei-Lan, with sudden pleuritic pain, a D-dimer of 1200 ng/mL and a perfusion scan defect with normal ventilation, has a segment that is ventilated but not perfused. How is this region described?",
+      "options": [
+        "Shunt (V/Q near 0)",
+        "Normal V/Q",
+        "Anatomical dead space only",
+        "Physiological shunt",
+        "Alveolar dead space (high V/Q), adding to the anatomical dead space"
+      ],
+      "ans": 4,
+      "exp": "In pulmonary embolism, closed vessels mean no O2 uptake or CO2 release from that region. A small increase in ventilation compensates for the extra dead space."
+    },
+    {
+      "id": 7,
+      "category": "Case 7 • Pulmonary Embolism",
+      "q": "Which statement about Mei-Lan's work-up and treatment is correct?",
+      "options": [
+        "D-dimer is highly specific, so a positive result confirms PE",
+        "D-dimer is highly sensitive but not specific; a perfusion defect with normal ventilation (mismatch) indicates PE; treatment is anticoagulation (heparin derivatives, coumarins)",
+        "Matched defects on V/Q scan indicate PE",
+        "First-line treatment is aspirin alone",
+        "A negative D-dimer cannot exclude PE even with low clinical suspicion"
+      ],
+      "ans": 1,
+      "exp": "D-dimer is a fibrin degradation product, raised in many conditions, so a negative test with low suspicion excludes PE but a positive test is not diagnostic. CT angiography is often preferred in practice."
+    },
+    {
+      "id": 8,
+      "category": "Case 8 • Impulse Conduction",
+      "q": "The AV node and bundle of His slow conduction by about 0.1 s. What is the physiological importance?",
+      "options": [
+        "It lets the ventricles contract before the atria",
+        "It allows the atria to contract and fill the ventricles before ventricular contraction",
+        "It increases heart rate",
+        "It generates the P wave",
+        "It prevents conduction in the bundle branches"
+      ],
+      "ans": 1,
+      "exp": "Each beat starts with a spontaneous action potential in the sinus node (right atrium), spreads through the atria, then via AV node, bundle of His and Purkinje fibres to the ventricles."
+    },
+    {
+      "id": 9,
+      "category": "Case 8 • ECG Waves",
+      "q": "Tom's ECG shows P waves, QRS complexes and T waves. Which assignment is correct?",
+      "options": [
+        "P: ventricular depolarisation; QRS: atrial depolarisation; T: atrial repolarisation",
+        "P: atrial repolarisation; QRS: ventricular repolarisation; T: ventricular depolarisation",
+        "P: atrial depolarisation; QRS: ventricular depolarisation; T: ventricular repolarisation",
+        "P: SA node discharge; QRS: AV node discharge; T: Purkinje discharge",
+        "P: ventricular repolarisation; QRS: atrial depolarisation; T: ventricular depolarisation"
+      ],
+      "ans": 2,
+      "exp": "Atrial repolarisation is hidden in the QRS complex. The ECG is the sum of the potential changes of many cardiomyocytes; a single cell's signal is far too small."
+    },
+    {
+      "id": 10,
+      "category": "Case 8 • Athlete's Heart",
+      "q": "Tom's resting heart rate is 50 bpm and his R waves are tall, with normal echo function. What is the best explanation?",
+      "options": [
+        "Athlete's heart: cardiomyocyte hypertrophy raises stroke volume (fewer beats at rest) and gives larger ECG voltage",
+        "Hypertensive pathological hypertrophy that requires treatment",
+        "Hyperplasia with an increased number of cardiomyocytes",
+        "Sinus node failure",
+        "Complete AV block"
+      ],
+      "ans": 0,
+      "exp": "After early childhood the number of heart muscle cells hardly changes; training enlarges cells (physiological hypertrophy)."
+    },
+    {
+      "id": 11,
+      "category": "Case 8 • Cardiac Cycle",
+      "q": "After exercise, the intervals between Tom's ECG complexes shorten. Which part of the cardiac cycle shortens most?",
+      "options": [
+        "Systole",
+        "QRS duration",
+        "Atrial depolarisation",
+        "Diastole (the rest phase)",
+        "The P wave"
+      ],
+      "ans": 3,
+      "exp": "During exercise the complexes follow each other faster, with the diastolic phase in particular being shortened."
+    },
+    {
+      "id": 12,
+      "category": "Case 8 • Action Potential",
+      "q": "Which current is responsible for the plateau phase of the ventricular myocyte action potential?",
+      "options": [
+        "Fast Na+ channels remaining open",
+        "K+ efflux",
+        "Cl- influx",
+        "Na+/K+ ATPase pumping",
+        "Slow (L-type) Ca2+ influx"
+      ],
+      "ans": 4,
+      "exp": "Fast Na+ channels open for only about 1/10,000 s; the L-type Ca2+ influx produces the plateau, and increased K+ conductance repolarises the cell. Resting potential is about -85 to -95 mV."
+    },
+    {
+      "id": 13,
+      "category": "Case 8 • Pacemaker Physiology",
+      "q": "Why does the sinus node set the heart rhythm?",
+      "options": [
+        "Its pacemaker cells show a gradual spontaneous depolarisation (leaky Na+ influx) reaching threshold faster than other cells",
+        "Its cells have the largest volume",
+        "Its resting potential is more negative than that of the atrial muscle",
+        "Only the sinus node is innervated by the sympathetic nerves",
+        "Only its cells contain gap junctions"
+      ],
+      "ans": 0,
+      "exp": "Contractile myocytes also leak but much more slowly, so their spontaneous frequency is much lower."
+    },
+    {
+      "id": 14,
+      "category": "Case 8 • ECG Vectors",
+      "q": "Ten electrodes give 12 ECG leads. In a lead, what produces an upward deflection?",
+      "options": [
+        "A wave of depolarisation travelling away from the positive electrode",
+        "A wave of depolarisation travelling toward the lead's positive electrode",
+        "Any depolarisation, regardless of direction",
+        "Only repolarisation",
+        "The resting state of the heart"
+      ],
+      "ans": 1,
+      "exp": "Leads measure the potential difference between two electrodes (e.g., Einthoven's triangle leads I, II, III), so both the magnitude and direction of potential change determine deflection."
+    },
+    {
+      "id": 15,
+      "category": "Case 9 • Cardiac Histology",
+      "q": "In the histology of the heart, which structures provide rapid electrical coupling between neighbouring cardiomyocytes so that the myocardium functions as a syncytium?",
+      "options": [
+        "T-tubules",
+        "Z-lines",
+        "Sarcoplasmic reticulum",
+        "Gap junctions in the intercalated discs",
+        "Purkinje fibre sheaths"
+      ],
+      "ans": 3,
+      "exp": "Intercalated discs lie perpendicular to the muscle fibres; cardiac muscle has one or two central nuclei per cell."
+    },
+    {
+      "id": 16,
+      "category": "Case 9 • Cardiac Histology",
+      "q": "Electron microscopy of Tom's cardiac myocytes shows abundant mitochondria, up to about 35% of cell volume, between the myofibrils. Why?",
+      "options": [
+        "To store calcium",
+        "To synthesise myoglobin",
+        "To conduct action potentials",
+        "To perform anaerobic glycolysis",
+        "Continuous high ATP demand of the contracting heart"
+      ],
+      "ans": 4,
+      "exp": "Mitochondria surround the myofibrils (sarcomeres) and provide ATP for contraction."
+    },
+    {
+      "id": 17,
+      "category": "Case 9 • E-C Coupling",
+      "q": "Which description of excitation-contraction coupling is correct?",
+      "options": [
+        "Na+ influx directly releases Ca2+ from myosin",
+        "IP3 triggers release of Ca2+ from the T-tubules",
+        "Ca2+ enters only via the Na+/Ca2+ exchanger",
+        "K+ efflux triggers Ca2+ release",
+        "A small Ca2+ influx through L-type channels during the plateau triggers a large Ca2+ release from the sarcoplasmic reticulum via ryanodine receptors"
+      ],
+      "ans": 4,
+      "exp": "The action potential spreads into the cell via T-tubules; the amount of Ca2+ released from the SR determines the strength of contraction."
+    },
+    {
+      "id": 18,
+      "category": "Case 9 • Myofilament Interaction",
+      "q": "Which step directly allows actin-myosin interaction in the cardiomyocyte?",
+      "options": [
+        "Ca2+ binding to the myosin heavy chain",
+        "Ca2+ binding directly to tropomyosin",
+        "Ca2+ binding to troponin C changes the conformation of the tropomyosin-troponin complex, exposing the actin binding sites",
+        "Ca2+ binding to troponin I only",
+        "ATP binding to troponin T"
+      ],
+      "ans": 2,
+      "exp": "Troponin consists of T, C and I subunits; troponin C binds Ca2+."
+    },
+    {
+      "id": 19,
+      "category": "Case 9 • Relaxation",
+      "q": "Which pair removes cytosolic Ca2+ to start relaxation?",
+      "options": [
+        "The SERCA pump into the sarcoplasmic reticulum and the Na+/Ca2+ exchanger at the sarcolemma",
+        "Ryanodine receptor and L-type channel",
+        "Na+/K+ ATPase and L-type channel",
+        "Troponin C and tropomyosin",
+        "L-type channel and SERCA"
+      ],
+      "ans": 0,
+      "exp": "As cytosolic Ca2+ falls, Ca2+ dissociates from troponin C and the muscle relaxes."
+    },
+    {
+      "id": 20,
+      "category": "Case 9 • Stroke Volume Regulation",
+      "q": "During the marathon, Tom's stroke volume increases through two mechanisms. Which statement correctly distinguishes them?",
+      "options": [
+        "Frank-Starling requires cAMP; inotropy requires increased preload",
+        "Both depend only on sarcomere length",
+        "Frank-Starling: increased venous return stretches sarcomeres to more optimal actin-myosin overlap; inotropy: sympathetic beta1 stimulation (cAMP, PKA) increases force independent of sarcomere length",
+        "Inotropy decreases Ca2+ release",
+        "Frank-Starling works at any degree of overstretch"
+      ],
+      "ans": 2,
+      "exp": "PKA phosphorylates, among others, the ryanodine receptor (more Ca2+ release) and troponin I (higher Ca2+ sensitivity). Overstretching, as in a severely dilated heart, reduces force."
+    },
+    {
+      "id": 21,
+      "category": "Case 9 • Cardiac Biomarkers",
+      "q": "Tom's cTnI and cTnT are elevated after the marathon. Which statement is correct?",
+      "options": [
+        "Cardiac troponins are cardiac-specific (more specific than CK-MB, also found in skeletal muscle), and very sensitive assays detect small release after strenuous exercise that need not indicate lasting damage",
+        "CK-MB is more cardiac-specific than troponin",
+        "Troponin is released only in myocardial infarction",
+        "A raised troponin always proves irreversible necrosis",
+        "Troponins are specific to skeletal muscle"
+      ],
+      "ans": 0,
+      "exp": "Biomarkers of myocardial damage must be interpreted in clinical context, because high-sensitivity tests detect small amounts."
+    },
+    {
+      "id": 22,
+      "category": "Case 10 • Vasovagal Syncope",
+      "q": "Mr C. faints on the plane with BP 60/35 mmHg and heart rate 35 beats/min, and recovers when placed supine. Which mechanism best explains his syncope?",
+      "options": [
+        "Excess sympathetic activity causing tachyarrhythmia",
+        "Ventricular fibrillation",
+        "Primary pump failure",
+        "Excess vagal (parasympathetic) activity with reduced sympathetic tone causing bradycardia and vasodilation, which lowers BP and cerebral perfusion",
+        "Haemorrhagic hypovolaemia"
+      ],
+      "ans": 3,
+      "exp": "Vasovagal syncope reflects deregulated autonomic control. The AED did not activate because slow sinus rhythm is not a shockable rhythm."
+    },
+    {
+      "id": 23,
+      "category": "Case 10 • Syncope Management",
+      "q": "Why was Mr C. placed supine with his legs elevated?",
+      "options": [
+        "To reduce venous return",
+        "To stimulate the baroreceptors to lower BP",
+        "To slow his heart rate",
+        "To increase venous return and cardiac output, restoring blood pressure and cerebral perfusion",
+        "To increase vagal tone"
+      ],
+      "ans": 3,
+      "exp": "Elevating the legs shifts blood centrally, raising preload."
+    },
+    {
+      "id": 24,
+      "category": "Case 10 • Autonomic Pharmacology",
+      "q": "The doctor was ready to give atropine. How does it raise heart rate in vagal bradycardia?",
+      "options": [
+        "It stimulates beta1 receptors",
+        "It blocks muscarinic ACh receptors, removing vagal slowing of the sinus node",
+        "It blocks nicotinic receptors at the ganglia",
+        "It blocks alpha-adrenergic receptors",
+        "It increases ACh release from the vagus"
+      ],
+      "ans": 1,
+      "exp": "Adrenaline acts on adrenoceptors; atropine is an antagonist of the muscarinic acetylcholine receptors."
+    },
+    {
+      "id": 25,
+      "category": "Case 10 • Autonomic Neurotransmitters",
+      "q": "Which statement about autonomic neurotransmitters and receptors is correct?",
+      "options": [
+        "Preganglionic neurons of both divisions release ACh at nicotinic receptors; postganglionic parasympathetic neurons release ACh at muscarinic receptors; postganglionic sympathetic neurons release noradrenaline (alpha and beta receptors)",
+        "Postganglionic parasympathetic neurons release noradrenaline",
+        "Preganglionic sympathetic neurons release noradrenaline",
+        "Postganglionic sympathetic neurons act only on muscarinic receptors",
+        "Parasympathetic neurons act only on alpha receptors"
+      ],
+      "ans": 0,
+      "exp": "Adrenal medulla release of adrenaline also acts on adrenoceptors."
+    },
+    {
+      "id": 26,
+      "category": "Case 10 • Cardiac Innervation",
+      "q": "Which statement about cardiac innervation is correct?",
+      "options": [
+        "The right vagus mainly innervates the SA node and the left mainly the AV node; the ventricles are sparsely vagal, while sympathetic fibres supply atria and ventricles",
+        "The left vagus innervates the SA node and the right the AV node",
+        "Ventricles are densely innervated by vagal fibres",
+        "Sympathetic fibres supply only the SA node",
+        "The heart has no sympathetic innervation"
+      ],
+      "ans": 0,
+      "exp": "Sympathetic stimulation gives positive chronotropy, inotropy and dromotropy through beta-adrenoceptors; parasympathetic stimulation has the opposite effects through muscarinic receptors."
+    },
+    {
+      "id": 27,
+      "category": "Case 10 • Vascular Control",
+      "q": "Which statement about autonomic control of blood vessels is correct?",
+      "options": [
+        "Sympathetic activation dilates all vessels via alpha receptors",
+        "Capillaries receive dense sympathetic innervation",
+        "Blood vessels have only parasympathetic innervation",
+        "Beta1 receptors cause vasoconstriction",
+        "Sympathetic noradrenaline acts on alpha-adrenoceptors to constrict arteries and veins; capillaries have no autonomic innervation"
+      ],
+      "ans": 4,
+      "exp": "Parasympathetic fibres supply the vessels of a few organs (salivary glands, GI glands, erectile tissue), causing vasodilation."
+    },
+    {
+      "id": 28,
+      "category": "Case 10 • Exercise Physiology",
+      "q": "After running, Mr C.'s heart rate rises from 60 to 154 and systolic pressure from 122 to 170 mmHg, but diastolic pressure is unchanged (79 to 81). What explains this?",
+      "options": [
+        "Arteriolar constriction keeps diastolic pressure constant",
+        "Increased vagal tone",
+        "A rise in heart rate lowers systolic pressure",
+        "Higher stroke volume and heart rate raise cardiac output and systolic pressure, while dilation of skeletal muscle arterioles lowers peripheral resistance, keeping diastolic pressure constant",
+        "Blood volume increases during running"
+      ],
+      "ans": 3,
+      "exp": "Sympathetic activation raises heart rate and contractility, while local metabolic vasodilation of working muscle reduces total peripheral resistance."
+    },
+    {
+      "id": 29,
+      "category": "Case 11 • Blood Composition",
+      "q": "A centrifuged blood sample is examined. Which order of layers is correct from bottom to top?",
+      "options": [
+        "Plasma, buffy coat, red cells",
+        "Red cells (haematocrit about 0.45), buffy coat (white cells and platelets), plasma",
+        "Buffy coat, red cells, plasma",
+        "Red cells, plasma, buffy coat",
+        "Platelets, red cells, plasma"
+      ],
+      "ans": 1,
+      "exp": "Haematocrit is the fraction of blood volume made up by red cells; plasma is about 55% of blood (92% water, 8% proteins). An excessive haematocrit makes blood viscous."
+    },
+    {
+      "id": 30,
+      "category": "Case 11 • Leukocytes",
+      "q": "Which is the correct order of abundance of leukocytes?",
+      "options": [
+        "Lymphocytes, neutrophils, monocytes, eosinophils, basophils",
+        "Monocytes, neutrophils, lymphocytes, eosinophils, basophils",
+        "Neutrophils (about 62%), lymphocytes (about 30%), monocytes, eosinophils, basophils",
+        "Eosinophils, neutrophils, lymphocytes, monocytes, basophils",
+        "Neutrophils, monocytes, lymphocytes, basophils, eosinophils"
+      ],
+      "ans": 2,
+      "exp": "The mnemonic is 'never let monkeys eat bananas'. Platelets live 7-10 days with a count of 150-450 x 10^9/L."
+    },
+    {
+      "id": 31,
+      "category": "Case 11 • Erythropoiesis",
+      "q": "Which statement about regulation of erythropoiesis is correct?",
+      "options": [
+        "EPO prolongs the life of circulating mature red cells",
+        "Iron is needed only at the BFU-E stage",
+        "EPO drives proliferation and maturation of BFU-E and CFU-E progenitors; later differentiation of pro-erythroblasts to red cells depends strongly on iron",
+        "EPO is only needed for white cell production",
+        "Erythropoiesis is independent of both EPO and iron"
+      ],
+      "ans": 2,
+      "exp": "Erythropoiesis occurs in the red bone marrow from haematopoietic stem cells."
+    },
+    {
+      "id": 32,
+      "category": "Case 11 • Haemoglobin Turnover",
+      "q": "What is the fate of haemoglobin when old red cells are phagocytosed in the spleen and by Kupffer cells?",
+      "options": [
+        "Bilirubin is conjugated in the spleen and excreted in urine",
+        "Iron is the main excreted product in bile",
+        "Globin is reused; haem is split into iron (reused) and bilirubin, which is conjugated with glucuronic acid in hepatocytes and excreted in bile",
+        "Globin is excreted unchanged",
+        "Haem is reused intact for new haemoglobin"
+      ],
+      "ans": 2,
+      "exp": "Red cells live about 100-120 days (about 70-80 days in athletes)."
+    },
+    {
+      "id": 33,
+      "category": "Case 11 • Iron Absorption",
+      "q": "Mr L.A. is given iron tablets with vitamin C. Why?",
+      "options": [
+        "Vitamin C reduces ferric to ferrous iron, which duodenal mucosal cells can absorb; non-haem iron also needs stomach acid",
+        "Vitamin C binds iron to transferrin",
+        "Vitamin C stimulates EPO release",
+        "Iron is absorbed as Fe3+ in the stomach",
+        "Vitamin C prevents haemolysis"
+      ],
+      "ans": 0,
+      "exp": "Haem iron (meat) is absorbed intact in the porphyrin ring. Absorbed iron is carried by transferrin and stored as ferritin and haemosiderin."
+    },
+    {
+      "id": 34,
+      "category": "Case 11 • Iron Handling",
+      "q": "Mr L.A. has mild haemolysis. Which statement about iron handling is correct?",
+      "options": [
+        "Iron from haemolysis is always recycled completely",
+        "Ferritin falls during infection",
+        "Ferritin is unrelated to body iron stores",
+        "Free haemoglobin from intravascular haemolysis is partly lost through the kidneys, so iron is not recycled; ferritin reflects body iron stores but is also an acute-phase protein",
+        "Transferrin stores iron in macrophages"
+      ],
+      "ans": 3,
+      "exp": "About 75% of body iron is in red cells; daily losses are about 1 mg. Menstruating women lose more iron."
+    },
+    {
+      "id": 35,
+      "category": "Case 11 • Red Cell Metabolism",
+      "q": "Red cells have no mitochondria and produce lactate even when oxygen is available. What is the physiological significance and fate of the lactate?",
+      "options": [
+        "Red cells use aerobic metabolism and excrete lactate in urine",
+        "Lactate is converted to glucose in the red cells",
+        "Anaerobic glycolysis avoids consuming the O2 they carry; lactate goes to liver and kidney, is converted to pyruvate and then to glucose by gluconeogenesis (Cori cycle), preventing lactic acidosis",
+        "Lactate is converted to haemoglobin in muscle",
+        "Lactate is stored as glycogen in red cells"
+      ],
+      "ans": 2,
+      "exp": "Glycolysis yields a net 2 ATP per glucose in the cytoplasm; gluconeogenesis occurs mainly in the liver and to a lesser extent in the kidneys."
+    },
+    {
+      "id": 36,
+      "category": "Case 12 • Primary Haemostasis",
+      "q": "After arterial vessel injury, which receptor-ligand pair mediates platelet-platelet aggregation?",
+      "options": [
+        "Integrin alpha-IIb-beta-3 (GPIIb-IIIa) binding fibrinogen",
+        "GPIb binding to von Willebrand factor",
+        "GPVI binding to collagen",
+        "Integrin alpha-2-beta-1 binding to fibrinogen",
+        "P-selectin binding to thrombin"
+      ],
+      "ans": 0,
+      "exp": "vWF binds exposed collagen and GPIb tethers platelets (important at high shear in arteries); GPVI and alpha2beta1 mediate adhesion to collagen; activated platelets secrete ADP and form thromboxane A2, recruiting more platelets."
+    },
+    {
+      "id": 37,
+      "category": "Case 12 • Coagulation Cascade",
+      "q": "Which description of thrombin and fibrin formation is correct?",
+      "options": [
+        "The tenase complex converts fibrinogen directly to fibrin",
+        "FVIIa cleaves fibrinogen",
+        "Plasmin generates the fibrin network",
+        "FXa with cofactor FVa forms prothrombinase on phosphatidylserine-exposing platelet membranes, converting prothrombin to thrombin, which cleaves fibrinogen to fibrin that FXIIIa cross-links",
+        "FXIIa converts prothrombin directly"
+      ],
+      "ans": 3,
+      "exp": "Initiation is via contact activation (FXII) or tissue factor/FVIIa; tenase generates FXa; thrombin amplifies its own formation by activating FV, FVIII and FXI."
+    },
+    {
+      "id": 38,
+      "category": "Case 12 • Anticoagulation Regulation",
+      "q": "Which mechanism limits propagation of coagulation?",
+      "options": [
+        "Thrombin bound to thrombomodulin activates protein C; activated protein C with protein S inactivates FVa and FVIIIa",
+        "Activated protein C activates FVa and FVIIIa",
+        "Antithrombin activates FXa",
+        "TFPI activates the TF-FVIIa complex",
+        "Plasmin inactivates thrombomodulin"
+      ],
+      "ans": 0,
+      "exp": "Other endogenous anticoagulants: NO and prostacyclin from endothelium, antithrombin and TFPI."
+    },
+    {
+      "id": 39,
+      "category": "Case 12 • Anticoagulants",
+      "q": "Serena's INR is 2.5 on coumarin treatment. Which statement is correct?",
+      "options": [
+        "Coumarins inhibit thrombin directly and INR is derived from aPTT",
+        "Coumarins inhibit factors V and VIII",
+        "Coumarins catalyse antithrombin III",
+        "INR monitors heparin therapy",
+        "Coumarins inhibit vitamin K recycling, reducing gamma-carboxylation of factors II, VII, IX and X; INR (standardised PT) monitors the effect"
+      ],
+      "ans": 4,
+      "exp": "The INR is (PT test/PT normal) raised to the ISI; normal is about 1. A prolonged aPTT suggests reduced factors VIII, IX, XI or XII."
+    },
+    {
+      "id": 40,
+      "category": "Case 12 • Thrombosis Treatment",
+      "q": "Serena was initially treated with low-molecular-weight heparin. Which statement is correct?",
+      "options": [
+        "Heparin inhibits vitamin K epoxide reductase",
+        "Heparin catalyses antithrombin III-mediated inhibition of coagulation factors; venous (red-clot) thrombosis is treated with anticoagulants, whereas arterial (platelet-rich) thrombosis is treated with antiplatelet drugs such as aspirin",
+        "Aspirin is first-line therapy for DVT",
+        "Heparin blocks platelet ADP receptors",
+        "Antiplatelet drugs are used for venous thrombi because they contain many platelets"
+      ],
+      "ans": 1,
+      "exp": "Aspirin irreversibly inhibits cyclooxygenase, preventing thromboxane A2; platelets cannot regenerate it, so the effect lasts about 10 days. NOACs inhibit factor Xa (rivaroxaban, apixaban) or thrombin (dabigatran)."
+    },
+    {
+      "id": 41,
+      "category": "Case 12 • Virchow's Triad",
+      "q": "Which combination best explains Serena's DVT after a 10-hour flight, based on Virchow's triad?",
+      "options": [
+        "Endothelial hyperpermeability alone",
+        "Increased fibrinolysis",
+        "Thrombocytopenia",
+        "Venous stasis from immobility, together with possible hypercoagulability (e.g., from an oestrogen-containing contraceptive)",
+        "Decreased factor VIII"
+      ],
+      "ans": 3,
+      "exp": "Virchow's triad: vessel wall damage, disrupted blood flow (stasis) and altered blood composition (hypercoagulability). Other risk factors: pregnancy, cancer, age, obesity, smoking, factor V Leiden."
+    },
+    {
+      "id": 42,
+      "category": "Case 12 • D-dimer",
+      "q": "Serena's D-dimer is 1000 ng/mL (normal below 500). What does this reflect and what is its limitation?",
+      "options": [
+        "A product of fibrinogen synthesis, specific for DVT",
+        "A fibrin degradation product released by plasmin; high sensitivity but low specificity, so a negative test excludes thrombosis but a positive one does not prove it",
+        "A marker of platelet activation",
+        "A marker of vitamin K deficiency",
+        "A marker of heparin effect"
+      ],
+      "ans": 1,
+      "exp": "Plasmin, generated from plasminogen by t-PA or u-PA, cleaves fibrin to fibrin degradation products including D-dimer. D-dimer is also raised in infection, shock and pregnancy."
+    }
+  ]
+}
