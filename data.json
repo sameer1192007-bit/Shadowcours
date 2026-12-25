@@ -1,0 +1,99 @@
+{
+  "team": {
+    "supervisors": [
+      {
+        "nameAr": "د. محمد عويد",
+        "nameEn": "Dr. Mohammed Ewid",
+        "roleAr": "المشرف العام",
+        "roleEn": "GENERAL SUPERVISOR"
+      },
+      {
+        "nameAr": "د. إيمان إبراهيم",
+        "nameEn": "Dr. Eman Ibrahim",
+        "roleAr": "المشرفة العامة",
+        "roleEn": "GENERAL SUPERVISOR"
+      },
+      {
+        "nameAr": "د. منقوش رحمن",
+        "nameEn": "Dr. Manqoosh Rahman",
+        "roleAr": "المشرف العام",
+        "roleEn": "GENERAL SUPERVISOR"
+      }
+    ],
+    "leaders": [
+      {
+        "nameAr": "هشام بارودي",
+        "nameEn": "Hisham Baroudi",
+        "roleAr": "رئيس البرنامج",
+        "roleEn": "PROGRAM LEADER",
+        "subAr": "الرئيس التنفيذي",
+        "subEn": "Executive Lead",
+        "isLeader": true
+      },
+      {
+        "nameAr": "سارة دياتي",
+        "nameEn": "Sarah Dayate",
+        "roleAr": "رئيسة البرنامج",
+        "roleEn": "PROGRAM LEADER",
+        "subAr": "الرئيسة التنفيذية",
+        "subEn": "Executive Lead",
+        "isLeader": true
+      },
+      {
+        "nameAr": "عفراء الرويلي",
+        "nameEn": "Afraa Al-Ruwaili",
+        "roleAr": "نائب",
+        "roleEn": "DEPUTY",
+        "subAr": "طالبة السنة الخامسة",
+        "subEn": "5th Year Medical Student",
+        "isLeader": false
+      },
+      {
+        "nameAr": "سامي عبدالرحيم",
+        "nameEn": "Sami Abdulrahim",
+        "roleAr": "نائب",
+        "roleEn": "DEPUTY",
+        "subAr": "طالب السنة الثالثة",
+        "subEn": "3rd Year Medical Student",
+        "isLeader": false
+      },
+      {
+        "nameAr": "أمل عطية",
+        "nameEn": "Amal Atiyah",
+        "roleAr": "نائب",
+        "roleEn": "DEPUTY",
+        "subAr": "طالبة السنة الثالثة",
+        "subEn": "3rd Year Medical Student",
+        "isLeader": false
+      }
+    ]
+  },
+  "1": {
+    "blocks": [
+      { "id": "1.1", "titleAr": "بلوك 1.1", "titleEn": "Block 1.1", "active": true, "driveLink": "https://drive.google.com/drive/folders/1iwn62P_6Cpj0KGfHvATR3LOS4zSlw5jM?usp=drive_link" },
+      { "id": "1.2", "titleAr": "بلوك 1.2", "titleEn": "Block 1.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/1jCg_IeISZyJFQvGjryoZYPx4HOoCI42K?usp=sharing", "midtermExam": "exam-1.2-mid.json", "finalExam": "exam-1.2-final.json" },
+      { "id": "1.3", "titleAr": "بلوك 1.3", "titleEn": "Block 1.3", "active": false, "driveLink": "" },
+      { "id": "1.4", "titleAr": "بلوك 1.4", "titleEn": "Block 1.4", "active": false, "driveLink": "" },
+      { "id": "1.5", "titleAr": "بلوك 1.5", "titleEn": "Block 1.5", "active": false, "driveLink": "" },
+      { "id": "1.6", "titleAr": "بلوك 1.6", "titleEn": "Block 1.6", "active": false, "driveLink": "" }
+    ]
+  },
+  "2": {
+    "blocks": [
+      { "id": "2.1", "titleAr": "بلوك 2.1", "titleEn": "Block 2.1", "active": true, "driveLink": "https://drive.google.com/drive/u/0/mobile/folders/1MY9ZPkDOLHEk9Ty8JY1dTVawe2NPD1x9?usp=share_link" },
+      { "id": "2.2", "titleAr": "بلوك 2.2", "titleEn": "Block 2.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/1w8aggUnqcvskqJ-G2ndGRRwymfGSFQ5C?usp=drive_link", "midtermExam": "exam-2.2-mid.json", "finalExam": "exam-2.2-final.json" },
+      { "id": "2.3", "titleAr": "بلوك 2.3", "titleEn": "Block 2.3", "active": false, "driveLink": "" },
+      { "id": "2.4", "titleAr": "بلوك 2.4", "titleEn": "Block 2.4", "active": false, "driveLink": "" },
+      { "id": "2.5", "titleAr": "بلوك 2.5", "titleEn": "Block 2.5", "active": false, "driveLink": "" },
+      { "id": "2.6", "titleAr": "بلوك 2.6", "titleEn": "Block 2.6", "active": false, "driveLink": "" }
+    ]
+  },
+  "3": {
+    "blocks": [
+      { "id": "3.1", "titleAr": "كلاستر 3.1", "titleEn": "Cluster 3.1", "active": true, "driveLink": "https://drive.google.com/drive/folders/1wEHcGCFmwrgyEJJISygTngbMt1wArZnU" },
+      { "id": "3.2", "titleAr": "كلاستر 3.2", "titleEn": "Cluster 3.2", "active": true, "driveLink": "https://drive.google.com/drive/folders/175Lk_joSkr8tHihsaJJaP00zMGbZaYtY", "midtermExam": "exam-3.2-mid.json" },
+      { "id": "3.3", "titleAr": "كلاستر 3.3", "titleEn": "Cluster 3.3", "active": false, "driveLink": "" },
+      { "id": "3.4", "titleAr": "كلاستر 3.4", "titleEn": "Cluster 3.4", "active": false, "driveLink": "" }
+    ]
+  }
+}
