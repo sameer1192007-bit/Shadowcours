@@ -1,0 +1,594 @@
+{
+  "title": "Block 2.2 Midterm Exam (Cases 1-6)",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Case 1 • Preconception & Anatomy",
+      "q": "A 33-year-old woman with no personal or family history of neural tube defects (NTDs) plans to conceive. Which preconception folic acid advice is most appropriate?",
+      "options": [
+        "4-5 mg daily, since every planned pregnancy needs the high dose",
+        "No supplement is needed if her diet is balanced",
+        "High-dose vitamin A daily to prevent NTDs",
+        "400 micrograms (0.4 mg) daily, started before conception",
+        "Vitamin B12 alone, because folic acid is not protective"
+      ],
+      "ans": 3,
+      "exp": "The standard dose is 400 micrograms daily before conception. The higher dose (4-5 mg) is reserved for women who previously had a pregnancy affected by an NTD. High-dose vitamin A is teratogenic."
+    },
+    {
+      "id": 2,
+      "category": "Case 1 • Inheritance",
+      "q": "In a family, two brothers have intellectual disability, and a grandnephew (the son of a daughter of their sister) shows similar traits. Their sisters and the sisters' daughters are healthy, and no father passes the trait to his son. Which mode of inheritance is most likely?",
+      "options": [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "X-linked recessive",
+        "Mitochondrial inheritance",
+        "Multifactorial inheritance"
+      ],
+      "ans": 2,
+      "exp": "Only males are affected and the trait is transmitted through unaffected carrier females, with no male-to-male transmission: X-linked recessive (e.g., fragile X-type pattern)."
+    },
+    {
+      "id": 3,
+      "category": "Case 1 • Preconception Care",
+      "q": "A 30-year-old woman with epilepsy on valproic acid plans to become pregnant. Which counselling statement is correct?",
+      "options": [
+        "All antiepileptic drugs carry exactly the same teratogenic risk",
+        "Valproate carries the highest risk of major malformations, including NTD, so a switch to a safer agent before conception should be discussed",
+        "Folic acid supplementation completely eliminates valproate-related malformations",
+        "Valproate is the safest option and levetiracetam the most teratogenic",
+        "Stopping all medication abruptly on the day of conception is advised"
+      ],
+      "ans": 1,
+      "exp": "Valproic acid has the greatest teratogenic risk (major malformations, NTD, poorer cognitive outcome). Newer agents such as lamotrigine and levetiracetam are not associated with a clearly raised risk. Changes must be planned before conception, not abruptly."
+    },
+    {
+      "id": 4,
+      "category": "Case 1 • Female Anatomy",
+      "q": "During a vaginal examination, a GP documents that the rectouterine pouch (pouch of Douglas) is empty. Which description of this structure is correct?",
+      "options": [
+        "It lies between the bladder and the uterus",
+        "It lies between the uterus and the ***** and is the deepest point of the peritoneal cavity in the upright position",
+        "It is the retroperitoneal tissue lateral to the uterus (parametrium)",
+        "It is the space between the ***** and the ***** below the peritoneum",
+        "It lies anterior to the bladder behind the pubic symphysis"
+      ],
+      "ans": 1,
+      "exp": "The rectouterine pouch (of Douglas) is the peritoneal recess between uterus and ***** and the lowest point of the peritoneal cavity when upright; the vesicouterine pouch lies between bladder and uterus."
+    },
+    {
+      "id": 5,
+      "category": "Case 1 • Female Anatomy",
+      "q": "A GP describes a normal uterus as lying 'in anteversion'. What does this mean?",
+      "options": [
+        "The uterus is tilted backward toward the sacrum",
+        "The uterine body is bent backward on the cervix",
+        "The uterus has descended into the *****",
+        "The uterus as a whole is tilted forward relative to the axis of the *****",
+        "The uterus is deviated to one side of the pelvis"
+      ],
+      "ans": 3,
+      "exp": "Anteversion means the whole uterus (cervix-***** axis) is tilted forward; anteflexion means the body is bent forward on the cervix. Both are the normal position."
+    },
+    {
+      "id": 6,
+      "category": "Case 1 • Preconception Care",
+      "q": "A 26-year-old woman with phenylketonuria (PKU), who has not followed her diet for years, wants to conceive. Her partner is not a carrier. What is the main concern and appropriate advice?",
+      "options": [
+        "High maternal phenylalanine crosses the placenta and damages the fetal brain and heart, so a phenylalanine-restricted diet should start about 3 months before conception and continue through pregnancy",
+        "The fetus will certainly have PKU, so pregnancy should be avoided",
+        "There is no fetal risk because the fetus is not affected by the genotype",
+        "The diet only needs to be restarted in the second trimester",
+        "Only high-dose folic acid is needed"
+      ],
+      "ans": 0,
+      "exp": "In maternal PKU, the fetus may not inherit the disease but is harmed by maternal phenylalanine (neural and cardiac malformations). Dietary control before conception dramatically reduces malformations (target blood phenylalanine about 120-360 micromol/L)."
+    },
+    {
+      "id": 7,
+      "category": "Case 1 • Preconception Care",
+      "q": "A 29-year-old woman planning pregnancy is found to be non-immune to rubella. What is the most appropriate advice?",
+      "options": [
+        "Give the live vaccine in the first trimester once pregnancy is confirmed",
+        "Give the live MMR vaccine now and wait at least 1 month before trying to conceive",
+        "Live vaccines are safe in pregnancy, so timing is irrelevant",
+        "No action is needed because rubella is harmless to the fetus",
+        "Avoid all vaccines, including inactivated ones, before conception"
+      ],
+      "ans": 1,
+      "exp": "Live-virus vaccines (MMR, varicella, yellow fever) are not given during pregnancy and conception should be delayed at least 1 month. Inactivated or toxoid vaccines (tetanus, influenza, hepatitis B) are safe."
+    },
+    {
+      "id": 8,
+      "category": "Case 2 • Early Pregnancy",
+      "q": "Ann's home urine test is positive on the day her period is due. What does the test detect, and what does a positive result prove?",
+      "options": [
+        "Progesterone; it proves a viable pregnancy",
+        "hCG, using monoclonal antibodies; it shows hCG is present but does not prove a viable intra-uterine pregnancy",
+        "LH surge; it proves ovulation occurred",
+        "Human placental lactogen; it proves placental function",
+        "Oestriol; it proves fetal well-being"
+      ],
+      "ans": 1,
+      "exp": "Pregnancy tests detect hCG immunologically with monoclonal antibodies (about 5% of blood hCG is excreted in urine). Viability and location are shown by ultrasound."
+    },
+    {
+      "id": 9,
+      "category": "Case 2 • Early Pregnancy",
+      "q": "A woman with a first pregnancy has 8 weeks of amenorrhoea counted from her last menstrual period (LMP). What is the embryonic (post-conception) age?",
+      "options": [
+        "About 6 weeks",
+        "8 weeks",
+        "10 weeks",
+        "4 weeks",
+        "2 weeks"
+      ],
+      "ans": 0,
+      "exp": "Gestational age is counted from the LMP, whereas fertilization occurs about 2 weeks later. Embryonic age is therefore gestational age minus 2 weeks (Ann's embryo was 21 days old at 5 weeks of amenorrhoea)."
+    },
+    {
+      "id": 10,
+      "category": "Case 2 • Embryology",
+      "q": "In a twin pregnancy, ultrasound shows a single placenta with two separate amniotic sacs. Which developmental event most likely explains this?",
+      "options": [
+        "Fertilization of two separate oocytes by two *****",
+        "Splitting of the inner cell mass after blastocyst formation but before the amniotic cavity forms (about day 8)",
+        "Splitting at the pre-blastocyst stage (days 0-3)",
+        "Splitting between days 8 and 15 after conception",
+        "Incomplete splitting after day 15"
+      ],
+      "ans": 1,
+      "exp": "Pre-blastocyst splitting gives dichorionic diamniotic twins (25%). Splitting of the inner cell mass before amnion formation gives monochorionic diamniotic twins (75%). Days 8-15 give monochorionic monoamniotic (about 1%); later incomplete splitting gives conjoined twins."
+    },
+    {
+      "id": 11,
+      "category": "Case 2 • Early Pregnancy",
+      "q": "A woman at 6 weeks of amenorrhoea asks what an early ultrasound can show. Which statement is correct?",
+      "options": [
+        "Nothing is visible before 12 weeks",
+        "The fetal sex and structural heart anatomy can be assessed reliably",
+        "Nuchal translucency is measured at this time",
+        "Only a transabdominal scan is useful in early pregnancy",
+        "A transvaginal scan gives better images than an abdominal scan and can show the embryo's crown-rump length and heartbeat from about 5.5-6 weeks"
+      ],
+      "ans": 4,
+      "exp": "Transvaginal ultrasound is superior in early pregnancy: a gestational ring is visible from about 5 weeks, and embryo length and heartbeat from 5.5-6 weeks. It also establishes gestational age and detects multiples and non-viable pregnancy."
+    },
+    {
+      "id": 12,
+      "category": "Case 2 • Miscarriage",
+      "q": "A couple is counselled after a positive pregnancy test. Which statement about the risk of spontaneous miscarriage is correct?",
+      "options": [
+        "The risk is below 1% after a positive test",
+        "The risk is unchanged by documentation of a heartbeat",
+        "The risk is about 50% even after a heartbeat is seen",
+        "The risk is about 15-20% after a positive test, but falls to only a few percent once a heartbeat is seen on early ultrasound",
+        "The risk is only raised in women under 25 years"
+      ],
+      "ans": 3,
+      "exp": "After a positive pregnancy test, about 15-20% miscarry. With a visible heartbeat the risk is considerably lower. Bleeding with cramps suggests a threatened abortion; once it progresses it is an inevitable abortion."
+    },
+    {
+      "id": 13,
+      "category": "Case 2 • Male Anatomy",
+      "q": "A 31-year-old man seeks a fertility evaluation. Which statement correctly describes the function of the pampiniform plexus?",
+      "options": [
+        "It secretes fluid that nourishes *****",
+        "It transports mature ***** to the epididymis",
+        "It stores ***** until ejaculation",
+        "It produces testosterone",
+        "It forms a countercurrent heat exchanger that cools the testicular arterial blood so the testis stays at about 35.5 C"
+      ],
+      "ans": 4,
+      "exp": "The pampiniform plexus surrounds the testicular artery and cools arterial blood by venous warming, keeping the testes slightly below body temperature, optimal for spermatogenesis."
+    },
+    {
+      "id": 14,
+      "category": "Case 2 • Male Anatomy",
+      "q": "George's ***** analysis is performed after a febrile illness 2 weeks ago. Approximately how long does the whole process of spermatogenesis take, including transport through the ducts?",
+      "options": [
+        "About 1 week",
+        "About 2 weeks",
+        "About 74 days for spermatogenesis, about 3 months including ductal transport",
+        "About 6 months",
+        "About 1 year"
+      ],
+      "ans": 2,
+      "exp": "Human spermatogenesis takes about 74 days, and roughly 3 months including transport. Insults to ***** production therefore show up in the ejaculate with a delay of weeks to months."
+    },
+    {
+      "id": 15,
+      "category": "Case 3 • Prenatal Screening",
+      "q": "A 38-year-old woman at 12 weeks has an increased nuchal translucency. Which first-trimester serum pattern would further raise the risk of Down syndrome?",
+      "options": [
+        "Increased free beta-hCG and decreased PAPP-A",
+        "Decreased free beta-hCG and increased PAPP-A",
+        "Both free beta-hCG and PAPP-A increased",
+        "Both free beta-hCG and PAPP-A decreased",
+        "Decreased alpha-fetoprotein only"
+      ],
+      "ans": 0,
+      "exp": "The first-trimester combination test (NT at 11-14 weeks plus free beta-hCG and PAPP-A at 9-14 weeks) raises the risk of trisomy 21 when beta-hCG is high and PAPP-A is low. Results are expressed as MoM and combined with maternal age."
+    },
+    {
+      "id": 16,
+      "category": "Case 3 • Prenatal Screening",
+      "q": "Ann chooses non-invasive prenatal testing (NIPT). Which principle underlies this test?",
+      "options": [
+        "Karyotyping of fetal cells obtained from amniotic fluid",
+        "Karyotyping of chorionic villus tissue",
+        "Sequencing of cell-free fetal DNA (derived from the placenta) in maternal plasma to detect excess copies of chromosomes",
+        "Analysis of maternal leukocyte DNA",
+        "Detection of fetal DNA in maternal urine"
+      ],
+      "ans": 2,
+      "exp": "NIPT uses next-generation sequencing of cell-free fetal DNA in maternal blood (from the early placenta) to detect trisomies 21, 18 and 13 and sex chromosome aneuploidies. It is a screening test."
+    },
+    {
+      "id": 17,
+      "category": "Case 3 • Prenatal Diagnosis",
+      "q": "Ann's NIPT shows an increased risk of trisomy 13 (Patau syndrome). What is the best next step to confirm the diagnosis?",
+      "options": [
+        "Amniocentesis",
+        "Repeating NIPT only",
+        "Chorionic villus sampling, because it is performed earlier",
+        "Terminating the pregnancy without further testing",
+        "Maternal karyotype only"
+      ],
+      "ans": 0,
+      "exp": "NIPT is a screening test, not diagnostic. Because cell-free DNA originates from the placenta, placental confined mosaicism can cause false results; the sample should therefore come from the fetus (amniocentesis) rather than from placental tissue (CVS)."
+    },
+    {
+      "id": 18,
+      "category": "Case 3 • Prenatal Screening",
+      "q": "Which of the following genetic abnormalities can NIPT NOT reliably detect?",
+      "options": [
+        "Trisomy 21",
+        "Trisomy 18",
+        "Trisomy 13",
+        "Monosomy X (45,X)",
+        "A balanced chromosomal translocation"
+      ],
+      "ans": 4,
+      "exp": "NIPT detects changes in copy number. In a balanced translocation the copy number is unchanged (only the position of the sequence changes), so it is not detected, nor are single-gene mutations."
+    },
+    {
+      "id": 19,
+      "category": "Case 3 • Prenatal Diagnosis",
+      "q": "A couple considering invasive prenatal testing asks about the difference between the two main procedures. Which statement is correct?",
+      "options": [
+        "Both are screening tests with no risk of miscarriage",
+        "CVS samples amniotic fluid and amniocentesis samples trophoblast",
+        "Only amniocentesis gives a definitive diagnosis, and it has no risk",
+        "Chorionic villus sampling takes placental tissue and amniocentesis takes amniotic fluid containing fetal cells; both are diagnostic and carry a small procedure-related miscarriage risk",
+        "Both tests give only a risk estimate based on maternal age"
+      ],
+      "ans": 3,
+      "exp": "Screening (NT, serum screening, NIPT) estimates risk; diagnostic testing (CVS, amniocentesis) gives a definitive answer but carries a small risk of miscarriage."
+    },
+    {
+      "id": 20,
+      "category": "Case 3 • Chromosomal Disorders",
+      "q": "A newborn has microcephaly, cleft lip and palate, polydactyly, holoprosencephaly and a severe cardiac defect. Which diagnosis is most likely?",
+      "options": [
+        "Trisomy 18 (Edwards syndrome)",
+        "Trisomy 21 (Down syndrome)",
+        "Trisomy 13 (Patau syndrome)",
+        "Turner syndrome (45,X)",
+        "Klinefelter syndrome (47,XXY)"
+      ],
+      "ans": 2,
+      "exp": "Trisomy 13 causes holoprosencephaly, microphthalmia, cleft lip/palate, polydactyly and cardiac defects and is usually lethal early. Trisomy 18 typically shows clenched fists with overlapping fingers and rocker-bottom feet."
+    },
+    {
+      "id": 21,
+      "category": "Case 3 • Chromosomal Disorders",
+      "q": "Why do older mothers have a higher risk of a child with Down syndrome?",
+      "options": [
+        "Increased meiotic non-disjunction of chromosome 21 in the ageing oocyte",
+        "Accumulation of point mutations in the chromosome 21 gene",
+        "Paternal age effect on ***** only",
+        "Higher rate of Robertsonian translocation after age 35",
+        "Teratogenic exposure accumulating over time"
+      ],
+      "ans": 0,
+      "exp": "Most trisomy 21 arises from meiotic non-disjunction, which increases with maternal age. Note that the risk at a given maternal age falls with gestational age because some affected fetuses die in utero."
+    },
+    {
+      "id": 22,
+      "category": "Case 4 • Pregnancy Physiology",
+      "q": "At 20 weeks Ann is dizzy and her BP is 100/55 mmHg (pre-pregnancy 115/70). What is the best explanation?",
+      "options": [
+        "Reduction of total blood volume",
+        "Increased peripheral vascular resistance",
+        "Fall in systemic vascular tone and peripheral resistance with about 30% higher cardiac output (hyperdynamic circulation) lowers blood pressure, especially diastolic",
+        "Reduced renal blood flow and glomerular filtration",
+        "Falling cardiac output due to the enlarged uterus in all women"
+      ],
+      "ans": 2,
+      "exp": "From about 6 weeks, systemic vascular tone falls; cardiac output rises about 30%, renal blood flow and GFR about 50%, and diastolic BP falls about 10 mmHg."
+    },
+    {
+      "id": 23,
+      "category": "Case 4 • Pregnancy Physiology",
+      "q": "A pregnant woman complains of feeling unable to breathe, but her respiratory rate is normal and she has no lung disease. Which physiological change is most likely?",
+      "options": [
+        "Tidal volume falls by 50% and pCO2 rises",
+        "Progesterone increases sensitivity of the respiratory centre, raising tidal volume and lowering pCO2, while FRC and residual volume fall and vital capacity stays unchanged",
+        "FEV1 falls markedly",
+        "Vital capacity falls by 30%",
+        "The diaphragm function is markedly impaired by the uterus"
+      ],
+      "ans": 1,
+      "exp": "Tidal volume increases about 50% with a slight rise in breathing rate, causing lower pCO2 and higher pO2. Diaphragm function and FEV1 are hardly affected. Pregnant women often feel mildly short of breath (hyperventilation-like)."
+    },
+    {
+      "id": 24,
+      "category": "Case 4 • Pregnancy Physiology",
+      "q": "Which metabolic change is characteristic of the second half of pregnancy?",
+      "options": [
+        "Insulin resistance, which mobilises maternal energy stores and keeps glucose available for transplacental transport",
+        "Increased insulin sensitivity leading to fasting hypoglycaemia",
+        "A purely anabolic state with build-up of fat",
+        "Decreased glucose uptake by the pregnant uterus",
+        "A need for about 1000 extra kilocalories per day"
+      ],
+      "ans": 0,
+      "exp": "Metabolism is anabolic in the first half and catabolic later, with insulin resistance. Because energy loss during digestion falls, hardly any extra calories are needed."
+    },
+    {
+      "id": 25,
+      "category": "Case 4 • Placenta",
+      "q": "Which pairing of substance and placental transport mechanism is correct?",
+      "options": [
+        "Oxygen: active transport; glucose: passive diffusion; amino acids: facilitated diffusion",
+        "Oxygen: passive diffusion; glucose: facilitated diffusion; amino acids: active transport",
+        "Oxygen: facilitated diffusion; glucose: active transport; amino acids: passive diffusion",
+        "Oxygen: active transport; glucose: active transport; amino acids: passive diffusion",
+        "Oxygen: passive diffusion; glucose: active transport; amino acids: facilitated diffusion"
+      ],
+      "ans": 1,
+      "exp": "O2, CO2 and free fatty acids cross by passive diffusion, glucose by facilitated diffusion, and amino acids by carrier-mediated active transport. Maternal IgG crosses the placenta, IgM does not."
+    },
+    {
+      "id": 26,
+      "category": "Case 4 • Fetal Circulation",
+      "q": "In the fetal circulation, which structure allows oxygen-rich blood from the inferior vena cava to pass from the right to the left atrium, supplying the heart and brain?",
+      "options": [
+        "Ductus arteriosus",
+        "Ductus venosus",
+        "Umbilical artery",
+        "Foramen of Monro",
+        "Foramen ovale"
+      ],
+      "ans": 4,
+      "exp": "The ductus venosus shunts about two thirds of umbilical blood past the liver to the IVC. The foramen ovale sends it to the left atrium. The ductus arteriosus diverts pulmonary artery blood to the descending aorta because pulmonary resistance is high."
+    },
+    {
+      "id": 27,
+      "category": "Case 4 • Fetal Circulation",
+      "q": "The pO2 in the fetal aorta is only 25-30 mmHg, yet fetal tissues are adequately oxygenated. Which factor best explains this?",
+      "options": [
+        "The fetal curve is shifted to the right so oxygen is released more easily",
+        "The fetal lungs oxygenate the blood during breathing movements",
+        "The placenta actively pumps oxygen into the fetal blood",
+        "The fetal oxygen dissociation curve is shifted to the left (higher affinity of fetal haemoglobin), so more oxygen binds at low pO2",
+        "Fetal blood has a low CO2 content only"
+      ],
+      "ans": 3,
+      "exp": "The leftward shift (HbF affinity) lets the fetus load oxygen at a low pO2. Fetal breathing movements are of no consequence for gas exchange."
+    },
+    {
+      "id": 28,
+      "category": "Case 4 • Pregnancy Physiology",
+      "q": "A woman at 9 weeks has vomited more than 10 times daily for 3 weeks, has lost weight, and has ketonuria and hypokalaemia. Which statement is correct?",
+      "options": [
+        "This is normal pregnancy sickness, which needs no assessment",
+        "This is hyperemesis gravidarum: a catabolic state with ketosis and electrolyte imbalance, unlike physiological pregnancy sickness",
+        "This is a sign of pre-eclampsia",
+        "This is caused by placental abruption",
+        "This is typical of gestational diabetes"
+      ],
+      "ans": 1,
+      "exp": "Physiological sickness occurs in 70-80% of pregnancies (4th to 16th week) and is linked to hCG and progesterone. Hyperemesis (about 0.4%) causes ketoacidosis and electrolyte disturbance."
+    },
+    {
+      "id": 29,
+      "category": "Case 5 • Pre-eclampsia & HELLP",
+      "q": "A 28-year-old G2P0A1 at 25 weeks, with BP 140/90 mmHg since week 10, now has headache, severe right upper abdominal pain unresponsive to antacids, BP 170/110, generalised oedema and brisk reflexes. Hb is low, platelets 95 x 10^9/L, AST/ALT and LDH are raised, haptoglobin is low and proteinuria is above 0.3 g/L. Which diagnosis is most likely?",
+      "options": [
+        "Gestational hypertension",
+        "Acute fatty liver of pregnancy",
+        "Severe pre-eclampsia with HELLP syndrome superimposed on chronic hypertension",
+        "Idiopathic thrombocytopenic purpura",
+        "Eclampsia (seizures are required for the diagnosis)"
+      ],
+      "ans": 2,
+      "exp": "HELLP = Haemolysis (low haptoglobin, high LDH), Elevated Liver enzymes, Low Platelets. Hypertension plus proteinuria above 300 mg/day defines pre-eclampsia; here it is superimposed on pre-existing hypertension. G2P0A1: two pregnancies, no deliveries, one abortion."
+    },
+    {
+      "id": 30,
+      "category": "Case 5 • Pre-eclampsia",
+      "q": "Which mechanism best explains the pathogenesis of pre-eclampsia?",
+      "options": [
+        "Primary renal parenchymal disease",
+        "Excess maternal cortisol",
+        "Autoimmune destruction of platelets",
+        "Fetal growth hormone excess",
+        "Abnormal trophoblast differentiation and invasion with defective remodelling of spiral arteries causes placental hypoperfusion and widespread endothelial dysfunction"
+      ],
+      "ans": 4,
+      "exp": "Placentation is abnormal in the first trimester, the condition is subclinical until about 20-24 weeks, and the earlier it presents the more severe it is."
+    },
+    {
+      "id": 31,
+      "category": "Case 5 • HELLP Syndrome",
+      "q": "What most likely explains the severe right upper abdominal pain in this patient?",
+      "options": [
+        "Gastro-oesophageal reflux",
+        "Appendicitis",
+        "Hepatic involvement (endothelial damage, oedema or haemorrhage stretching the liver capsule), typical of HELLP",
+        "Uterine contractions",
+        "Acute pyelonephritis"
+      ],
+      "ans": 2,
+      "exp": "Upper abdominal pain is characteristic of HELLP, reflecting liver involvement. Antacids (Rennies) did not help, making reflux unlikely."
+    },
+    {
+      "id": 32,
+      "category": "Case 5 • Pre-eclampsia Management",
+      "q": "What is the definitive treatment of pre-eclampsia, and why might it be delayed at 25 weeks?",
+      "options": [
+        "Diuretics, which cure the condition",
+        "Bed rest alone, which cures the condition",
+        "Ending the pregnancy; it is delayed, when possible, to improve fetal survival while blood pressure is controlled with pregnancy-safe agents",
+        "ACE inhibitors given until term",
+        "Oral corticosteroids, which reverse placental disease"
+      ],
+      "ans": 2,
+      "exp": "Delivery is the only cure. Very early delivery is poor for the fetus, so pregnancy is prolonged if possible (ideally beyond 30 weeks) with labetalol, methyldopa or nifedipine, and monitoring in a high-care unit."
+    },
+    {
+      "id": 33,
+      "category": "Case 5 • Pre-eclampsia Management",
+      "q": "Which intervention is used to prevent eclamptic seizures in this patient?",
+      "options": [
+        "Intravenous furosemide",
+        "Oral low-dose aspirin",
+        "Intravenous insulin",
+        "Oral paracetamol",
+        "Intravenous magnesium sulphate bolus"
+      ],
+      "ans": 4,
+      "exp": "Magnesium sulphate is the drug for eclampsia prophylaxis. Diuretics are limited to pulmonary oedema."
+    },
+    {
+      "id": 34,
+      "category": "Case 5 • CTG",
+      "q": "CTG shows a baseline of 160 beats/min with reduced variability and repetitive decelerations after every contraction. What is the interpretation?",
+      "options": [
+        "A normal reactive tracing",
+        "Fetal hypoxia due to uteroplacental insufficiency (late decelerations)",
+        "Early decelerations from head compression",
+        "Maternal fever only",
+        "A normal sleeping fetus"
+      ],
+      "ans": 1,
+      "exp": "A CTG records fetal heart rate and uterine contractions. Late decelerations with reduced variability indicate fetal compromise, which often ends conservative management."
+    },
+    {
+      "id": 35,
+      "category": "Case 5 • Fetal Growth Restriction",
+      "q": "Symphysis-fundal height is 17 cm at 25+5 weeks, biometry corresponds to 24 weeks, and there is extreme oligohydramnios. What explains the fetal growth restriction?",
+      "options": [
+        "Excessive maternal weight gain",
+        "Excess fetal growth hormone",
+        "A normal variant requiring no action",
+        "Maternal vitamin C excess",
+        "Suboptimal placentation with reduced uteroplacental perfusion, limiting oxygen and nutrient supply"
+      ],
+      "ans": 4,
+      "exp": "Hypertensive disorders impair fetal growth through poor placentation. Normal symphysis-fundal height in cm is about equal to gestational weeks; oligohydramnios reflects reduced fetal renal perfusion."
+    },
+    {
+      "id": 36,
+      "category": "Case 6 • Labour & Delivery",
+      "q": "Ann ruptures her membranes, feels a strong urge to defecate, and the cervix is fully dilated. Which stage of labour begins?",
+      "options": [
+        "Second stage (expulsion)",
+        "Latent first stage",
+        "Active first stage",
+        "Third stage (placental expulsion)",
+        "Puerperium"
+      ],
+      "ans": 0,
+      "exp": "The first stage (dilation) ends at full dilation; expulsion starts then and lasts about 30-60 minutes in primiparae and 15-25 minutes in multiparae. The third stage runs from birth of the baby until about 1 hour after the placenta."
+    },
+    {
+      "id": 37,
+      "category": "Case 6 • Labour & Delivery",
+      "q": "On vaginal examination the head is at 'zero station' and at the second plane of Hodge. What does this indicate?",
+      "options": [
+        "The head is floating above the pelvic inlet",
+        "The head is crowning at the *****",
+        "The head is at +3 station",
+        "The cervix is not effaced",
+        "The presenting part is at the level of the ischial spines (engaged)"
+      ],
+      "ans": 4,
+      "exp": "Station 0 = presenting part at the level of the ischial spines, indicating engagement of the head."
+    },
+    {
+      "id": 38,
+      "category": "Case 6 • Labour & Delivery",
+      "q": "After the baby's head is born, it turns to face the mother's thigh. Which movement is this?",
+      "options": [
+        "Internal rotation",
+        "Flexion",
+        "Extension",
+        "External rotation (restitution)",
+        "Engagement"
+      ],
+      "ans": 3,
+      "exp": "Cardinal movements: engagement, descent, flexion, internal rotation, extension, then external rotation as the shoulders rotate into the anteroposterior diameter."
+    },
+    {
+      "id": 39,
+      "category": "Case 6 • Third Stage Labour",
+      "q": "Which finding indicates placental separation during the third stage?",
+      "options": [
+        "Lengthening of the cord with a small gush of blood, and the cord does not retract on suprapubic pressure (positive Kustner sign)",
+        "The cord retracts into the ***** when pressure is applied above the pubic symphysis",
+        "The uterus is soft and boggy with heavy bleeding",
+        "The fundal height falls to the xiphoid process",
+        "Sudden maternal hypotension"
+      ],
+      "ans": 0,
+      "exp": "Signs of separation: cord lengthening, a small gush of blood, and a firm globular uterus; positive Kustner means the cord does not retract. The placenta is expelled by the Duncan (maternal surface first) or Schultze mechanism."
+    },
+    {
+      "id": 40,
+      "category": "Case 6 • Assisted Delivery",
+      "q": "A primigravida pushes for 1.5 hours; the head is low in the pelvis, deviating axis rotation is found, and she is exhausted. What is the most appropriate management?",
+      "options": [
+        "Continue pushing indefinitely",
+        "Immediate caesarean section in every case",
+        "Give oxytocin antagonist",
+        "Assisted vaginal delivery (vacuum extraction or forceps)",
+        "Episiotomy alone resolves obstruction"
+      ],
+      "ans": 3,
+      "exp": "Methods of assisted delivery when labour fails to progress: vacuum extraction, forceps, or caesarean section depending on station and fetal condition. Abnormal presentations include breech and shoulder presentation."
+    },
+    {
+      "id": 41,
+      "category": "Case 6 • Lactation",
+      "q": "While Tom suckles, Ann feels cramps in her lower abdomen. Which hormone mediates this and the milk ejection?",
+      "options": [
+        "Prolactin, released from the anterior pituitary",
+        "Human placental lactogen",
+        "Oestradiol",
+        "Oxytocin, released from the posterior pituitary in response to suckling",
+        "Relaxin"
+      ],
+      "ans": 3,
+      "exp": "Suckling triggers oxytocin: uterine contraction (involution, reduces bleeding) and milk ejection. Prolactin drives milk synthesis."
+    },
+    {
+      "id": 42,
+      "category": "Case 6 • Lactation",
+      "q": "A mother decides not to breastfeed and is prescribed Dostinex (cabergoline) to suppress lactation. What is its mechanism?",
+      "options": [
+        "Oxytocin receptor antagonism",
+        "Oestrogen receptor agonism",
+        "GnRH agonism",
+        "Dopamine D2-receptor agonism, which inhibits prolactin secretion",
+        "Beta-adrenergic blockade"
+      ],
+      "ans": 3,
+      "exp": "Dopamine inhibits prolactin release from the anterior pituitary; dopamine agonists such as cabergoline therefore suppress lactation."
+    }
+  ]
+}
